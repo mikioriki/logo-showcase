@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Синий Бублик — планета</title>
+  <desc id="desc">Синее кольцо-бублик как маленькая планета с тонкой орбитой, спутником и жёлтой звездой.</desc>
+  <defs>
+    <radialGradient id="space" cx="0" cy="0" r="1" gradientTransform="translate(190 142) rotate(49) scale(448)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </radialGradient>
+    <linearGradient id="dough" x1="137" y1="126" x2="355" y2="391" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#0B1533"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#space)"/>
+  <g fill="#60A5FA">
+    <circle cx="104" cy="132" r="5"/>
+    <circle cx="424" cy="362" r="4"/>
+    <circle cx="126" cy="406" r="3"/>
+  </g>
+  <circle cx="362" cy="418" r="5" fill="#5EEAD4"/>
+  <ellipse cx="256" cy="266" rx="207" ry="79" transform="rotate(-24 256 266)" fill="none" stroke="#60A5FA" stroke-opacity="0.7" stroke-width="6"/>
+  <path fill="url(#dough)" fill-rule="evenodd" d="M256 108C337 106 397 157 404 232C413 313 359 382 281 398C198 415 123 367 109 291C94 209 147 132 225 113C235 110 246 109 256 108ZM256 184C222 183 197 204 195 233C193 264 219 286 255 288C291 289 318 268 320 238C322 207 293 185 256 184Z"/>
+  <path d="M139 222C152 176 186 146 228 136" fill="none" stroke="#FFFFFF" stroke-opacity="0.48" stroke-width="14" stroke-linecap="round"/>
+  <path d="M95 337C155 386 271 375 361 326C389 311 413 294 432 275" fill="none" stroke="#5EEAD4" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="96" cy="337" r="15" fill="#FBBF24" stroke="#0F1B3D" stroke-width="6"/>
+  <path d="M400 65L409 88L433 97L409 106L400 130L391 106L367 97L391 88Z" fill="#FBBF24"/>
+  <path d="M390 165V183M381 174H399" fill="none" stroke="#5EEAD4" stroke-width="6" stroke-linecap="round"/>
+</svg>

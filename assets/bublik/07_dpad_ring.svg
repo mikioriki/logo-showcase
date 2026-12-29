@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Синий Бублик — кольцо и D-pad</title>
+  <desc id="desc">Плоский синий бублик поверх четырёхнаправленной игровой крестовины на тёмном фоне.</desc>
+  <rect width="512" height="512" fill="#0B1533"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#0F1B3D"/>
+  <path d="M208 64H304V208H448V304H304V448H208V304H64V208H208Z" fill="#60A5FA" fill-opacity="0.12" stroke="#60A5FA" stroke-width="10" stroke-linejoin="round"/>
+  <g fill="#60A5FA">
+    <path d="M256 78L274 102H238Z"/>
+    <path d="M434 256L410 274V238Z"/>
+    <path d="M256 434L238 410H274Z"/>
+    <path d="M78 256L102 238V274Z"/>
+  </g>
+  <path fill="#3B82F6" fill-rule="evenodd" d="M256 103C340 101 404 157 410 234C418 318 361 388 280 405C194 423 116 373 102 294C86 208 142 127 224 108C234 105 245 104 256 103ZM256 184C221 183 194 205 192 235C190 268 217 291 254 293C292 295 321 273 323 241C325 208 295 185 256 184Z"/>
+  <path d="M135 222C148 174 185 142 229 132" fill="none" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="15" stroke-linecap="round"/>
+  <path d="M137 330C157 358 185 376 216 384" fill="none" stroke="#60A5FA" stroke-width="8" stroke-linecap="round"/>
+  <rect x="238" y="225" width="36" height="10" rx="5" fill="#5EEAD4"/>
+  <rect x="251" y="212" width="10" height="36" rx="5" fill="#5EEAD4"/>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Полосатый кит — поп-арт</title>
+  <desc id="desc">Весёлый полосатый кит в комикс-панели с растром Бен-Дэя, лучами и облачком с джойстиком.</desc>
+  <defs>
+    <clipPath id="panelClip">
+      <rect x="18" y="18" width="476" height="476" rx="36"/>
+    </clipPath>
+    <pattern id="benDay" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.8" fill="#0B1533" opacity=".20"/>
+    </pattern>
+    <pattern id="smallDots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2" fill="#0B1533" opacity=".15"/>
+    </pattern>
+    <path id="popWhale" d="M122 292C128 229 181 187 257 180C337 173 401 204 425 255C446 299 420 340 374 361C311 390 216 370 163 335C137 318 122 301 122 292Z"/>
+    <clipPath id="popBodyClip">
+      <use href="#popWhale"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" fill="#0B1533"/>
+  <g clip-path="url(#panelClip)">
+    <rect x="18" y="18" width="476" height="476" fill="#FBBF24"/>
+
+    <!-- Лучи комикс-панели. -->
+    <path d="M276 286L18 71V18H101Z" fill="#60A5FA"/>
+    <path d="M276 286L166 18H259Z" fill="#FFF3D6"/>
+    <path d="M276 286L337 18H430Z" fill="#60A5FA"/>
+    <path d="M276 286L494 70V157Z" fill="#FFF3D6"/>
+    <path d="M276 286L494 220V309Z" fill="#60A5FA"/>
+    <path d="M276 286L494 385V478Z" fill="#FFF3D6"/>
+    <path d="M276 286L388 494H294Z" fill="#60A5FA"/>
+    <path d="M276 286L212 494H113Z" fill="#FFF3D6"/>
+    <path d="M276 286L18 442V348Z" fill="#60A5FA"/>
+    <path d="M276 286L18 278V186Z" fill="#FFF3D6"/>
+    <rect x="18" y="18" width="476" height="476" fill="url(#benDay)"/>
+
+    <!-- Взрыв behind the hero. -->
+    <path d="M288 119L309 161L347 129L353 177L403 158L391 207L446 202L418 242L468 261L422 283L457 323L405 323L410 374L367 351L351 400L318 364L288 407L268 361L221 388L220 338L165 347L184 298L131 286L169 253L129 219L181 208L166 158L217 174L231 124L264 160Z" fill="#FB7185" stroke="#0B1533" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M288 119L309 161L347 129L353 177L403 158L391 207L446 202L418 242L468 261L422 283L457 323L405 323L410 374L367 351L351 400L318 364L288 407L268 361L221 388L220 338L165 347L184 298L131 286L169 253L129 219L181 208L166 158L217 174L231 124L264 160Z" fill="url(#smallDots)"/>
+
+    <!-- Динамичные штрихи. -->
+    <path d="M52 250L91 263M45 278L88 283M55 307L94 298M418 110L434 77M445 126L470 99" fill="none" stroke="#0B1533" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Фонтанчик кита. -->
+    <g transform="rotate(-4 270 282)" stroke="#0B1533" stroke-linejoin="round">
+      <path d="M285 184C278 154 257 143 255 119C273 119 291 135 296 158C302 132 320 115 340 113C339 140 322 160 302 183Z" fill="#60A5FA" stroke-width="9"/>
+      <path d="M285 148C278 136 271 131 263 128M310 145C317 133 324 127 332 123" fill="none" stroke="#FFF3D6" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Кит с крупными полосами. -->
+    <g transform="rotate(-4 270 282)">
+      <path d="M137 273C105 247 73 239 48 252C63 272 82 283 105 287C79 296 61 314 56 337C87 336 116 319 141 297Z" fill="#3B82F6" stroke="#0B1533" stroke-width="11" stroke-linejoin="round"/>
+      <path d="M91 254C86 267 90 279 105 287" fill="none" stroke="#FFF3D6" stroke-width="13" stroke-linecap="round"/>
+      <use href="#popWhale" fill="#3B82F6"/>
+      <g clip-path="url(#popBodyClip)">
+        <path d="M177 183C158 235 169 302 202 353L235 369C204 302 203 231 222 173Z" fill="#FFF3D6"/>
+        <path d="M267 169C246 229 254 310 282 382L320 378C290 307 290 230 309 174Z" fill="#FFF3D6"/>
+        <path d="M351 185C329 239 337 307 365 366L397 347C369 292 370 234 386 211Z" fill="#FFF3D6"/>
+        <path d="M139 302C207 344 322 359 414 303C399 345 343 374 278 374C216 373 165 345 139 302Z" fill="#60A5FA"/>
+        <path d="M139 302C207 344 322 359 414 303" fill="none" stroke="#0B1533" stroke-width="6"/>
+        <path d="M151 234C218 193 323 184 393 219" fill="none" stroke="#FFFFFF" stroke-width="7" opacity=".45" stroke-linecap="round"/>
+      </g>
+      <use href="#popWhale" fill="none" stroke="#0B1533" stroke-width="12" stroke-linejoin="round"/>
+
+      <path d="M221 299C247 282 282 291 296 324C270 339 236 328 221 299Z" fill="#FB7185" stroke="#0B1533" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M238 301C252 300 267 306 277 317" fill="none" stroke="#FFF3D6" stroke-width="5" stroke-linecap="round"/>
+
+      <!-- Выразительное комикс-лицо. -->
+      <ellipse cx="365" cy="235" rx="22" ry="25" fill="#FFFFFF" stroke="#0B1533" stroke-width="8"/>
+      <ellipse cx="372" cy="240" rx="9" ry="12" fill="#0B1533"/>
+      <circle cx="376" cy="235" r="3.5" fill="#FFFFFF"/>
+      <path d="M341 202C356 190 378 190 390 201" fill="none" stroke="#0B1533" stroke-width="8" stroke-linecap="round"/>
+      <path d="M329 273C351 305 390 307 410 268C386 282 355 283 329 273Z" fill="#0B1533" stroke="#0B1533" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M352 292C368 282 388 284 397 288C384 305 365 306 352 292Z" fill="#FB7185"/>
+      <path d="M342 278L360 282L355 292C348 289 344 284 342 278Z" fill="#FFFFFF"/>
+      <circle cx="413" cy="244" r="10" fill="#FB7185" stroke="#0B1533" stroke-width="4"/>
+    </g>
+
+    <!-- Облачко с аркадным джойстиком, без надписей. -->
+    <path d="M62 50H208C226 50 239 64 239 82V133C239 151 226 164 208 164H157L126 190L130 164H62C44 164 32 151 32 133V82C32 64 44 50 62 50Z" fill="#FFFFFF" stroke="#0B1533" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M92 122H185C193 122 199 128 199 136V145H78V136C78 128 84 122 92 122Z" fill="#FB7185" stroke="#0B1533" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M137 122V88" stroke="#0B1533" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="137" cy="81" r="18" fill="#5EEAD4" stroke="#0B1533" stroke-width="7"/>
+    <circle cx="132" cy="75" r="5" fill="#FFFFFF" opacity=".8"/>
+    <circle cx="164" cy="133" r="7" fill="#FBBF24" stroke="#0B1533" stroke-width="4"/>
+    <circle cx="181" cy="134" r="6" fill="#60A5FA" stroke="#0B1533" stroke-width="4"/>
+    <path d="M96 134H111" stroke="#0B1533" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Звёздный акцент. -->
+    <path d="M437 145L446 166L469 171L451 187L454 211L434 199L411 207L417 183L402 164L426 163Z" fill="#FBBF24" stroke="#0B1533" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M64 400L70 414L85 419L72 428L73 444L61 435L45 439L51 424L42 411L57 412Z" fill="#5EEAD4" stroke="#0B1533" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+  <rect x="18" y="18" width="476" height="476" rx="36" fill="none" stroke="#0B1533" stroke-width="12"/>
+  <path d="M50 31H183" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+</svg>

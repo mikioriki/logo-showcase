@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="sky" cx="47%" cy="38%" r="78%">
+      <stop offset="0" stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </radialGradient>
+    <radialGradient id="blueNebula">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.17"/>
+      <stop offset="0.55" stop-color="#3B82F6" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mintNebula">
+      <stop offset="0" stop-color="#5EEAD4" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="whaleMist" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.14"/>
+      <stop offset="0.62" stop-color="#60A5FA" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="cometTail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA" stop-opacity="0"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0.85"/>
+    </linearGradient>
+    <path id="spark" d="M0-10L2.4-2.4L10 0L2.4 2.4L0 10L-2.4 2.4L-10 0L-2.4-2.4Z"/>
+    <circle id="dot" r="3"/>
+    <path id="whaleShape" d="M139 259C112 252 92 234 80 208C59 223 55 248 72 268C49 276 36 296 40 320C75 316 106 302 137 283C162 318 204 340 263 347C321 354 374 336 399 303C420 275 409 244 384 222C352 193 306 178 257 181C204 184 164 211 139 259Z"/>
+    <clipPath id="whaleClip">
+      <use href="#whaleShape"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" rx="78" fill="url(#sky)"/>
+  <rect x="10" y="10" width="492" height="492" rx="69" fill="none" stroke="#60A5FA" stroke-width="1.5" stroke-opacity="0.2"/>
+  <ellipse cx="173" cy="300" rx="180" ry="151" fill="url(#blueNebula)"/>
+  <ellipse cx="382" cy="331" rx="132" ry="113" fill="url(#mintNebula)"/>
+
+  <g fill="#FFFFFF">
+    <circle cx="158" cy="99" r="2.2" opacity="0.75"/>
+    <circle cx="220" cy="133" r="1.5" opacity="0.52"/>
+    <circle cx="275" cy="83" r="2" opacity="0.7"/>
+    <circle cx="327" cy="119" r="1.4" opacity="0.55"/>
+    <circle cx="434" cy="173" r="2.2" opacity="0.75"/>
+    <circle cx="76" cy="384" r="1.8" opacity="0.55"/>
+    <circle cx="132" cy="414" r="2.5" opacity="0.75"/>
+    <circle cx="206" cy="397" r="1.4" opacity="0.55"/>
+    <circle cx="344" cy="411" r="1.8" opacity="0.6"/>
+    <circle cx="421" cy="376" r="2" opacity="0.7"/>
+  </g>
+  <g fill="#5EEAD4">
+    <use href="#spark" transform="translate(190 77) scale(0.42)" opacity="0.8"/>
+    <use href="#spark" transform="translate(442 262) scale(0.36)" opacity="0.7"/>
+    <use href="#spark" transform="translate(390 427) scale(0.42)" opacity="0.75"/>
+  </g>
+  <g fill="#FBBF24">
+    <circle cx="238" cy="102" r="1.8" opacity="0.8"/>
+  </g>
+
+  <path d="M111 79C91 83 78 101 82 121C86 140 105 151 124 145C109 140 99 127 98 113C97 99 102 88 111 79Z" fill="#FBBF24"/>
+  <circle cx="128" cy="92" r="2.4" fill="#FFF3D6"/>
+  <use href="#spark" transform="translate(139 127) scale(0.38)" fill="#FFFFFF" opacity="0.85"/>
+
+  <path d="M397 96L341 113L390 103L354 130L402 104Z" fill="url(#cometTail)"/>
+  <path d="M393 102L353 122" fill="none" stroke="#60A5FA" stroke-width="1.5" stroke-opacity="0.45"/>
+  <use href="#spark" transform="translate(404 98) scale(0.8)" fill="#FBBF24"/>
+  <circle cx="404" cy="98" r="3" fill="#FFFFFF"/>
+
+  <use href="#whaleShape" fill="url(#whaleMist)" stroke="#60A5FA" stroke-width="1.3" stroke-opacity="0.18" stroke-dasharray="2 8"/>
+
+  <g fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-opacity="0.47" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M80 208L60 229L58 251L72 268L50 280L40 320L75 313L108 299L137 283L157 304L184 324L222 340L263 347L300 348L338 341L374 326L399 303L409 280L406 255L390 229L362 205L326 189L281 181L239 183L199 197L162 224L139 259L112 252L80 208"/>
+    <path d="M72 268L112 252L137 283M58 251L112 252M75 313L72 268M139 259L174 265L162 224M199 197L218 250L239 183M281 181L273 248L326 189M362 205L330 251L390 229M406 255L363 254L399 303M374 326L338 282L338 341M300 348L289 316L263 347M222 340L230 315L184 324M157 304L179 294L137 283" stroke-opacity="0.28"/>
+  </g>
+
+  <g clip-path="url(#whaleClip)" fill="none" stroke-linecap="round">
+    <path d="M181 211L175 237L174 265L179 294L190 321M229 188L222 218L218 250L221 283L230 315L242 341M281 182L275 214L273 248L278 282L289 316L304 344M328 190L326 220L330 251L338 282L350 313L362 332" stroke="#3B82F6" stroke-width="9" stroke-opacity="0.09"/>
+    <path d="M181 211L175 237L174 265L179 294L190 321M229 188L222 218L218 250L221 283L230 315L242 341M281 182L275 214L273 248L278 282L289 316L304 344M328 190L326 220L330 251L338 282L350 313L362 332" stroke="#5EEAD4" stroke-width="2" stroke-opacity="0.55"/>
+  </g>
+
+  <g fill="#60A5FA">
+    <use href="#dot" transform="translate(60 229) scale(0.75)"/>
+    <use href="#dot" transform="translate(58 251) scale(0.65)"/>
+    <use href="#dot" transform="translate(50 280) scale(0.8)"/>
+    <use href="#dot" transform="translate(75 313) scale(0.75)"/>
+    <use href="#dot" transform="translate(108 299) scale(0.65)"/>
+    <use href="#dot" transform="translate(157 304) scale(0.8)"/>
+    <use href="#dot" transform="translate(184 324) scale(0.7)"/>
+    <use href="#dot" transform="translate(222 340) scale(0.8)"/>
+    <use href="#dot" transform="translate(263 347) scale(0.7)"/>
+    <use href="#dot" transform="translate(300 348) scale(0.65)"/>
+    <use href="#dot" transform="translate(338 341) scale(0.75)"/>
+    <use href="#dot" transform="translate(374 326) scale(0.7)"/>
+    <use href="#dot" transform="translate(409 280) scale(0.8)"/>
+    <use href="#dot" transform="translate(390 229) scale(0.75)"/>
+    <use href="#dot" transform="translate(326 189) scale(0.7)"/>
+    <use href="#dot" transform="translate(239 183) scale(0.75)"/>
+    <use href="#dot" transform="translate(199 197) scale(0.65)"/>
+    <use href="#dot" transform="translate(162 224) scale(0.8)"/>
+    <use href="#dot" transform="translate(112 252) scale(0.8)"/>
+  </g>
+  <g fill="#FFFFFF">
+    <use href="#spark" transform="translate(80 208) scale(0.65)"/>
+    <use href="#spark" transform="translate(72 268) scale(0.52)"/>
+    <use href="#spark" transform="translate(40 320) scale(0.72)"/>
+    <use href="#spark" transform="translate(137 283) scale(0.58)"/>
+    <use href="#spark" transform="translate(139 259) scale(0.6)"/>
+    <use href="#spark" transform="translate(281 181) scale(0.64)"/>
+    <use href="#spark" transform="translate(362 205) scale(0.55)"/>
+    <use href="#spark" transform="translate(406 255) scale(0.7)"/>
+    <use href="#spark" transform="translate(399 303) scale(0.55)"/>
+  </g>
+
+  <g fill="#FFFFFF">
+    <use href="#dot" transform="translate(181 211) scale(0.9)"/>
+    <use href="#spark" transform="translate(175 237) scale(0.72)"/>
+    <use href="#dot" transform="translate(174 265) scale(1.15)"/>
+    <use href="#spark" transform="translate(179 294) scale(0.65)"/>
+    <use href="#dot" transform="translate(190 321) scale(0.9)"/>
+
+    <use href="#spark" transform="translate(229 188) scale(0.55)"/>
+    <use href="#dot" transform="translate(222 218) scale(1.05)"/>
+    <use href="#spark" transform="translate(218 250) scale(0.8)"/>
+    <use href="#dot" transform="translate(221 283) scale(0.95)"/>
+    <use href="#spark" transform="translate(230 315) scale(0.72)"/>
+    <use href="#dot" transform="translate(242 341) scale(0.85)"/>
+
+    <use href="#spark" transform="translate(275 214) scale(0.7)"/>
+    <use href="#dot" transform="translate(273 248) scale(1.1)"/>
+    <use href="#spark" transform="translate(278 282) scale(0.82)"/>
+    <use href="#dot" transform="translate(289 316) scale(0.95)"/>
+    <use href="#spark" transform="translate(304 344) scale(0.62)"/>
+  </g>
+  <g fill="#5EEAD4">
+    <use href="#spark" transform="translate(328 190) scale(0.62)"/>
+    <use href="#dot" transform="translate(326 220) scale(1.05)"/>
+    <use href="#spark" transform="translate(330 251) scale(0.82)"/>
+    <use href="#dot" transform="translate(338 282) scale(1.05)"/>
+    <use href="#spark" transform="translate(350 313) scale(0.72)"/>
+    <use href="#dot" transform="translate(362 332) scale(0.9)"/>
+  </g>
+
+  <g fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-opacity="0.55" stroke-linejoin="round">
+    <path d="M273 340L247 385L293 356L304 347"/>
+    <path d="M363 292L380 296L395 285"/>
+  </g>
+  <g fill="#FFFFFF">
+    <use href="#spark" transform="translate(273 340) scale(0.5)"/>
+    <use href="#spark" transform="translate(247 385) scale(0.72)"/>
+    <use href="#dot" transform="translate(293 356) scale(0.9)"/>
+    <use href="#dot" transform="translate(363 292) scale(0.65)"/>
+    <use href="#dot" transform="translate(380 296) scale(0.75)"/>
+    <use href="#spark" transform="translate(395 285) scale(0.4)"/>
+  </g>
+  <use href="#spark" transform="translate(363 254) scale(0.82)" fill="#FBBF24"/>
+  <circle cx="363" cy="254" r="3.2" fill="#FFFFFF"/>
+  <circle cx="385" cy="272" r="2.3" fill="#5EEAD4" opacity="0.9"/>
+
+  <path d="M91 354C108 369 127 378 149 382" fill="none" stroke="#3B82F6" stroke-width="1.5" stroke-opacity="0.25" stroke-dasharray="2 8" stroke-linecap="round"/>
+  <path d="M361 159C380 153 397 153 414 158" fill="none" stroke="#5EEAD4" stroke-width="1.3" stroke-opacity="0.2" stroke-dasharray="2 7" stroke-linecap="round"/>
+</svg>

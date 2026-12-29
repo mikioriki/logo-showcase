@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Полосатый кит — маркерный стикер</title>
+  <desc id="desc">Весёлый синий кит с мятными полосами подмигивает и держит игральную кость. Неровный тёмный контур, белая стикерная обводка, брызги и звёзды на жёлтом фоне.</desc>
+  <defs>
+    <path id="doodle-whale" d="M164 235 C143 224 126 205 117 184 C99 191 77 187 60 174 C76 157 98 151 118 158 C111 137 115 114 129 96 C149 115 158 139 153 165 C181 126 229 105 282 107 C349 109 403 147 421 204 C439 262 414 317 361 345 C319 367 258 366 214 345 C173 325 151 282 164 235 Z"/>
+    <clipPath id="doodle-body-clip">
+      <use href="#doodle-whale"/>
+    </clipPath>
+  </defs>
+
+  <!-- Sunny sticker backing -->
+  <rect x="8" y="8" width="496" height="496" rx="78" fill="#0B1533"/>
+  <rect x="18" y="18" width="476" height="476" rx="68" fill="#FBBF24"/>
+  <path d="M55 101 C74 65 101 47 139 38 M373 472 C415 461 448 437 468 400" fill="none" stroke="#FFF3D6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M37 330 C31 291 34 263 43 237 M476 177 C481 205 480 231 475 253" fill="none" stroke="#0B1533" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+
+  <!-- Sparse background doodles -->
+  <g fill="none" stroke="#0B1533" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M75 287 C52 278 46 300 59 309 C72 318 88 305 79 296"/>
+    <path d="M402 391 C429 401 443 381 431 370 C421 361 408 370 416 379"/>
+    <path d="M187 74 L181 54 M205 79 L214 61 M165 84 L149 72"/>
+  </g>
+  <g fill="#FFF3D6" stroke="#0B1533" stroke-width="4">
+    <circle cx="90" cy="366" r="12"/>
+    <circle cx="120" cy="398" r="7"/>
+    <circle cx="416" cy="139" r="8"/>
+  </g>
+  <g fill="#5EEAD4" stroke="#0B1533" stroke-width="4" stroke-linejoin="round">
+    <path d="M71 107 C58 124 60 137 72 139 C85 137 86 124 71 107 Z"/>
+    <path d="M441 280 C429 295 431 307 442 309 C454 307 455 295 441 280 Z"/>
+  </g>
+
+  <!-- Star sticker -->
+  <path d="M393 64 L405 88 L432 91 L412 111 L417 139 L393 126 L368 139 L374 111 L353 91 L381 88 Z" fill="#FFF3D6" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M393 64 L405 88 L432 91 L412 111 L417 139 L393 126 L368 139 L374 111 L353 91 L381 88 Z" fill="#FB7185" stroke="#0B1533" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M386 88 L393 77 L400 90" fill="none" stroke="#FFF3D6" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- A broad white die-cut contour behind the whale -->
+  <use href="#doodle-whale" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <use href="#doodle-whale" fill="#3B82F6"/>
+
+  <!-- Bold, deliberately slightly uneven mint stripes -->
+  <g clip-path="url(#doodle-body-clip)" fill="#5EEAD4">
+    <path d="M180 137 C166 188 173 269 203 327 L227 345 C198 270 198 185 214 115 C202 120 190 128 180 137 Z"/>
+    <path d="M241 108 C225 175 229 282 254 360 L283 364 C257 278 258 177 272 106 C261 106 251 107 241 108 Z"/>
+    <path d="M307 115 C291 175 300 280 324 356 L350 349 C325 274 326 183 337 128 C327 122 317 118 307 115 Z"/>
+  </g>
+
+  <!-- Cream belly leaves the upper stripes clearly visible -->
+  <path d="M176 288 C225 315 318 328 400 286 C385 328 340 357 282 360 C233 361 194 337 176 288 Z" fill="#FFF3D6" clip-path="url(#doodle-body-clip)"/>
+  <path d="M184 292 C238 319 326 324 393 290" fill="none" stroke="#0B1533" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Main ink contour -->
+  <use href="#doodle-whale" fill="none" stroke="#0B1533" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Tail and body sketch marks -->
+  <g fill="none" stroke="#0B1533" stroke-linecap="round">
+    <path d="M78 171 Q98 164 116 171 M128 113 Q143 135 140 154" stroke-width="4"/>
+    <path d="M184 225 L175 242 M194 229 L185 249 M204 233 L196 252" stroke-width="4" opacity="0.65"/>
+    <path d="M222 334 L232 340 M239 340 L250 345 M304 346 L316 343" stroke-width="3.5" opacity="0.55"/>
+  </g>
+
+  <!-- Winking, smiling face -->
+  <ellipse cx="342" cy="194" rx="10" ry="13" fill="#0B1533" transform="rotate(-8 342 194)"/>
+  <circle cx="346" cy="189" r="3.5" fill="#FFFFFF"/>
+  <path d="M374 199 Q386 187 399 199" fill="none" stroke="#0B1533" stroke-width="7" stroke-linecap="round"/>
+  <path d="M328 170 Q340 163 351 169 M378 173 Q391 166 402 175" fill="none" stroke="#0B1533" stroke-width="4" stroke-linecap="round"/>
+  <path d="M344 241 C356 264 383 271 402 244 C398 275 384 290 367 285 C352 281 346 264 344 241 Z" fill="#0B1533" stroke="#0B1533" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M360 276 Q375 261 391 270 C383 284 371 290 360 276 Z" fill="#FB7185"/>
+  <path d="M354 246 Q374 255 393 246" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M405 220 C417 215 425 222 422 232 C419 242 406 242 401 234 C397 228 399 223 405 220 Z" fill="#FB7185"/>
+  <path d="M408 225 L416 229" stroke="#FFF3D6" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Flipper reaches toward the die; white outline keeps the sticker silhouette united -->
+  <path d="M272 298 C301 281 330 287 354 312 C339 337 313 348 283 334 C269 327 264 311 272 298 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M272 298 C301 281 330 287 354 312 C339 337 313 348 283 334 C269 327 264 311 272 298 Z" fill="#3B82F6" stroke="#0B1533" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M288 309 Q307 300 326 310" fill="none" stroke="#60A5FA" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Oversized five-pip die -->
+  <g transform="rotate(11 383 326)">
+    <rect x="340" y="283" width="86" height="86" rx="20" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20"/>
+    <rect x="340" y="283" width="86" height="86" rx="20" fill="#FFF3D6" stroke="#0B1533" stroke-width="7"/>
+    <path d="M351 299 Q363 289 378 292" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    <g fill="#0B1533">
+      <circle cx="360" cy="304" r="7"/>
+      <circle cx="406" cy="304" r="7"/>
+      <circle cx="383" cy="326" r="7"/>
+      <circle cx="360" cy="348" r="7"/>
+      <circle cx="406" cy="348" r="7"/>
+    </g>
+    <circle cx="383" cy="326" r="3" fill="#FB7185"/>
+  </g>
+
+  <!-- Motion ticks and tiny confetti, kept outside the face -->
+  <g fill="none" stroke="#0B1533" stroke-width="5" stroke-linecap="round">
+    <path d="M445 327 L461 334 M438 348 L449 361 M325 393 L322 411"/>
+    <path d="M156 384 L148 400 M174 390 L176 407"/>
+  </g>
+  <g fill="#FFFFFF" stroke="#0B1533" stroke-width="4" stroke-linejoin="round">
+    <path d="M250 402 L255 414 L268 418 L256 424 L253 437 L246 425 L233 422 L245 416 Z"/>
+  </g>
+  <g fill="#0B1533">
+    <circle cx="287" cy="417" r="4"/>
+    <circle cx="457" cy="248" r="4"/>
+    <circle cx="51" cy="213" r="4"/>
+  </g>
+</svg>

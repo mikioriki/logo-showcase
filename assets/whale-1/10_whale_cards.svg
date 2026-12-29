@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="t10 d10">
+  <title id="t10">Полосатый кит и игральные карты</title>
+  <desc id="d10">Полосатый кит подмигивает и выглядывает из-за веера из трёх игральных карт с червовой, пиковой и бубновой мастями.</desc>
+  <defs>
+    <clipPath id="body10">
+      <path d="M92 330C92 262 150 214 232 214C300 214 350 246 376 296C400 292 425 272 458 240C462 280 446 312 428 326C448 345 460 376 458 412C426 400 400 382 378 366C344 408 296 424 244 424C152 424 92 396 92 330Z"/>
+    </clipPath>
+    <radialGradient id="halo10" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity=".2"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skin10" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4F92F8"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="card10" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EAF2FF"/>
+    </linearGradient>
+    <filter id="cardShadow10" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#050B1F" flood-opacity=".5"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="#0B1533"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#0F1B3D"/>
+  <circle cx="256" cy="310" r="210" fill="url(#halo10)"/>
+
+  <!-- decorative sparkles -->
+  <path d="M88 146L94 161L110 163L98 175L101 191L88 183L75 191L78 175L66 163L82 161Z" fill="#FBBF24"/>
+  <path d="M442 104L448 118L463 120L452 131L455 146L442 138L429 146L432 131L421 120L436 118Z" fill="#5EEAD4"/>
+  <circle cx="460" cy="190" r="8" fill="none" stroke="#60A5FA" stroke-width="4"/>
+  <circle cx="74" cy="252" r="6" fill="#60A5FA" opacity=".8"/>
+
+  <!-- whale behind cards -->
+  <g transform="translate(-6 -10)">
+    <g clip-path="url(#body10)">
+      <path d="M92 330C92 262 150 214 232 214C300 214 350 246 376 296C400 292 425 272 458 240C462 280 446 312 428 326C448 345 460 376 458 412C426 400 400 382 378 366C344 408 296 424 244 424C152 424 92 396 92 330Z" fill="url(#skin10)"/>
+      <path d="M104 356C168 410 288 412 360 366C312 428 156 436 104 356Z" fill="#60A5FA" opacity=".55"/>
+      <path d="M252 196C238 286 244 370 270 446" fill="none" stroke="#FFFFFF" stroke-width="17" stroke-linecap="round" opacity=".92"/>
+      <path d="M312 214C300 298 308 380 332 446" fill="none" stroke="#FFFFFF" stroke-width="17" stroke-linecap="round" opacity=".92"/>
+      <path d="M368 244C358 316 366 386 386 438" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" opacity=".92"/>
+      <path d="M126 296C148 246 190 226 236 224" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".35"/>
+    </g>
+
+    <!-- two eyes: left open, right winking -->
+    <circle cx="166" cy="300" r="35" fill="#FFFFFF" stroke="#0B1533" stroke-width="6"/>
+    <circle cx="160" cy="306" r="18" fill="#0B1533"/>
+    <circle cx="168" cy="295" r="7" fill="#FFFFFF"/>
+    <circle cx="150" cy="313" r="3.3" fill="#FFFFFF" opacity=".85"/>
+    <path d="M128 254Q158 234 194 246" fill="none" stroke="#0B1533" stroke-width="9" stroke-linecap="round"/>
+    <path d="M224 300Q250 266 284 294" fill="none" stroke="#0B1533" stroke-width="9" stroke-linecap="round"/>
+    <path d="M280 284L296 276M272 274L284 262" stroke="#0B1533" stroke-width="7" stroke-linecap="round"/>
+    <path d="M220 244Q248 232 276 242" fill="none" stroke="#0B1533" stroke-width="9" stroke-linecap="round"/>
+
+    <!-- smile and cheeks -->
+    <path d="M124 348Q176 412 244 344Q216 378 180 382Q148 380 124 348Z" fill="#0B1533" stroke="#0B1533" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M160 376Q178 359 204 370Q190 384 174 384Q166 384 160 376Z" fill="#FB7185"/>
+    <ellipse cx="242" cy="332" rx="22" ry="12" fill="#FB7185" opacity=".6"/>
+    <ellipse cx="118" cy="336" rx="17" ry="10" fill="#FB7185" opacity=".6"/>
+
+    <!-- spout -->
+    <g fill="none" stroke="#60A5FA" stroke-width="10" stroke-linecap="round">
+      <path d="M236 208C230 182 218 164 198 154"/>
+      <path d="M244 206C248 178 262 160 282 150"/>
+    </g>
+    <circle cx="188" cy="142" r="8" fill="#5EEAD4"/>
+    <circle cx="294" cy="138" r="7" fill="#60A5FA"/>
+  </g>
+
+  <!-- three fanned cards -->
+  <g filter="url(#cardShadow10)">
+    <!-- left card: heart -->
+    <g transform="translate(340 402) rotate(-24) translate(-48 -70)">
+      <rect width="96" height="140" rx="14" fill="url(#card10)" stroke="#60A5FA" stroke-width="4"/>
+      <rect x="6" y="6" width="84" height="128" rx="10" fill="none" stroke="#DCE7FA" stroke-width="3"/>
+      <path d="M48 102C32 89 21 77 21 62C21 49 35 43 48 56C61 43 75 49 75 62C75 77 64 89 48 102Z" fill="#FB7185"/>
+      <path d="M24 34C19 30 16 27 16 23C16 19 20 17 24 20C28 17 32 19 32 23C32 27 29 30 24 34Z" fill="#FB7185"/>
+      <path d="M72 120C67 116 64 113 64 109C64 105 68 103 72 106C76 103 80 105 80 109C80 113 77 116 72 120Z" fill="#FB7185"/>
+    </g>
+    <!-- right card: diamond -->
+    <g transform="translate(426 402) rotate(22) translate(-48 -70)">
+      <rect width="96" height="140" rx="14" fill="url(#card10)" stroke="#60A5FA" stroke-width="4"/>
+      <rect x="6" y="6" width="84" height="128" rx="10" fill="none" stroke="#DCE7FA" stroke-width="3"/>
+      <path d="M48 42L68 74L48 106L28 74Z" fill="#FBBF24"/>
+      <path d="M48 56L59 74L48 92L37 74Z" fill="#FFF3C4" opacity=".75"/>
+      <path d="M24 30L30 38L24 46L18 38Z" fill="#3B82F6"/>
+      <path d="M72 102L78 110L72 118L66 110Z" fill="#3B82F6"/>
+    </g>
+    <!-- center card: spade -->
+    <g transform="translate(384 384) rotate(-2) translate(-48 -70)">
+      <rect width="96" height="140" rx="14" fill="url(#card10)" stroke="#60A5FA" stroke-width="4"/>
+      <rect x="6" y="6" width="84" height="128" rx="10" fill="none" stroke="#DCE7FA" stroke-width="3"/>
+      <path d="M48 44C37 60 22 71 22 86C22 97 32 103 42 99C44 98 45 96 46 94C46 104 42 112 35 120L61 120C54 112 50 104 50 94C51 96 52 98 54 99C64 103 74 97 74 86C74 71 59 60 48 44Z" fill="#0F1B3D"/>
+      <path d="M26 76C28 68 33 63 39 58C35 64 31 70 30 78Z" fill="#60A5FA" opacity=".55"/>
+      <path d="M24 30C21 27 18 25 18 22C18 18 22 17 24 20C26 17 30 18 30 22C30 25 27 27 24 30Z" fill="#3B82F6"/>
+      <path d="M72 104C69 101 66 99 66 96C66 92 70 91 72 94C74 91 78 92 78 96C78 99 75 101 72 104Z" fill="#3B82F6"/>
+    </g>
+  </g>
+</svg>

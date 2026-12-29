@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Полосатый кит с геймпадом</title>
+  <desc id="desc">Довольный полосатый кит обнимает большой светлый геймпад с крестовиной и четырьмя цветными кнопками.</desc>
+  <defs>
+    <linearGradient id="bg" x1="70" y1="28" x2="438" y2="486" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(268 254) rotate(90) scale(218)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5EEAD4" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="208" y1="116" x2="328" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset=".5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#2F73DD"/>
+    </linearGradient>
+    <clipPath id="bodyClip">
+      <path d="M116 230C121 172 183 134 270 130C347 126 407 158 430 206C454 257 425 302 365 325C304 349 222 338 169 304C134 281 113 256 116 230Z"/>
+    </clipPath>
+  </defs>
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#bg)"/>
+  <rect x="9" y="9" width="494" height="494" rx="111" fill="none" stroke="#FFFFFF" stroke-opacity=".07" stroke-width="2"/>
+  <circle cx="268" cy="254" r="218" fill="url(#halo)"/>
+  <path d="M277 132C264 111 265 91 279 74C293 92 292 114 277 132Z" fill="#5EEAD4"/>
+  <path d="M247 119C231 109 226 96 230 82C245 88 256 102 247 119Z" fill="#60A5FA"/>
+  <circle cx="321" cy="81" r="11" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+  <path d="M132 220C107 211 94 191 94 166C71 170 52 186 48 208C71 205 90 214 100 228C79 236 65 251 62 271C91 270 116 259 134 240Z" fill="url(#body)" stroke="#0B1533" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M66 197C84 195 100 204 111 217" fill="none" stroke="#5EEAD4" stroke-width="14" stroke-linecap="round"/>
+  <path d="M116 230C121 172 183 134 270 130C347 126 407 158 430 206C454 257 425 302 365 325C304 349 222 338 169 304C134 281 113 256 116 230Z" fill="url(#body)" stroke="#0B1533" stroke-width="8" stroke-linejoin="round"/>
+  <g clip-path="url(#bodyClip)">
+    <path d="M102 207C207 236 331 232 437 195L447 232C336 269 210 269 105 240Z" fill="#5EEAD4"/>
+    <path d="M105 260C211 292 335 288 432 250L420 291C320 323 211 322 124 294Z" fill="#FFFFFF"/>
+    <path d="M148 169C202 135 274 130 333 144" fill="none" stroke="#FFFFFF" stroke-opacity=".2" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <circle cx="363" cy="190" r="23" fill="#FFFFFF"/>
+  <circle cx="369" cy="194" r="11" fill="#0B1533"/>
+  <circle cx="374" cy="188" r="4" fill="#FFFFFF"/>
+  <ellipse cx="394" cy="226" rx="16" ry="9" fill="#FB7185"/>
+  <path d="M342 233C357 253 383 256 401 235C398 265 374 279 353 263C346 257 342 246 342 233Z" fill="#0B1533" stroke="#0B1533" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M361 263C371 252 387 253 394 260C384 271 371 272 361 263Z" fill="#FB7185"/>
+  <path d="M173 286C146 286 130 304 122 335L104 400C98 422 121 436 137 420L182 376C197 364 214 358 234 358H302C322 358 340 364 355 376L399 420C415 436 438 422 432 400L414 335C406 304 390 286 363 286C333 286 319 300 297 300H239C217 300 203 286 173 286Z" fill="#FFFFFF" stroke="#0B1533" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M183 310H199V326H215V342H199V358H183V342H167V326H183V310Z" fill="#0F1B3D"/>
+  <circle cx="341" cy="316" r="13" fill="#FBBF24" stroke="#0B1533" stroke-width="4"/>
+  <circle cx="370" cy="341" r="13" fill="#FB7185" stroke="#0B1533" stroke-width="4"/>
+  <circle cx="341" cy="366" r="13" fill="#5EEAD4" stroke="#0B1533" stroke-width="4"/>
+  <circle cx="312" cy="341" r="13" fill="#60A5FA" stroke="#0B1533" stroke-width="4"/>
+  <rect x="244" y="320" width="43" height="16" rx="8" fill="#0F1B3D"/>
+  <circle cx="258" cy="328" r="3" fill="#5EEAD4"/>
+  <circle cx="273" cy="328" r="3" fill="#FBBF24"/>
+  <path d="M150 290C124 287 103 306 99 336C116 331 132 338 143 352C155 333 158 309 150 290Z" fill="#60A5FA" stroke="#0B1533" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M386 289C412 286 432 305 437 334C420 330 404 337 393 351C381 332 378 308 386 289Z" fill="#60A5FA" stroke="#0B1533" stroke-width="8" stroke-linejoin="round"/>
+</svg>

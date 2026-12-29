@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Синий Бублик — маскот в наушниках</title>
+  <desc id="desc">Добрый подмигивающий синий бублик в большой игровой гарнитуре с микрофоном.</desc>
+  <defs>
+    <linearGradient id="dough" x1="150" y1="119" x2="355" y2="418" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.48" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#0B1533"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#0F1B3D"/>
+  <path d="M116 248C116 127 169 67 256 67C343 67 396 127 396 248" fill="none" stroke="#60A5FA" stroke-width="38" stroke-linecap="round"/>
+  <path d="M128 221C137 128 181 92 256 92C331 92 375 128 384 221" fill="none" stroke="#0B1533" stroke-width="12" stroke-linecap="round"/>
+  <path fill="url(#dough)" fill-rule="evenodd" d="M256 111C337 109 398 161 405 236C414 317 360 386 282 403C199 421 123 372 109 296C94 214 147 136 225 116C235 113 246 112 256 111ZM256 177C222 176 197 197 195 226C193 257 219 279 255 281C291 282 318 261 320 231C322 200 293 178 256 177Z"/>
+  <path d="M141 225C153 184 183 155 222 144" fill="none" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="13" stroke-linecap="round"/>
+  <path d="M181 292Q204 270 227 292" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="310" cy="289" rx="23" ry="28" fill="#FFFFFF"/>
+  <ellipse cx="315" cy="294" rx="10" ry="14" fill="#0F1B3D"/>
+  <circle cx="320" cy="286" r="4" fill="#FFFFFF"/>
+  <path d="M222 335Q256 369 291 334" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+  <path d="M237 351Q256 365 275 350" fill="none" stroke="#5EEAD4" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#60A5FA" opacity="0.72">
+    <ellipse cx="166" cy="326" rx="23" ry="12"/>
+    <ellipse cx="346" cy="326" rx="23" ry="12"/>
+  </g>
+  <path d="M87 220Q87 199 108 199H129Q150 199 150 220V326Q150 347 129 347H108Q87 347 87 326Z" fill="#60A5FA"/>
+  <rect x="101" y="219" width="35" height="108" rx="17.5" fill="#0F1B3D"/>
+  <rect x="109" y="235" width="19" height="76" rx="9.5" fill="#3B82F6"/>
+  <path d="M362 220Q362 199 383 199H404Q425 199 425 220V326Q425 347 404 347H383Q362 347 362 326Z" fill="#60A5FA"/>
+  <rect x="376" y="219" width="35" height="108" rx="17.5" fill="#0F1B3D"/>
+  <rect x="384" y="235" width="19" height="76" rx="9.5" fill="#3B82F6"/>
+  <circle cx="399" cy="306" r="7" fill="#FBBF24"/>
+  <path d="M408 342C407 390 371 418 320 407" fill="none" stroke="#60A5FA" stroke-width="12" stroke-linecap="round"/>
+  <rect x="286" y="394" width="48" height="24" rx="12" fill="#5EEAD4" stroke="#0F1B3D" stroke-width="5"/>
+</svg>

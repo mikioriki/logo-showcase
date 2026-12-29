@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Синий Бублик — маскот с геймпадом</title>
+  <desc id="desc">Добрый синий бублик с большими глазами держит белый геймпад с синей крестовиной и разноцветными кнопками.</desc>
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientTransform="translate(202 146) rotate(51) scale(430)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </radialGradient>
+    <linearGradient id="dough" x1="145" y1="82" x2="353" y2="355" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.48" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="239" r="184" fill="none" stroke="#60A5FA" stroke-opacity="0.08" stroke-width="2"/>
+  <path d="M82 116L87 130L101 135L87 140L82 154L77 140L63 135L77 130Z" fill="#FBBF24"/>
+  <path d="M418 111V137M405 124H431" fill="none" stroke="#5EEAD4" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="418" cy="176" r="5" fill="#60A5FA"/>
+  <ellipse cx="256" cy="435" rx="145" ry="20" fill="#0B1533" opacity="0.72"/>
+  <path d="M126 284C91 298 89 344 137 370M386 284C421 298 423 344 375 370" fill="none" stroke="#3B82F6" stroke-width="28" stroke-linecap="round"/>
+  <path fill="url(#dough)" fill-rule="evenodd" d="M256 62C344 60 409 116 416 196C425 283 367 352 282 365C190 379 107 327 94 244C79 152 140 77 227 64C237 63 247 62 256 62ZM256 119C221 118 197 139 196 164C195 192 220 211 255 212C290 213 316 193 316 166C317 139 291 120 256 119Z"/>
+  <path d="M132 166C146 124 181 99 221 91" fill="none" stroke="#FFFFFF" stroke-opacity="0.36" stroke-width="15" stroke-linecap="round"/>
+  <ellipse cx="195" cy="237" rx="31" ry="38" fill="#FFFFFF"/>
+  <ellipse cx="317" cy="237" rx="31" ry="38" fill="#FFFFFF"/>
+  <ellipse cx="202" cy="244" rx="13" ry="17" fill="#0F1B3D"/>
+  <ellipse cx="310" cy="244" rx="13" ry="17" fill="#0F1B3D"/>
+  <circle cx="207" cy="237" r="5" fill="#FFFFFF"/>
+  <circle cx="315" cy="237" r="5" fill="#FFFFFF"/>
+  <circle cx="151" cy="278" r="15" fill="#60A5FA" opacity="0.72"/>
+  <circle cx="361" cy="278" r="15" fill="#60A5FA" opacity="0.72"/>
+  <path d="M216 280C223 326 289 326 296 280C273 291 239 291 216 280Z" fill="#0F1B3D"/>
+  <path d="M238 310C249 300 267 300 278 310C266 321 250 322 238 310Z" fill="#5EEAD4"/>
+  <path d="M164 323C145 323 132 338 127 361L116 407C111 431 137 443 153 425L183 392H329L359 425C375 443 401 431 396 407L385 361C380 338 367 323 348 323C320 323 305 335 256 335C207 335 192 323 164 323Z" fill="#FFFFFF" stroke="#60A5FA" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="169" y="341" width="18" height="48" rx="5" fill="#3B82F6"/>
+  <rect x="154" y="356" width="48" height="18" rx="5" fill="#3B82F6"/>
+  <circle cx="334" cy="349" r="11" fill="#FBBF24"/>
+  <circle cx="357" cy="371" r="11" fill="#5EEAD4"/>
+  <circle cx="311" cy="371" r="11" fill="#60A5FA"/>
+  <rect x="231" y="357" width="20" height="7" rx="3.5" fill="#60A5FA"/>
+  <rect x="261" y="357" width="20" height="7" rx="3.5" fill="#60A5FA"/>
+  <circle cx="256" cy="379" r="10" fill="none" stroke="#3B82F6" stroke-width="5"/>
+  <circle cx="134" cy="371" r="17" fill="#3B82F6" stroke="#60A5FA" stroke-width="4"/>
+  <circle cx="378" cy="371" r="17" fill="#3B82F6" stroke="#60A5FA" stroke-width="4"/>
+</svg>

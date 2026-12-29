@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Полосатый кит — лента</title>
+  <desc id="desc">Одна непрерывная разноцветная лента закручивается в кита с хвостом и фонтанчиком на тёмно-синем фоне.</desc>
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(340 170) rotate(121) scale(520)">
+      <stop stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </radialGradient>
+    <linearGradient id="ribbon-colors" x1="32" y1="24" x2="136" y2="128" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="0.22" stop-color="#3B82F6"/>
+      <stop offset="0.25" stop-color="#60A5FA"/>
+      <stop offset="0.47" stop-color="#60A5FA"/>
+      <stop offset="0.50" stop-color="#5EEAD4"/>
+      <stop offset="0.72" stop-color="#5EEAD4"/>
+      <stop offset="0.75" stop-color="#FFFFFF"/>
+      <stop offset="0.97" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <filter id="ribbon-shadow" x="-30%" y="-30%" width="170%" height="180%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#020617" flood-opacity="0.48"/>
+    </filter>
+    <path id="ribbon-line" d="M397 111C381 94 353 102 348 124C342 150 368 161 366 183C364 205 380 219 394 238C425 280 405 328 363 348C313 372 245 354 204 319C177 296 158 276 137 266C114 255 89 259 68 274C72 242 93 219 121 213C102 193 93 167 99 141C130 153 151 177 158 207C165 235 184 245 208 233C250 212 291 202 329 211C348 215 361 205 366 183"/>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <use href="#ribbon-line" fill="none" stroke="url(#ribbon-colors)" stroke-width="56" stroke-linecap="round" stroke-linejoin="round" filter="url(#ribbon-shadow)"/>
+  <circle cx="363" cy="261" r="6" fill="#FBBF24"/>
+</svg>

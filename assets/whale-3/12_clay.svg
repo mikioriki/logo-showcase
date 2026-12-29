@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="warmBg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(135 91) rotate(45) scale(520)">
+      <stop stop-color="#FFFCF3"/>
+      <stop offset="0.58" stop-color="#FFF3D6"/>
+      <stop offset="1" stop-color="#F2D7AA"/>
+    </radialGradient>
+    <linearGradient id="bodyClay" x1="132" y1="175" x2="361" y2="369" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#85C2FF"/>
+      <stop offset="0.43" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#3477D7"/>
+    </linearGradient>
+    <linearGradient id="finClay" x1="235" y1="309" x2="269" y2="357" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#2F6CC5"/>
+    </linearGradient>
+    <linearGradient id="creamClay" x1="212" y1="167" x2="255" y2="363" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#FFF3D6"/>
+      <stop offset="1" stop-color="#E9D5AC"/>
+    </linearGradient>
+    <linearGradient id="mintClay" x1="289" y1="178" x2="332" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C2F9EC"/>
+      <stop offset="0.48" stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#38BDAE"/>
+    </linearGradient>
+    <radialGradient id="bead" cx="0" cy="0" r="1" gradientUnits="objectBoundingBox" gradientTransform="translate(0.34 0.25) rotate(53) scale(0.83)">
+      <stop stop-color="#344463"/>
+      <stop offset="0.55" stop-color="#14213F"/>
+      <stop offset="1" stop-color="#080F24"/>
+    </radialGradient>
+    <radialGradient id="mintBall" cx="0" cy="0" r="1" gradientUnits="objectBoundingBox" gradientTransform="translate(0.3 0.24) rotate(48) scale(0.85)">
+      <stop stop-color="#C9FAEF"/>
+      <stop offset="0.6" stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#3DB9AA"/>
+    </radialGradient>
+    <radialGradient id="blueBall" cx="0" cy="0" r="1" gradientUnits="objectBoundingBox" gradientTransform="translate(0.3 0.24) rotate(48) scale(0.85)">
+      <stop stop-color="#B9DCFF"/>
+      <stop offset="0.6" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </radialGradient>
+    <linearGradient id="yellowClay" x1="353" y1="91" x2="396" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE59A"/>
+      <stop offset="0.55" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#DB9B18"/>
+    </linearGradient>
+    <radialGradient id="dent" cx="0" cy="0" r="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#174D9D" stop-opacity="0.2"/>
+      <stop offset="0.58" stop-color="#174D9D" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#174D9D" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="roughEdge" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="11" result="roughness"/>
+      <feDisplacementMap in="SourceGraphic" in2="roughness" scale="2.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="clayShadow" x="45" y="70" width="450" height="360" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="13" stdDeviation="12" flood-color="#8D612B" flood-opacity="0.22"/>
+    </filter>
+    <filter id="smallShadow" x="-50%" y="-50%" width="200%" height="220%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#8D612B" flood-opacity="0.2"/>
+    </filter>
+    <filter id="blur12" x="-30%" y="-100%" width="160%" height="300%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="blur5" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="4"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="bodyClip">
+      <path d="M91 270C84 222 120 181 181 164C247 145 316 163 353 207C373 231 381 252 399 253C420 254 436 231 441 202C459 220 463 246 449 269C466 273 479 286 482 305C459 312 436 306 418 294C394 339 337 368 268 374C192 381 124 351 99 309C92 297 89 283 91 270Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#warmBg)"/>
+  <rect width="512" height="512" filter="url(#grain)" opacity="0.035" style="mix-blend-mode:multiply"/>
+
+  <!-- Quiet handmade background marks -->
+  <path d="M-24 405C64 369 123 388 180 430C237 472 309 474 374 435C429 402 474 398 536 423" stroke="#DDBB83" stroke-width="3" stroke-linecap="round" opacity="0.32"/>
+  <path d="M-8 426C65 400 114 412 153 441" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.38"/>
+  <circle cx="69" cy="226" r="5" fill="#E7C996"/>
+  <circle cx="449" cy="391" r="4" fill="#E7C996"/>
+
+  <!-- Warm, diffused contact shadow -->
+  <ellipse cx="278" cy="392" rx="171" ry="25" fill="#8B662F" opacity="0.22" filter="url(#blur12)"/>
+  <ellipse cx="271" cy="389" rx="127" ry="13" fill="#71502A" opacity="0.13" filter="url(#blur5)"/>
+
+  <!-- Clay water spout: soft, slightly uneven handmade blobs -->
+  <g filter="url(#smallShadow)">
+    <path d="M199 172C181 151 162 143 143 149C145 132 161 123 178 130C195 137 204 151 211 166Z" fill="url(#mintClay)" filter="url(#roughEdge)"/>
+    <path d="M203 168C198 143 202 113 220 96C236 114 234 142 221 169Z" fill="url(#bodyClay)" filter="url(#roughEdge)"/>
+    <path d="M215 171C229 148 249 134 270 139C264 158 246 172 224 178Z" fill="url(#mintClay)" filter="url(#roughEdge)"/>
+    <circle cx="143" cy="126" r="12" fill="url(#mintBall)"/>
+    <circle cx="264" cy="111" r="9" fill="url(#blueBall)"/>
+    <path d="M210 131C211 119 215 111 220 106" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.2"/>
+  </g>
+
+  <!-- A puffy clay star and little bubbles -->
+  <g filter="url(#smallShadow)">
+    <path d="M374 77C380 77 383 93 388 98C393 102 408 99 412 105C415 111 400 120 398 126C396 132 403 146 399 151C394 155 381 145 375 145C368 145 355 155 350 150C346 145 354 132 351 126C348 120 334 111 337 105C340 99 357 102 362 98C367 93 369 77 374 77Z" fill="url(#yellowClay)" filter="url(#roughEdge)"/>
+    <path d="M361 105C365 101 369 93 372 86" stroke="#FFF7D6" stroke-width="6" stroke-linecap="round" opacity="0.36"/>
+    <path d="M369 128C373 121 384 120 389 126M372 134C377 130 383 130 387 133" stroke="#A86E09" stroke-width="2" stroke-linecap="round" opacity="0.17"/>
+  </g>
+  <g filter="url(#smallShadow)">
+    <circle cx="102" cy="153" r="18" fill="url(#mintBall)" filter="url(#roughEdge)"/>
+    <circle cx="427" cy="166" r="11" fill="url(#blueBall)" filter="url(#roughEdge)"/>
+    <circle cx="414" cy="356" r="15" fill="url(#mintBall)" filter="url(#roughEdge)"/>
+    <circle cx="78" cy="328" r="9" fill="url(#blueBall)"/>
+  </g>
+  <path d="M94 145C97 141 101 139 105 140M409 350C412 347 416 347 419 349" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.35"/>
+
+  <!-- Main whale, modelled as one soft lump with applied clay strips -->
+  <g filter="url(#clayShadow)">
+    <path d="M91 270C84 222 120 181 181 164C247 145 316 163 353 207C373 231 381 252 399 253C420 254 436 231 441 202C459 220 463 246 449 269C466 273 479 286 482 305C459 312 436 306 418 294C394 339 337 368 268 374C192 381 124 351 99 309C92 297 89 283 91 270Z" fill="url(#bodyClay)" filter="url(#roughEdge)"/>
+
+    <g clip-path="url(#bodyClip)">
+      <!-- Broad strips remain legible at favicon size -->
+      <path d="M211 151C194 216 200 305 229 369L270 382C239 303 239 218 254 151Z" fill="url(#creamClay)" filter="url(#roughEdge)"/>
+      <path d="M289 157C273 224 279 313 305 366L342 353C315 292 315 223 328 177Z" fill="url(#mintClay)" filter="url(#roughEdge)"/>
+      <path d="M396 235C401 265 418 292 441 307L464 311C441 282 428 254 430 224Z" fill="url(#creamClay)" filter="url(#roughEdge)"/>
+
+      <!-- Soft seams where the strips were pressed into the body -->
+      <path d="M254 161C239 229 243 310 270 374M328 184C315 239 320 307 342 350" stroke="#0F1B3D" stroke-width="5" stroke-linecap="round" opacity="0.09" filter="url(#blur5)"/>
+      <path d="M215 170C204 225 209 293 229 340M293 182C283 232 288 297 305 337" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.18"/>
+
+      <!-- Diffused top light and a matte underside, never a glossy specular -->
+      <path d="M111 239C130 190 191 169 244 170C276 170 301 177 320 190C251 179 176 203 131 254Z" fill="#FFFFFF" opacity="0.16" filter="url(#blur12)"/>
+      <path d="M90 306C142 354 218 365 287 353C351 342 392 315 421 283C400 345 338 382 259 389C179 396 112 359 90 306Z" fill="#164B98" opacity="0.17" filter="url(#blur12)"/>
+
+      <!-- Tiny thumb dents -->
+      <ellipse cx="119" cy="294" rx="25" ry="19" fill="url(#dent)" transform="rotate(24 119 294)"/>
+      <ellipse cx="330" cy="203" rx="22" ry="15" fill="url(#dent)" transform="rotate(28 330 203)"/>
+      <ellipse cx="183" cy="324" rx="19" ry="13" fill="url(#dent)" transform="rotate(18 183 324)"/>
+
+      <!-- Fingerprint ridges pressed gently into the clay -->
+      <g stroke="#0F1B3D" stroke-width="2.1" stroke-linecap="round" opacity="0.12">
+        <path d="M118 207C120 189 140 181 155 190C166 197 168 211 161 220"/>
+        <path d="M124 208C126 196 139 191 149 196C157 201 158 211 154 217"/>
+        <path d="M131 207C133 201 141 199 146 203C150 206 150 211 148 214"/>
+        <path d="M162 325C166 312 182 307 194 314C203 320 204 331 199 339"/>
+        <path d="M169 326C172 318 182 316 189 320C195 324 195 331 192 335"/>
+        <path d="M323 209C327 198 341 195 350 203C356 209 355 218 351 224"/>
+        <path d="M330 210C333 204 341 204 345 208C349 212 347 217 345 219"/>
+      </g>
+      <g stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.13" transform="translate(0 2)">
+        <path d="M118 207C120 189 140 181 155 190C166 197 168 211 161 220"/>
+        <path d="M162 325C166 312 182 307 194 314C203 320 204 331 199 339"/>
+        <path d="M323 209C327 198 341 195 350 203C356 209 355 218 351 224"/>
+      </g>
+
+      <!-- Fine matte grain across all clay colours -->
+      <rect x="82" y="145" width="410" height="246" filter="url(#grain)" opacity="0.075" style="mix-blend-mode:soft-light"/>
+    </g>
+
+    <!-- Squishy side flipper -->
+    <path d="M218 337C222 314 248 303 272 312C282 316 284 325 278 337C267 358 244 366 225 354C219 350 216 344 218 337Z" fill="url(#finClay)" filter="url(#roughEdge)"/>
+    <path d="M231 329C240 318 254 315 265 319" stroke="#B9DCFF" stroke-width="5" stroke-linecap="round" opacity="0.24"/>
+    <path d="M239 346C248 349 260 344 265 337" stroke="#174D9D" stroke-width="2.5" stroke-linecap="round" opacity="0.17"/>
+
+    <!-- Big, kind bead eyes -->
+    <ellipse cx="143" cy="254" rx="20" ry="12" fill="#1B569F" opacity="0.13" filter="url(#blur5)"/>
+    <ellipse cx="190" cy="248" rx="19" ry="11" fill="#1B569F" opacity="0.12" filter="url(#blur5)"/>
+    <circle cx="141" cy="242" r="17" fill="url(#bead)"/>
+    <circle cx="188" cy="236" r="16" fill="url(#bead)"/>
+    <circle cx="136" cy="236" r="4.6" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="183" cy="231" r="4.2" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="146" cy="248" r="2" fill="#8FBFF7" opacity="0.45"/>
+    <circle cx="193" cy="242" r="1.8" fill="#8FBFF7" opacity="0.45"/>
+
+    <!-- Blush and an impressed smile -->
+    <ellipse cx="116" cy="278" rx="18" ry="11" fill="#FB7185" opacity="0.62" filter="url(#blur5)"/>
+    <ellipse cx="210" cy="272" rx="18" ry="11" fill="#FB7185" opacity="0.58" filter="url(#blur5)"/>
+    <ellipse cx="116" cy="276" rx="13" ry="7" fill="#FB7185" opacity="0.48"/>
+    <ellipse cx="209" cy="270" rx="13" ry="7" fill="#FB7185" opacity="0.44"/>
+    <path d="M143 282C155 296 177 297 190 281" stroke="#0B1533" stroke-width="6" stroke-linecap="round"/>
+    <path d="M145 286C157 298 176 298 188 286" stroke="#B9DCFF" stroke-width="2" stroke-linecap="round" opacity="0.28"/>
+
+    <!-- A couple of almost invisible handling marks -->
+    <path d="M104 259C101 267 101 275 104 281M370 293C374 298 378 301 383 303" stroke="#0F1B3D" stroke-width="2.5" stroke-linecap="round" opacity="0.12"/>
+  </g>
+</svg>

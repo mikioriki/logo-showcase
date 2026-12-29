@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Глянцевый объёмный полосатый кит с мятными пузырями и жёлтой звездой">
+  <defs>
+    <linearGradient id="icon-bg" x1="70" y1="45" x2="442" y2="478" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#142852"/>
+      <stop offset="0.5" stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#080F27"/>
+    </linearGradient>
+    <radialGradient id="ambient" cx="0" cy="0" r="1" gradientTransform="translate(264 235) rotate(90) scale(221 230)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body-blue" x1="206" y1="151" x2="353" y2="357" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8BC4FF"/>
+      <stop offset="0.25" stop-color="#60A5FA"/>
+      <stop offset="0.63" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1E4FB7"/>
+    </linearGradient>
+    <linearGradient id="tail-blue" x1="91" y1="180" x2="146" y2="310" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#75B7FF"/>
+      <stop offset="0.48" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#2459C5"/>
+    </linearGradient>
+    <linearGradient id="fin-blue" x1="219" y1="302" x2="255" y2="354" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#74B8FF"/>
+      <stop offset="0.48" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1D4EB4"/>
+    </linearGradient>
+    <linearGradient id="pearl-stripe" x1="240" y1="219" x2="277" y2="337" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.52" stop-color="#EAF7FF"/>
+      <stop offset="1" stop-color="#A9D9F7"/>
+    </linearGradient>
+    <linearGradient id="mint-stripe" x1="250" y1="283" x2="280" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7FFF6"/>
+      <stop offset="0.52" stop-color="#8DF4E2"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <linearGradient id="top-gloss" x1="215" y1="146" x2="246" y2="215" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.74"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bottom-shade" x1="286" y1="199" x2="286" y2="367" gradientUnits="userSpaceOnUse">
+      <stop offset="0.45" stop-color="#07132F" stop-opacity="0"/>
+      <stop offset="1" stop-color="#07132F" stop-opacity="0.4"/>
+    </linearGradient>
+    <radialGradient id="eye-dark" cx="0" cy="0" r="1" gradientTransform="translate(349 193) rotate(52) scale(43)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#294777"/>
+      <stop offset="0.45" stop-color="#102448"/>
+      <stop offset="1" stop-color="#030919"/>
+    </radialGradient>
+    <radialGradient id="mint-bubble" cx="0" cy="0" r="1" gradientTransform="translate(264 89) rotate(48) scale(26)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E5FFF9"/>
+      <stop offset="0.28" stop-color="#99F6E4"/>
+      <stop offset="0.72" stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#20BDA9"/>
+    </radialGradient>
+    <linearGradient id="star-gold" x1="371" y1="75" x2="403" y2="127" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF3B0"/>
+      <stop offset="0.4" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#E89512"/>
+    </linearGradient>
+    <clipPath id="glossy-body-clip">
+      <path d="M150 249C150 181 211 137 303 137C376 137 423 171 431 226C442 293 400 337 338 353C275 369 209 349 174 316C157 299 150 275 150 249Z"/>
+    </clipPath>
+    <filter id="whale-shadow" x="-30%" y="-30%" width="160%" height="180%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="15" stdDeviation="13" flood-color="#020617" flood-opacity="0.58"/>
+    </filter>
+    <filter id="ground-blur" x="-30%" y="-100%" width="160%" height="300%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <filter id="eye-halo" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="accent-shadow" x="-80%" y="-80%" width="260%" height="260%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="url(#icon-bg)"/>
+  <rect x="17" y="17" width="478" height="478" rx="95" fill="none" stroke="#B9D9FF" stroke-opacity="0.09" stroke-width="2"/>
+  <ellipse cx="256" cy="239" rx="230" ry="221" fill="url(#ambient)"/>
+  <path d="M50 183C76 91 150 43 249 36C152 60 93 111 50 183Z" fill="#FFFFFF" opacity="0.035"/>
+
+  <ellipse cx="257" cy="392" rx="143" ry="18" fill="#020617" opacity="0.72" filter="url(#ground-blur)"/>
+  <ellipse cx="257" cy="389" rx="99" ry="8" fill="#020617" opacity="0.35" filter="url(#ground-blur)"/>
+
+  <!-- Floating game-like accents -->
+  <g filter="url(#accent-shadow)">
+    <circle cx="271" cy="98" r="19" fill="url(#mint-bubble)"/>
+    <ellipse cx="265" cy="91" rx="6" ry="4" fill="#FFFFFF" opacity="0.82" transform="rotate(-35 265 91)"/>
+    <circle cx="232" cy="113" r="9" fill="url(#mint-bubble)"/>
+    <circle cx="229" cy="110" r="2.5" fill="#FFFFFF" opacity="0.8"/>
+    <path d="M386 64C392 84 402 94 423 100C402 107 392 117 386 137C379 117 369 107 349 100C369 94 379 84 386 64Z" fill="url(#star-gold)"/>
+    <path d="M383 78C386 87 391 92 400 95C389 94 383 90 383 78Z" fill="#FFFFFF" opacity="0.72"/>
+  </g>
+
+  <g filter="url(#whale-shadow)">
+    <!-- Rounded tail, no contour outline -->
+    <path d="M172 235C145 236 128 220 114 194C102 172 82 166 63 177C70 199 76 226 99 248C75 266 66 291 68 318C89 326 109 313 122 293C137 271 151 266 178 273Z" fill="url(#tail-blue)"/>
+    <path d="M76 184C87 180 99 187 108 202C118 220 130 233 145 239C119 232 99 214 76 184Z" fill="#C9E8FF" opacity="0.35"/>
+    <path d="M79 303C90 304 102 295 113 280C124 265 138 257 153 257C126 267 108 294 79 303Z" fill="#5EEAD4" opacity="0.28"/>
+
+    <!-- Capsule body -->
+    <path d="M150 249C150 181 211 137 303 137C376 137 423 171 431 226C442 293 400 337 338 353C275 369 209 349 174 316C157 299 150 275 150 249Z" fill="url(#body-blue)"/>
+
+    <g clip-path="url(#glossy-body-clip)">
+      <path d="M130 238C235 213 347 218 450 243V274C340 249 234 247 130 270Z" fill="url(#pearl-stripe)"/>
+      <path d="M130 303C237 278 346 285 450 310V337C345 315 237 310 130 333Z" fill="url(#mint-stripe)"/>
+      <path d="M132 239C238 216 346 221 443 244" fill="none" stroke="#FFFFFF" stroke-opacity="0.48" stroke-width="4" stroke-linecap="round"/>
+      <path d="M141 305C240 284 343 290 439 311" fill="none" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="3" stroke-linecap="round"/>
+      <rect x="130" y="130" width="325" height="244" fill="url(#bottom-shade)"/>
+      <ellipse cx="393" cy="191" rx="69" ry="57" fill="#CFE9FF" opacity="0.11"/>
+    </g>
+
+    <!-- Soft moulded highlights -->
+    <path d="M170 211C193 158 259 142 327 151C273 159 217 177 170 211Z" fill="url(#top-gloss)"/>
+    <ellipse cx="216" cy="171" rx="43" ry="14" fill="#FFFFFF" opacity="0.26" transform="rotate(-23 216 171)"/>
+    <ellipse cx="202" cy="166" rx="16" ry="5" fill="#FFFFFF" opacity="0.48" transform="rotate(-23 202 166)"/>
+
+    <!-- Dimensional front flipper -->
+    <path d="M214 299C239 299 271 320 273 352C244 359 214 339 204 316C201 309 205 302 214 299Z" fill="url(#fin-blue)"/>
+    <path d="M214 306C232 306 248 316 257 329C239 319 224 315 210 315C207 312 209 308 214 306Z" fill="#D3EBFF" opacity="0.38"/>
+
+    <!-- Glossy eye and friendly expression -->
+    <circle cx="359" cy="207" r="39" fill="#8FC7FF" opacity="0.2" filter="url(#eye-halo)"/>
+    <circle cx="359" cy="207" r="32" fill="url(#eye-dark)"/>
+    <circle cx="349" cy="196" r="10" fill="#FFFFFF"/>
+    <circle cx="372" cy="219" r="5" fill="#B9E5FF"/>
+    <ellipse cx="346" cy="190" rx="5" ry="3" fill="#FFFFFF" opacity="0.85" transform="rotate(-30 346 190)"/>
+    <path d="M356 258C367 270 384 269 393 256" fill="none" stroke="#0B1533" stroke-opacity="0.82" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="402" cy="243" rx="13" ry="7" fill="#FB7185" opacity="0.42"/>
+    <ellipse cx="397" cy="240" rx="5" ry="2.5" fill="#FFD4DB" opacity="0.52"/>
+  </g>
+
+  <circle cx="118" cy="125" r="4" fill="#60A5FA" opacity="0.55"/>
+  <circle cx="422" cy="363" r="5" fill="#5EEAD4" opacity="0.44"/>
+  <circle cx="105" cy="355" r="3" fill="#FBBF24" opacity="0.65"/>
+</svg>

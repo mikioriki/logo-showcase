@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="cobalt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.46" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#0F1B3D"/>
+    </linearGradient>
+    <linearGradient id="cobaltSoft" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#0F1B3D"/>
+    </linearGradient>
+    <radialGradient id="porcelain" cx="42%" cy="34%" r="72%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.72" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0.13"/>
+    </radialGradient>
+    <pattern id="mesh" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 0L12 12M12 0L0 12" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.22"/>
+    </pattern>
+    <path id="whaleBody" d="M102 272C104 214 158 174 238 170C309 166 364 195 388 242C398 262 398 285 386 307C354 348 291 363 219 354C150 345 105 317 102 272Z"/>
+    <clipPath id="bodyClip">
+      <use href="#whaleBody"/>
+    </clipPath>
+    <g id="flower">
+      <path d="M0-5C-12-12-12-25 0-29C12-25 12-12 0-5Z" fill="url(#cobalt)"/>
+      <path d="M0-5C-12-12-12-25 0-29C12-25 12-12 0-5Z" fill="url(#cobalt)" transform="rotate(60)"/>
+      <path d="M0-5C-12-12-12-25 0-29C12-25 12-12 0-5Z" fill="url(#cobalt)" transform="rotate(120)"/>
+      <path d="M0-5C-12-12-12-25 0-29C12-25 12-12 0-5Z" fill="url(#cobalt)" transform="rotate(180)"/>
+      <path d="M0-5C-12-12-12-25 0-29C12-25 12-12 0-5Z" fill="url(#cobalt)" transform="rotate(240)"/>
+      <path d="M0-5C-12-12-12-25 0-29C12-25 12-12 0-5Z" fill="url(#cobalt)" transform="rotate(300)"/>
+      <circle r="8" fill="#FFFFFF" stroke="#0F1B3D" stroke-width="3"/>
+      <circle r="3" fill="#3B82F6"/>
+    </g>
+    <g id="leaf">
+      <path d="M0 0C8-16 24-20 35-11C28 4 13 9 0 0Z" fill="url(#cobalt)"/>
+      <path d="M4-1C14-5 23-9 31-12" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <rect width="512" height="512" rx="106" fill="#0F1B3D"/>
+  <rect x="11" y="11" width="490" height="490" rx="97" fill="#FFFFFF"/>
+  <rect x="25" y="25" width="462" height="462" rx="84" fill="url(#porcelain)" stroke="#3B82F6" stroke-width="2"/>
+
+  <circle cx="256" cy="256" r="218" fill="none" stroke="#0F1B3D" stroke-width="5"/>
+  <circle cx="256" cy="256" r="207" fill="none" stroke="#60A5FA" stroke-width="2"/>
+  <circle cx="256" cy="256" r="199" fill="none" stroke="#3B82F6" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 15"/>
+
+  <g fill="none" stroke="#3B82F6" stroke-width="6" stroke-linecap="round">
+    <path d="M239 177C229 155 231 136 245 119C254 108 254 96 247 84"/>
+    <path d="M236 148C216 142 201 127 197 109"/>
+    <path d="M242 137C264 131 277 115 279 96"/>
+  </g>
+  <use href="#flower" transform="translate(247 77) scale(0.63)"/>
+  <use href="#flower" transform="translate(195 101) scale(0.48) rotate(-18)"/>
+  <use href="#flower" transform="translate(281 89) scale(0.42) rotate(14)"/>
+  <use href="#leaf" transform="translate(225 139) rotate(202) scale(0.55)"/>
+  <use href="#leaf" transform="translate(253 128) rotate(-37) scale(0.48)"/>
+
+  <g transform="translate(78 211) rotate(-42)">
+    <path d="M0 42C8 24 13 8 12-10" fill="none" stroke="#0F1B3D" stroke-width="4" stroke-linecap="round"/>
+    <use href="#leaf" transform="translate(8 24) rotate(160) scale(0.55)"/>
+    <use href="#leaf" transform="translate(11 10) rotate(-22) scale(0.52)"/>
+    <use href="#flower" transform="translate(12 -14) scale(0.44)"/>
+  </g>
+  <g transform="translate(425 198) rotate(41)">
+    <path d="M0 42C-8 24-13 8-12-10" fill="none" stroke="#0F1B3D" stroke-width="4" stroke-linecap="round"/>
+    <use href="#leaf" transform="translate(-8 24) rotate(20) scale(-0.55 0.55)"/>
+    <use href="#leaf" transform="translate(-11 10) rotate(202) scale(-0.52 0.52)"/>
+    <use href="#flower" transform="translate(-12 -14) scale(0.42)"/>
+  </g>
+
+  <path d="M376 255C397 253 412 239 421 217C432 238 426 259 408 272C427 276 439 291 441 311C419 306 399 297 382 284Z" fill="url(#cobaltSoft)" stroke="#0F1B3D" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M397 260C407 253 414 244 419 233M402 282C415 287 424 294 431 302" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M393 263L420 286M402 250L428 273" fill="none" stroke="#60A5FA" stroke-width="2" stroke-opacity="0.7"/>
+
+  <use href="#whaleBody" fill="url(#cobalt)"/>
+  <g clip-path="url(#bodyClip)">
+    <path d="M91 295C170 262 287 271 399 221L408 368H91Z" fill="url(#mesh)"/>
+    <path d="M173 176C193 222 191 305 169 345L202 354C224 302 224 218 204 165Z" fill="#FFFFFF"/>
+    <path d="M237 164C255 217 252 320 232 360L267 361C285 306 284 213 269 163Z" fill="#FFFFFF"/>
+    <path d="M302 174C318 222 317 307 300 353L333 343C349 297 344 220 333 188Z" fill="#FFFFFF"/>
+    <path d="M356 201C367 240 368 296 352 331L378 313C392 279 387 239 377 220Z" fill="#FFFFFF"/>
+
+    <g fill="none" stroke="#3B82F6" stroke-width="3" stroke-linecap="round">
+      <path d="M186 206C177 233 179 265 190 284C200 301 197 320 185 334"/>
+      <path d="M250 192C263 217 262 240 250 257C238 275 241 301 255 319"/>
+      <path d="M318 209C306 232 308 254 321 269C332 282 329 307 315 325"/>
+      <path d="M368 235C357 252 359 275 370 289"/>
+    </g>
+    <g fill="#0F1B3D">
+      <circle cx="185" cy="231" r="4"/>
+      <circle cx="188" cy="286" r="5"/>
+      <circle cx="252" cy="230" r="5"/>
+      <circle cx="250" cy="292" r="4"/>
+      <circle cx="316" cy="246" r="4"/>
+      <circle cx="320" cy="300" r="5"/>
+      <circle cx="365" cy="267" r="4"/>
+    </g>
+    <g fill="#60A5FA">
+      <path d="M180 249C168 242 165 232 169 224C181 228 186 238 180 249Z"/>
+      <path d="M190 307C202 299 211 301 215 309C205 318 195 317 190 307Z"/>
+      <path d="M253 267C266 259 275 262 278 271C267 279 258 277 253 267Z"/>
+      <path d="M312 281C300 274 297 265 301 257C312 261 318 271 312 281Z"/>
+    </g>
+  </g>
+  <use href="#whaleBody" fill="none" stroke="#0F1B3D" stroke-width="6" stroke-linejoin="round"/>
+
+  <path d="M278 306C279 336 262 360 234 374C238 345 250 319 264 303Z" fill="url(#cobaltSoft)" stroke="#0F1B3D" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M264 320C258 337 250 350 242 359" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+
+  <circle cx="141" cy="244" r="10" fill="#FFFFFF"/>
+  <circle cx="143" cy="245" r="5" fill="#0F1B3D"/>
+  <circle cx="145" cy="242" r="1.8" fill="#FFFFFF"/>
+  <path d="M117 278C130 291 150 293 166 280" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M213 181C221 176 230 176 237 181" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="126" cy="264" r="4" fill="#60A5FA"/>
+
+  <path d="M75 389C94 359 126 350 152 364C170 374 184 372 199 359C190 387 161 401 133 389C163 413 203 416 237 394C269 373 298 377 322 395C346 413 378 407 400 382C400 414 374 434 338 437H137C105 430 83 413 75 389Z" fill="url(#cobalt)" stroke="#0F1B3D" stroke-width="5" stroke-linejoin="round"/>
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M88 387C88 355 122 340 147 353C169 365 160 389 141 387C126 385 123 371 135 364" stroke-width="6"/>
+    <path d="M181 399C204 405 224 400 242 386C261 371 282 372 298 384" stroke-width="5"/>
+    <path d="M272 413C299 402 320 407 338 418C358 429 382 416 391 400" stroke-width="4"/>
+    <path d="M151 421C176 432 204 431 226 420" stroke-width="3" stroke-opacity="0.8"/>
+  </g>
+  <g fill="#3B82F6" stroke="#0F1B3D" stroke-width="2">
+    <path d="M103 347C96 335 100 326 110 320C117 332 114 341 103 347Z"/>
+    <path d="M174 350C168 338 173 329 183 326C188 338 184 346 174 350Z"/>
+    <path d="M392 367C387 354 393 346 403 344C407 356 403 364 392 367Z"/>
+  </g>
+
+  <g fill="#0F1B3D">
+    <circle cx="78" cy="303" r="4"/>
+    <circle cx="434" cy="331" r="4"/>
+    <circle cx="340" cy="72" r="4"/>
+    <circle cx="135" cy="103" r="4"/>
+  </g>
+</svg>

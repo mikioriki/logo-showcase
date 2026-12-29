@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Синий Бублик — кириллическая Б</title>
+  <desc id="desc">Строгая геометрическая буква Б, чья округлая нижняя часть построена как кольцо-бублик.</desc>
+  <defs>
+    <linearGradient id="letter" x1="135" y1="82" x2="385" y2="433" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#0B1533"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#0F1B3D"/>
+  <path fill="url(#letter)" fill-rule="evenodd" d="M112 80H374V152H192V219H264C356 219 416 260 416 326C416 394 355 434 264 434H112ZM264 285C221 285 192 299 192 326C192 354 221 368 264 368C307 368 336 354 336 326C336 299 307 285 264 285Z"/>
+</svg>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Синий Бублик — сорвиголова</title>
+  <desc id="desc">Озорной синий бублик подмигивает, показывает большой палец и держит маленькую жёлтую звезду. Полосатый шарфик и лётающая нога добавляют движения.</desc>
+  <defs>
+    <linearGradient id="bg" x1="40" y1="30" x2="470" y2="490" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </linearGradient>
+    <radialGradient id="dough" cx="0" cy="0" r="1" gradientTransform="translate(192 184) rotate(48) scale(250)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="0.53" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#2563C8"/>
+    </radialGradient>
+    <linearGradient id="star" x1="380" y1="55" x2="430" y2="135" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.18" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#E5A215"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#050B1E" flood-opacity="0.5"/>
+    </filter>
+    <clipPath id="scarfClip">
+      <path d="M154 328 C176 314 200 318 215 338 C200 352 185 367 173 389 C158 377 145 354 154 328 Z"/>
+    </clipPath>
+  </defs>
+
+  <rect x="4" y="4" width="504" height="504" rx="104" fill="url(#bg)" stroke="#24365F" stroke-width="4"/>
+  <path d="M68 369 C110 424 194 457 270 449" fill="none" stroke="#60A5FA" stroke-opacity="0.1" stroke-width="18" stroke-linecap="round"/>
+  <path d="M84 104 L89 118 L103 123 L89 128 L84 142 L79 128 L65 123 L79 118 Z" fill="#5EEAD4"/>
+  <path d="M438 260 L442 270 L452 274 L442 278 L438 288 L434 278 L424 274 L434 270 Z" fill="#FBBF24"/>
+  <circle cx="104" cy="184" r="4" fill="#60A5FA" opacity="0.55"/>
+  <ellipse cx="245" cy="445" rx="118" ry="16" fill="#050B1E" opacity="0.55"/>
+
+  <!-- Звезда в поднятой руке -->
+  <path d="M406 42 L420 72 L453 76 L429 99 L435 132 L406 116 L376 132 L383 99 L359 76 L392 72 Z" fill="url(#star)" stroke="#0B1533" stroke-width="8" stroke-linejoin="round" filter="url(#shadow)"/>
+  <path d="M397 61 L403 76 L419 79" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Ноги: одна опирается, другая озорно откинута -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M218 367 C215 392 204 409 195 424" fill="none" stroke="#0B1533" stroke-width="22"/>
+    <path d="M218 367 C215 392 204 409 195 424" fill="none" stroke="#3B82F6" stroke-width="11"/>
+    <path d="M290 366 C312 375 335 373 355 359" fill="none" stroke="#0B1533" stroke-width="22"/>
+    <path d="M290 366 C312 375 335 373 355 359" fill="none" stroke="#3B82F6" stroke-width="11"/>
+    <path d="M199 408 C185 407 168 417 160 430 C154 441 164 448 179 447 L211 443 C225 441 228 431 218 422 C211 416 206 411 199 408 Z" fill="#FBBF24" stroke="#0B1533" stroke-width="8"/>
+    <path d="M348 346 C357 335 374 330 391 333 C406 336 408 348 396 358 L370 379 C359 388 347 383 345 370 C343 360 344 352 348 346 Z" fill="#FBBF24" stroke="#0B1533" stroke-width="8"/>
+    <path d="M164 435 C179 438 198 433 214 426 M354 363 C369 357 382 348 391 339" fill="none" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="5"/>
+  </g>
+
+  <!-- Руки -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M143 267 C117 264 102 247 94 225" stroke="#0B1533" stroke-width="22"/>
+    <path d="M143 267 C117 264 102 247 94 225" stroke="#3B82F6" stroke-width="11"/>
+    <path d="M351 251 C379 225 379 183 390 144" stroke="#0B1533" stroke-width="22"/>
+    <path d="M351 251 C379 225 379 183 390 144" stroke="#3B82F6" stroke-width="11"/>
+  </g>
+
+  <!-- Перчатка «класс» -->
+  <g transform="translate(88 207) rotate(-15)" stroke="#0B1533" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-17 28 C-31 17 -32 2 -24 -5 L-14 -11 L-16 -40 C-17 -56 -1 -59 4 -44 L10 -22 C20 -30 34 -25 34 -14 C46 -13 49 0 40 8 C46 19 36 31 25 29 C13 40 -4 39 -17 28 Z" fill="#FFFFFF"/>
+    <path d="M9 -19 L13 1 M32 -12 L23 2 M38 9 L25 12" fill="none" stroke="#60A5FA" stroke-width="4"/>
+  </g>
+
+  <!-- Перчатка держит звезду -->
+  <g transform="translate(391 137) rotate(9)" stroke="#0B1533" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-22 10 C-27 -4 -18 -14 -7 -9 C-5 -23 9 -25 15 -13 C26 -20 38 -11 33 1 C45 4 45 18 33 23 C20 36 1 38 -13 28 C-19 24 -21 17 -22 10 Z" fill="#FFFFFF"/>
+    <path d="M-7 -7 L0 11 M14 -11 L15 10 M31 0 L25 14" fill="none" stroke="#60A5FA" stroke-width="4"/>
+  </g>
+
+  <!-- Кольцо-персонаж -->
+  <g filter="url(#shadow)" transform="rotate(7 246 270)">
+    <path d="M246 137 C287 134 328 151 354 181 C381 212 389 254 379 294 C369 335 342 368 304 386 C266 405 220 402 183 382 C145 362 121 327 116 285 C111 243 125 202 155 173 C179 150 211 139 246 137 Z
+             M246 217 C219 216 197 238 196 266 C195 294 217 317 245 318 C273 319 296 297 297 269 C298 241 275 218 246 217 Z"
+          fill="url(#dough)" fill-rule="evenodd" stroke="#0B1533" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M150 222 C163 180 200 157 241 155 C272 153 301 162 323 179" fill="none" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="13" stroke-linecap="round"/>
+    <path d="M207 227 C218 219 232 216 246 217" fill="none" stroke="#A9D0FF" stroke-opacity="0.72" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Один лукаво приподнятый бровной излом -->
+    <path d="M157 200 C174 184 195 183 211 193" fill="none" stroke="#0B1533" stroke-width="11" stroke-linecap="round"/>
+    <path d="M291 190 C309 172 333 175 347 194" fill="none" stroke="#0B1533" stroke-width="11" stroke-linecap="round"/>
+
+    <!-- Открытый глаз -->
+    <ellipse cx="184" cy="237" rx="33" ry="42" fill="#FFFFFF" stroke="#0B1533" stroke-width="8" transform="rotate(-8 184 237)"/>
+    <ellipse cx="194" cy="245" rx="15" ry="22" fill="#0F1B3D"/>
+    <circle cx="200" cy="236" r="6" fill="#FFFFFF"/>
+    <circle cx="189" cy="254" r="3" fill="#60A5FA"/>
+
+    <!-- Подмигивание -->
+    <path d="M293 241 C308 222 333 222 348 241 C332 234 310 234 293 241 Z" fill="#0B1533"/>
+    <path d="M298 246 C313 254 331 253 343 244" fill="none" stroke="#60A5FA" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Румянец -->
+    <ellipse cx="143" cy="300" rx="26" ry="13" fill="#FBBF24" opacity="0.5" transform="rotate(-14 143 300)"/>
+    <ellipse cx="349" cy="293" rx="26" ry="13" fill="#FBBF24" opacity="0.5" transform="rotate(12 349 293)"/>
+    <path d="M133 299 L140 294 M145 303 L152 297 M339 293 L346 287" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Озорная улыбка -->
+    <path d="M192 327 C225 345 275 340 315 306 C310 350 280 374 245 372 C219 371 200 355 192 327 Z" fill="#0B1533" stroke="#0B1533" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M203 330 C231 340 269 334 300 316 C287 334 268 342 246 343 C229 344 214 339 203 330 Z" fill="#FFFFFF"/>
+    <path d="M252 367 C264 350 286 346 299 351 C286 365 269 373 252 367 Z" fill="#5EEAD4"/>
+    <path d="M313 306 C324 302 330 295 334 286" fill="none" stroke="#0B1533" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Полосатый шарфик -->
+  <g stroke="#0B1533" stroke-linejoin="round">
+    <path d="M154 328 C176 314 200 318 215 338 C200 352 185 367 173 389 C158 377 145 354 154 328 Z" fill="#FBBF24" stroke-width="7"/>
+    <g clip-path="url(#scarfClip)" stroke="#5EEAD4" stroke-width="11">
+      <path d="M146 346 L202 322"/>
+      <path d="M151 371 L213 343"/>
+      <path d="M166 390 L205 369"/>
+    </g>
+    <path d="M151 327 C160 314 180 314 188 328 C184 343 166 350 153 341 Z" fill="#FBBF24" stroke-width="7"/>
+  </g>
+
+  <path d="M407 398 L411 408 L421 412 L411 416 L407 426 L403 416 L393 412 L403 408 Z" fill="#5EEAD4"/>
+</svg>

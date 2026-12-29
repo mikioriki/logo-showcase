@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Синий Бублик — приветственный портрет</title>
+  <desc id="desc">Крупный синий бублик с выразительными глазами, бровями и румянцем улыбается и машет белой перчаткой. На нём маленький полосатый берет.</desc>
+  <defs>
+    <linearGradient id="bg" x1="50" y1="20" x2="470" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </linearGradient>
+    <radialGradient id="dough" cx="0" cy="0" r="1" gradientTransform="translate(190 190) rotate(46) scale(280)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="0.55" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#2563C8"/>
+    </radialGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="170%">
+      <feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#050B1E" flood-opacity="0.5"/>
+    </filter>
+    <clipPath id="beretClip">
+      <path d="M154 142 C157 93 201 66 252 75 C285 80 307 99 315 128 C274 147 208 156 154 142 Z"/>
+    </clipPath>
+  </defs>
+
+  <rect x="4" y="4" width="504" height="504" rx="104" fill="url(#bg)" stroke="#24365F" stroke-width="4"/>
+  <circle cx="252" cy="277" r="197" fill="#60A5FA" opacity="0.045"/>
+  <path d="M83 191 L88 205 L102 210 L88 215 L83 229 L78 215 L64 210 L78 205 Z" fill="#FBBF24"/>
+  <path d="M414 356 L418 366 L428 370 L418 374 L414 384 L410 374 L400 370 L410 366 Z" fill="#5EEAD4"/>
+
+  <!-- Рука и приветственная перчатка -->
+  <path d="M368 289 C407 270 411 228 413 195" fill="none" stroke="#0B1533" stroke-width="24" stroke-linecap="round"/>
+  <path d="M368 289 C407 270 411 228 413 195" fill="none" stroke="#3B82F6" stroke-width="12" stroke-linecap="round"/>
+  <g transform="translate(413 169) rotate(7)" stroke="#0B1533" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-22 23 C-35 8 -32 -7 -24 -12 C-31 -27 -21 -34 -14 -21 L-8 -11 L-11 -43 C-12 -57 2 -59 5 -44 L10 -18 L14 -51 C16 -64 30 -61 29 -47 L25 -16 L34 -40 C39 -52 51 -45 46 -32 L38 -7 L47 -20 C55 -30 64 -21 57 -10 L41 17 C32 33 17 39 1 34 Z" fill="#FFFFFF"/>
+    <path d="M-12 18 C1 11 16 12 29 19" fill="none" stroke="#60A5FA" stroke-width="4"/>
+  </g>
+
+  <!-- Берет -->
+  <g filter="url(#shadow)" transform="rotate(-8 235 128)">
+    <path d="M154 142 C157 93 201 66 252 75 C285 80 307 99 315 128 C274 147 208 156 154 142 Z" fill="#FBBF24" stroke="#0B1533" stroke-width="9" stroke-linejoin="round"/>
+    <g clip-path="url(#beretClip)" stroke="#5EEAD4" stroke-width="18">
+      <path d="M181 72 L198 151"/>
+      <path d="M230 65 L244 151"/>
+      <path d="M278 76 L288 140"/>
+    </g>
+    <path d="M153 141 C197 156 268 149 316 128" fill="none" stroke="#0B1533" stroke-width="11" stroke-linecap="round"/>
+    <path d="M234 76 C229 62 235 52 247 49" fill="none" stroke="#0B1533" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="250" cy="48" r="9" fill="#5EEAD4" stroke="#0B1533" stroke-width="5"/>
+  </g>
+
+  <!-- Крупное кольцо -->
+  <g filter="url(#shadow)">
+    <path d="M246 130 C296 127 343 147 373 184 C403 221 412 271 400 316 C387 365 354 405 309 426 C263 448 209 444 165 420 C121 396 93 354 88 306 C82 258 98 210 131 175 C161 145 201 132 246 130 Z
+             M246 229 C216 228 192 252 191 282 C190 313 214 338 245 339 C276 340 301 316 302 285 C303 254 278 230 246 229 Z"
+          fill="url(#dough)" fill-rule="evenodd" stroke="#0B1533" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M126 235 C141 184 188 153 238 151 C275 149 308 159 334 180" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="15" stroke-linecap="round"/>
+    <path d="M200 241 C212 232 229 228 245 229" fill="none" stroke="#A9D0FF" stroke-opacity="0.7" stroke-width="7" stroke-linecap="round"/>
+    <path d="M290 249 C302 267 304 289 296 307" fill="none" stroke="#0F1B3D" stroke-opacity="0.35" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Брови и глаза -->
+    <path d="M134 211 C151 194 176 191 195 202" fill="none" stroke="#0B1533" stroke-width="12" stroke-linecap="round"/>
+    <path d="M292 197 C311 185 336 189 351 207" fill="none" stroke="#0B1533" stroke-width="12" stroke-linecap="round"/>
+    <ellipse cx="164" cy="251" rx="37" ry="47" fill="#FFFFFF" stroke="#0B1533" stroke-width="8" transform="rotate(-7 164 251)"/>
+    <ellipse cx="326" cy="246" rx="37" ry="47" fill="#FFFFFF" stroke="#0B1533" stroke-width="8" transform="rotate(7 326 246)"/>
+    <ellipse cx="175" cy="261" rx="17" ry="25" fill="#0F1B3D"/>
+    <ellipse cx="315" cy="257" rx="17" ry="25" fill="#0F1B3D"/>
+    <circle cx="181" cy="251" r="6" fill="#FFFFFF"/>
+    <circle cx="321" cy="247" r="6" fill="#FFFFFF"/>
+
+    <!-- Румянец -->
+    <ellipse cx="122" cy="326" rx="28" ry="15" fill="#FBBF24" opacity="0.5" transform="rotate(-12 122 326)"/>
+    <ellipse cx="367" cy="318" rx="28" ry="15" fill="#FBBF24" opacity="0.5" transform="rotate(12 367 318)"/>
+
+    <!-- Улыбка -->
+    <path d="M178 355 C218 379 272 378 316 345 C309 394 280 415 243 413 C210 412 187 391 178 355 Z" fill="#0B1533" stroke="#0B1533" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M190 360 C225 374 269 371 302 353 C290 372 268 381 243 381 C222 381 203 374 190 360 Z" fill="#FFFFFF"/>
+    <path d="M218 405 C232 389 260 387 278 399 C268 408 256 413 243 413 C234 413 225 410 218 405 Z" fill="#5EEAD4"/>
+  </g>
+</svg>

@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(206 158) rotate(48) scale(460)">
+      <stop stop-color="#172B55"/>
+      <stop offset="0.58" stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="144" y1="214" x2="353" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A315D"/>
+      <stop offset="1" stop-color="#101F42"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-60%" width="160%" height="220%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="cubeShadow" x="20" y="40" width="470" height="410" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#030818" flood-opacity="0.32"/>
+    </filter>
+
+    <!-- Every voxel has a lit top, a middle left face and a dark right face. -->
+    <g id="vBlue">
+      <path d="M0-14L24 0L0 14L-24 0Z" fill="#79BAFF"/>
+      <path d="M-24 0L0 14V38L-24 24Z" fill="#3B82F6"/>
+      <path d="M0 14L24 0V24L0 38Z" fill="#2563C7"/>
+      <path d="M0-14L24 0L0 14L-24 0Z" stroke="#B9DCFF" stroke-opacity="0.3"/>
+    </g>
+    <g id="vSky">
+      <path d="M0-14L24 0L0 14L-24 0Z" fill="#D5EBFF"/>
+      <path d="M-24 0L0 14V38L-24 24Z" fill="#60A5FA"/>
+      <path d="M0 14L24 0V24L0 38Z" fill="#3B82F6"/>
+      <path d="M0-14L24 0L0 14L-24 0Z" stroke="#FFFFFF" stroke-opacity="0.38"/>
+    </g>
+    <g id="vWhite">
+      <path d="M0-14L24 0L0 14L-24 0Z" fill="#FFFFFF"/>
+      <path d="M-24 0L0 14V38L-24 24Z" fill="#FFF3D6"/>
+      <path d="M0 14L24 0V24L0 38Z" fill="#C9DCEC"/>
+      <path d="M0-14L24 0L0 14L-24 0Z" stroke="#FFFFFF" stroke-opacity="0.65"/>
+    </g>
+    <g id="vMint">
+      <path d="M0-14L24 0L0 14L-24 0Z" fill="#B7FFF0"/>
+      <path d="M-24 0L0 14V38L-24 24Z" fill="#5EEAD4"/>
+      <path d="M0 14L24 0V24L0 38Z" fill="#28B7AA"/>
+      <path d="M0-14L24 0L0 14L-24 0Z" stroke="#E2FFFA" stroke-opacity="0.45"/>
+    </g>
+    <g id="vYellow">
+      <path d="M0-14L24 0L0 14L-24 0Z" fill="#FFF0A6"/>
+      <path d="M-24 0L0 14V38L-24 24Z" fill="#FBBF24"/>
+      <path d="M0 14L24 0V24L0 38Z" fill="#D99910"/>
+      <path d="M0-14L24 0L0 14L-24 0Z" stroke="#FFF9D7" stroke-opacity="0.6"/>
+    </g>
+    <clipPath id="canvasClip">
+      <rect x="16" y="16" width="480" height="480" rx="46"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" fill="#0B1533"/>
+  <rect x="16" y="16" width="480" height="480" rx="46" fill="url(#bg)" stroke="#263B62" stroke-width="2"/>
+
+  <g clip-path="url(#canvasClip)">
+    <!-- Quiet isometric construction grid -->
+    <g stroke="#60A5FA" stroke-width="1" opacity="0.075">
+      <path d="M-80 185L420 475M-52 149L448 439M-24 113L476 403M4 77L504 367M32 41L532 331M60 5L560 295"/>
+      <path d="M-40 415L352 186M-12 451L380 222M16 487L408 258M44 523L436 294M72 559L464 330"/>
+    </g>
+    <circle cx="103" cy="107" r="3" fill="#5EEAD4" opacity="0.7"/>
+    <circle cx="423" cy="309" r="3" fill="#60A5FA" opacity="0.55"/>
+    <path d="M86 343H98M92 337V349" stroke="#FBBF24" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- Floating isometric stage and contact shadows -->
+    <path d="M76 337L252 235L437 342L258 448Z" fill="url(#floor)" stroke="#29466F" stroke-width="2"/>
+    <path d="M76 337V349L258 460L437 354V342L258 448Z" fill="#09152F"/>
+    <path d="M111 339L258 337L399 348L257 414Z" fill="#020817" opacity="0.58" filter="url(#softShadow)"/>
+    <ellipse cx="387" cy="181" rx="39" ry="16" fill="#030918" opacity="0.4" filter="url(#softShadow)"/>
+
+    <g filter="url(#cubeShadow)">
+      <!-- Tail stock and two flukes -->
+      <use href="#vBlue" transform="translate(126 130)"/>
+      <use href="#vBlue" transform="translate(150 144)"/>
+      <use href="#vBlue" transform="translate(102 172)"/>
+      <use href="#vBlue" transform="translate(150 172)"/>
+      <use href="#vSky" transform="translate(150 148)"/>
+
+      <!-- Body, painted back to front by isometric depth. Bands run through the full volume. -->
+      <use href="#vBlue" transform="translate(198 172)"/>
+
+      <use href="#vBlue" transform="translate(174 186)"/>
+      <use href="#vBlue" transform="translate(198 148)"/>
+      <use href="#vSky" transform="translate(222 186)"/>
+
+      <use href="#vBlue" transform="translate(150 200)"/>
+      <use href="#vBlue" transform="translate(174 162)"/>
+      <use href="#vSky" transform="translate(198 200)"/>
+      <use href="#vSky" transform="translate(222 162)"/>
+      <use href="#vWhite" transform="translate(246 200)"/>
+
+      <use href="#vBlue" transform="translate(150 176)"/>
+      <use href="#vSky" transform="translate(174 214)"/>
+      <use href="#vSky" transform="translate(198 176)"/>
+      <use href="#vWhite" transform="translate(222 214)"/>
+      <use href="#vWhite" transform="translate(246 176)"/>
+      <use href="#vMint" transform="translate(270 214)"/>
+
+      <use href="#vSky" transform="translate(174 190)"/>
+      <use href="#vWhite" transform="translate(198 228)"/>
+      <use href="#vWhite" transform="translate(222 190)"/>
+      <use href="#vMint" transform="translate(246 228)"/>
+      <use href="#vMint" transform="translate(270 190)"/>
+      <use href="#vWhite" transform="translate(294 228)"/>
+
+      <!-- A low side flipper, also built from voxels -->
+      <use href="#vBlue" transform="translate(198 256)"/>
+      <use href="#vWhite" transform="translate(198 204)"/>
+      <use href="#vMint" transform="translate(222 242)"/>
+      <use href="#vMint" transform="translate(246 204)"/>
+      <use href="#vWhite" transform="translate(270 242)"/>
+      <use href="#vWhite" transform="translate(294 204)"/>
+      <use href="#vBlue" transform="translate(318 242)"/>
+
+      <use href="#vMint" transform="translate(222 218)"/>
+      <use href="#vWhite" transform="translate(246 256)"/>
+      <use href="#vWhite" transform="translate(270 218)"/>
+      <use href="#vWhite" transform="translate(294 180)"/>
+      <use href="#vBlue" transform="translate(294 256)"/>
+      <use href="#vBlue" transform="translate(318 218)"/>
+
+      <use href="#vWhite" transform="translate(246 232)"/>
+      <use href="#vBlue" transform="translate(270 270)"/>
+      <use href="#vBlue" transform="translate(294 232)"/>
+      <use href="#vBlue" transform="translate(318 194)"/>
+
+      <use href="#vBlue" transform="translate(270 246)"/>
+      <use href="#vBlue" transform="translate(294 208)"/>
+      <use href="#vBlue" transform="translate(270 222)"/>
+
+      <!-- Eye is an inset dark voxel on the visible face -->
+      <path d="M250 251L262 258V273L250 266Z" fill="#0B1533"/>
+      <path d="M252 253L257 256V261L252 258Z" fill="#FFFFFF"/>
+      <path d="M250 299L259 304L267 300" stroke="#0B1533" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Three tiny water voxels form the spout -->
+      <use href="#vMint" transform="translate(220 145) scale(0.58)"/>
+      <use href="#vSky" transform="translate(202 111) scale(0.45)"/>
+      <use href="#vMint" transform="translate(239 91) scale(0.36)"/>
+
+      <!-- A little yellow die, floating beside the whale -->
+      <g transform="translate(387 123) scale(1.12)">
+        <use href="#vYellow"/>
+        <path d="M0-8L7-3L0 2L-7-3Z" fill="#FFF9E5"/>
+        <path d="M-17 9L-11 12V18L-17 15Z" fill="#FFF9E5"/>
+        <path d="M-8 22L-3 25V31L-8 28Z" fill="#FFF9E5"/>
+        <path d="M8 16L14 12V19L8 23Z" fill="#FFF9E5"/>
+      </g>
+    </g>
+
+    <!-- Two restrained glints reinforce the miniature scale -->
+    <path d="M340 83V99M332 91H348" stroke="#5EEAD4" stroke-width="4" stroke-linecap="round"/>
+    <path d="M409 211V221M404 216H414" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

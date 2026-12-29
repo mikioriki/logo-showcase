@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="night" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(230 180) rotate(52) scale(420)">
+      <stop stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#070E24"/>
+    </radialGradient>
+    <linearGradient id="frameMetal" x1="79" y1="55" x2="434" y2="457" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#26375B"/>
+      <stop offset="0.46" stop-color="#0B1533"/>
+      <stop offset="1" stop-color="#050B1D"/>
+    </linearGradient>
+    <linearGradient id="glassSky" x1="148" y1="90" x2="355" y2="359" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1554B8"/>
+    </linearGradient>
+    <linearGradient id="glassDeep" x1="102" y1="162" x2="349" y2="373" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2369D8"/>
+      <stop offset="1" stop-color="#0E367E"/>
+    </linearGradient>
+    <linearGradient id="glassMint" x1="111" y1="270" x2="361" y2="423" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A7F3E4"/>
+      <stop offset="0.45" stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#20BFAE"/>
+    </linearGradient>
+    <linearGradient id="glassCream" x1="171" y1="239" x2="337" y2="353" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#FFF3D6"/>
+      <stop offset="1" stop-color="#F5D89C"/>
+    </linearGradient>
+    <radialGradient id="glassSun" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(346 127) rotate(62) scale(66)">
+      <stop stop-color="#FFF8C9"/>
+      <stop offset="0.42" stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </radialGradient>
+    <linearGradient id="glassCoral" x1="112" y1="118" x2="164" y2="171" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDA4AF"/>
+      <stop offset="1" stop-color="#FB7185"/>
+    </linearGradient>
+    <filter id="panelShadow" x="8" y="10" width="496" height="500" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#020612" flood-opacity="0.7"/>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <clipPath id="roundPanel">
+      <circle cx="256" cy="248" r="207"/>
+    </clipPath>
+    <clipPath id="whaleBody">
+      <path d="M105 273C124 246 155 228 193 223C229 218 262 226 288 247C303 259 318 265 340 262C360 259 378 245 389 225C396 244 394 263 383 280C401 279 417 285 429 299C405 307 380 307 357 299C338 324 306 341 267 347C216 355 164 343 132 318C115 305 106 290 105 273Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#night)"/>
+  <circle cx="256" cy="248" r="222" fill="#3B82F6" opacity="0.08" filter="url(#softGlow)"/>
+
+  <g filter="url(#panelShadow)">
+    <circle cx="256" cy="248" r="224" fill="url(#frameMetal)" stroke="#34466B" stroke-width="3"/>
+    <circle cx="256" cy="248" r="213" fill="#091127" stroke="#050A18" stroke-width="5"/>
+
+    <g clip-path="url(#roundPanel)">
+      <circle cx="256" cy="248" r="207" fill="url(#glassSky)"/>
+
+      <!-- Individually cut sky glass -->
+      <path d="M48 39H209L194 119L137 161L65 144Z" fill="url(#glassDeep)"/>
+      <path d="M209 39H296L300 117L248 151L194 119Z" fill="#60A5FA"/>
+      <path d="M296 39H397L374 100L300 117Z" fill="#2C72DB"/>
+      <path d="M397 39L465 120L402 164L374 100Z" fill="#174A9F"/>
+      <path d="M65 144L137 161L141 224L48 242Z" fill="#3B82F6"/>
+      <path d="M137 161L194 119L248 151L230 215L141 224Z" fill="#72B5FF"/>
+      <path d="M248 151L300 117L332 180L295 229L230 215Z" fill="#3B82F6"/>
+      <path d="M374 100L402 164L376 213L332 180L300 117Z" fill="#60A5FA"/>
+      <path d="M402 164L465 120V242L376 213Z" fill="#2B6ACD"/>
+      <path d="M48 242L141 224L148 293L48 321Z" fill="#1F5CBF"/>
+      <path d="M295 229L376 213L399 276L337 300Z" fill="#71B4FC"/>
+      <path d="M376 213L465 242V327L399 276Z" fill="#3B82F6"/>
+
+      <!-- Sun, assembled from separate pieces -->
+      <path d="M342 82L355 101L378 92L376 116L400 121L384 139L400 157L376 162L378 187L355 177L342 198L329 177L306 187L308 162L284 157L300 139L284 121L308 116L306 92L329 101Z" fill="url(#glassSun)" stroke="#0B1533" stroke-width="7" stroke-linejoin="round"/>
+      <circle cx="342" cy="139" r="35" fill="url(#glassSun)" stroke="#0B1533" stroke-width="7"/>
+      <path d="M342 105V173M308 139H376M318 115L366 163M366 115L318 163" stroke="#0B1533" stroke-width="4"/>
+      <path d="M318 119L330 110M354 112L365 122" stroke="#FFF8D9" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+
+      <!-- Small coral glass star -->
+      <path d="M134 98L143 119L166 120L148 135L154 158L134 145L114 158L120 135L102 120L125 119Z" fill="url(#glassCoral)" stroke="#0B1533" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M126 119L134 105L140 120" stroke="#FFD7DD" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+
+      <!-- Lead lines in the sky -->
+      <g stroke="#0B1533" stroke-width="8" stroke-linejoin="round">
+        <path d="M209 39L194 119L137 161L65 144"/>
+        <path d="M296 39L300 117L248 151L194 119"/>
+        <path d="M397 39L374 100L300 117"/>
+        <path d="M465 120L402 164L374 100"/>
+        <path d="M48 242L141 224L137 161"/>
+        <path d="M141 224L230 215L248 151"/>
+        <path d="M230 215L295 229L332 180L300 117"/>
+        <path d="M332 180L376 213L402 164"/>
+        <path d="M376 213L465 242"/>
+        <path d="M48 321L148 293L141 224"/>
+        <path d="M295 229L337 300L399 276L376 213"/>
+        <path d="M399 276L465 327"/>
+      </g>
+
+      <!-- Sea glass behind the whale -->
+      <path d="M36 327C83 297 116 304 151 325C190 348 225 350 267 324C307 299 344 295 383 316C418 335 445 338 476 323V475H36Z" fill="url(#glassMint)" stroke="#0B1533" stroke-width="9"/>
+      <path d="M37 383C81 352 119 356 157 380C196 405 237 405 278 378C320 350 357 354 392 378C423 399 451 401 477 385V475H37Z" fill="#3B82F6" stroke="#0B1533" stroke-width="9"/>
+      <path d="M48 432C87 408 121 412 156 432C194 454 230 456 270 433C310 410 350 409 389 432C421 451 447 453 470 440V475H48Z" fill="#1554B8" stroke="#0B1533" stroke-width="9"/>
+      <path d="M91 318L109 381L78 430M185 339L180 394L202 447M292 313L303 369L282 429M397 323L382 382L410 442" stroke="#0B1533" stroke-width="7"/>
+      <path d="M65 350C84 337 99 336 118 343M300 398C323 383 343 383 363 394M180 430C198 440 217 441 235 434" stroke="#D8FFF6" stroke-width="6" stroke-linecap="round" opacity="0.65"/>
+
+      <!-- Striped whale: lead silhouette and separate glass strips -->
+      <path d="M105 273C124 246 155 228 193 223C229 218 262 226 288 247C303 259 318 265 340 262C360 259 378 245 389 225C396 244 394 263 383 280C401 279 417 285 429 299C405 307 380 307 357 299C338 324 306 341 267 347C216 355 164 343 132 318C115 305 106 290 105 273Z" fill="url(#glassSky)" stroke="#071027" stroke-width="11" stroke-linejoin="round"/>
+      <g clip-path="url(#whaleBody)">
+        <path d="M155 209C145 254 150 307 179 347L211 358C181 310 179 254 192 213Z" fill="url(#glassCream)" stroke="#0B1533" stroke-width="7"/>
+        <path d="M226 209C211 257 220 322 248 358L283 354C254 310 253 259 264 220Z" fill="url(#glassMint)" stroke="#0B1533" stroke-width="7"/>
+        <path d="M294 237C281 274 291 323 312 340L340 323C319 300 318 276 327 255Z" fill="url(#glassCream)" stroke="#0B1533" stroke-width="7"/>
+        <path d="M369 242C358 263 359 286 372 306L398 306C385 286 386 265 397 247Z" fill="#5EEAD4" stroke="#0B1533" stroke-width="6"/>
+        <path d="M117 268C146 239 186 232 215 234" stroke="#BFE4FF" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+        <path d="M165 248C160 270 161 285 165 297M236 239C231 258 231 273 234 287M302 258C298 274 299 286 302 296" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+      </g>
+
+      <!-- Friendly face and flipper -->
+      <circle cx="151" cy="270" r="12" fill="#071027"/>
+      <circle cx="147" cy="266" r="4" fill="#FFFFFF"/>
+      <path d="M121 294C132 303 145 305 157 299" stroke="#071027" stroke-width="6" stroke-linecap="round"/>
+      <path d="M206 316C218 303 238 302 251 311C244 331 226 340 208 334Z" fill="#2B72D9" stroke="#071027" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M218 314C226 310 234 310 240 313" stroke="#8CC7FF" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Blowhole spout, like three glass shards -->
+      <path d="M199 220C190 200 174 190 158 184C177 181 196 190 207 208" fill="#5EEAD4" stroke="#0B1533" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M211 218C210 194 219 176 234 163C235 186 229 204 219 221" fill="#A7F3E4" stroke="#0B1533" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M222 224C235 205 251 197 269 197C255 213 242 224 226 231" fill="#60A5FA" stroke="#0B1533" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M214 196L220 181" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+
+      <!-- Foreground foamy glass pieces -->
+      <path d="M50 372C76 348 99 346 124 357C143 365 158 366 176 359C163 382 139 391 115 382C91 373 72 374 50 388Z" fill="#FFF3D6" stroke="#0B1533" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M337 354C359 338 380 338 400 348C421 359 440 359 461 347V374C439 383 417 380 397 370C378 360 360 361 341 374Z" fill="#FFF3D6" stroke="#0B1533" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M67 367C82 358 97 357 110 362M359 354C372 348 384 349 395 353" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+
+      <!-- Fine glass glints -->
+      <g stroke="#FFFFFF" stroke-linecap="round" opacity="0.42">
+        <path d="M83 178L94 165M89 190L108 168" stroke-width="5"/>
+        <path d="M264 74L275 61M270 86L287 66" stroke-width="5"/>
+        <path d="M419 191L431 175M425 202L442 180" stroke-width="5"/>
+        <path d="M293 405L306 391" stroke-width="5"/>
+      </g>
+      <circle cx="256" cy="248" r="207" stroke="#071027" stroke-width="10"/>
+    </g>
+
+    <!-- Outer leading and small metal rivets -->
+    <circle cx="256" cy="248" r="215" stroke="#425376" stroke-width="3" opacity="0.8"/>
+    <circle cx="256" cy="248" r="224" stroke="#070D20" stroke-width="6"/>
+    <g fill="#5B6C8D" stroke="#080F23" stroke-width="3">
+      <circle cx="256" cy="25" r="6"/>
+      <circle cx="479" cy="248" r="6"/>
+      <circle cx="256" cy="471" r="6"/>
+      <circle cx="33" cy="248" r="6"/>
+    </g>
+    <path d="M110 93A213 213 0 0 1 241 35" stroke="#8290AA" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  </g>
+</svg>

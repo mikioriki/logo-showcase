@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Синий Бублик — неоновое кольцо</title>
+  <desc id="desc">Светящееся синее кольцо-бублик с мятной улыбкой в ретрофутуристическом неоновом стиле.</desc>
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientTransform="translate(256 218) scale(302)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </radialGradient>
+    <linearGradient id="neon" x1="120" y1="82" x2="394" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.52" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="#0B1533"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <g fill="none" stroke="#60A5FA" stroke-opacity="0.09" stroke-width="2">
+    <path d="M48 404H464M48 432H464M48 460H464"/>
+    <path d="M256 376L128 496M256 376L384 496M256 376V496"/>
+  </g>
+  <circle cx="256" cy="226" r="132" fill="none" stroke="#3B82F6" stroke-opacity="0.42" stroke-width="94" filter="url(#glow)"/>
+  <circle cx="256" cy="226" r="132" fill="none" stroke="url(#neon)" stroke-opacity="0.62" stroke-width="82" filter="url(#softGlow)"/>
+  <circle cx="256" cy="226" r="132" fill="none" stroke="url(#neon)" stroke-width="76"/>
+  <circle cx="256" cy="226" r="94" fill="none" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="3"/>
+  <path d="M139 176A132 132 0 0 1 236 96" fill="none" stroke="#FFFFFF" stroke-opacity="0.78" stroke-width="9" stroke-linecap="round"/>
+  <g fill="none" stroke="#5EEAD4" stroke-linecap="round" filter="url(#softGlow)" opacity="0.8">
+    <path d="M198 314H220M292 314H314" stroke-width="15"/>
+    <path d="M218 345Q256 376 294 345" stroke-width="13"/>
+  </g>
+  <path d="M198 314H220M292 314H314" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M218 345Q256 376 294 345" fill="none" stroke="#5EEAD4" stroke-width="9" stroke-linecap="round"/>
+  <path d="M417 82L423 97L439 103L423 109L417 125L411 109L395 103L411 97Z" fill="#FBBF24"/>
+</svg>

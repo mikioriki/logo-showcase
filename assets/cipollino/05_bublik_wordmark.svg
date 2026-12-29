@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Синий Бублик — горизонтальный логотип</title>
+  <desc id="desc">Слева улыбающийся синий бублик машет белой перчаткой. Справа надписи «СИНИЙ БУБЛИК» и «BLUE BUBLIK», полностью нарисованные векторными линиями без шрифтов.</desc>
+  <defs>
+    <linearGradient id="bg" x1="40" y1="20" x2="1160" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </linearGradient>
+    <radialGradient id="dough" cx="0" cy="0" r="1" gradientTransform="translate(150 115) rotate(48) scale(220)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="0.55" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#2563C8"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="#050B1E" flood-opacity="0.55"/>
+    </filter>
+
+    <!-- Собственные рукотворные контуры букв: никаких текстовых элементов и шрифтов -->
+    <path id="cy-s" d="M47 13 C38 3 20 2 11 14 C1 27 1 65 11 79 C20 92 38 91 47 81"/>
+    <!-- Кириллическая И: диагональ идёт из нижнего левого угла в верхний правый -->
+    <path id="cy-i" d="M5 6 V88 L48 6 V88"/>
+    <path id="cy-n" d="M5 6 V88 M47 6 V88 M5 47 H47"/>
+    <g id="cy-y">
+      <path d="M5 6 V88 L48 6 V88"/>
+      <path d="M16 -4 Q26 -14 37 -4"/>
+    </g>
+    <path id="cy-b" d="M8 88 V6 H45 M8 46 H30 C46 46 52 55 52 67 C52 80 44 88 29 88 H8"/>
+    <path id="cy-u" d="M3 6 L26 47 L49 6 M26 47 L18 76 C15 87 8 91 1 87"/>
+    <path id="cy-l" d="M3 88 C12 81 12 61 16 31 C18 14 22 6 31 6 H48 V88"/>
+    <path id="cy-k" d="M6 6 V88 M48 6 L7 51 M25 34 L50 88"/>
+
+    <path id="lat-b" d="M7 88 V6 H28 C44 6 49 14 49 25 C49 37 42 44 28 44 H7 M28 44 C45 44 52 52 52 65 C52 79 44 88 28 88 H7"/>
+    <path id="lat-l" d="M7 6 V88 H48"/>
+    <path id="lat-u" d="M5 6 V61 C5 80 13 89 27 89 C42 89 49 80 49 61 V6"/>
+    <path id="lat-e" d="M47 6 H7 V88 H48 M7 46 H40"/>
+    <path id="lat-i" d="M8 6 H44 M26 6 V88 M8 88 H44"/>
+    <path id="lat-k" d="M6 6 V88 M48 6 L7 51 M25 34 L50 88"/>
+  </defs>
+
+  <rect x="4" y="4" width="1192" height="352" rx="72" fill="url(#bg)" stroke="#24365F" stroke-width="4"/>
+  <path d="M51 192 C63 93 147 38 241 52 C297 60 341 92 363 136" fill="none" stroke="#60A5FA" stroke-opacity="0.08" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="1119" cy="292" r="4" fill="#5EEAD4" opacity="0.45"/>
+  <circle cx="401" cy="72" r="4" fill="#FBBF24" opacity="0.6"/>
+
+  <!-- Упрощённый герой -->
+  <ellipse cx="192" cy="315" rx="105" ry="13" fill="#050B1E" opacity="0.5"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M161 267 C157 285 150 296 143 305 M219 267 C226 285 237 294 248 301" fill="none" stroke="#0B1533" stroke-width="18"/>
+    <path d="M161 267 C157 285 150 296 143 305 M219 267 C226 285 237 294 248 301" fill="none" stroke="#3B82F6" stroke-width="9"/>
+    <path d="M145 294 C131 294 118 304 116 315 C115 324 126 328 139 324 L158 319 C169 316 169 307 160 301 C154 297 150 295 145 294 Z" fill="#FBBF24" stroke="#0B1533" stroke-width="7"/>
+    <path d="M244 291 C256 289 270 295 278 305 C286 315 278 324 265 324 L243 323 C231 322 228 313 234 303 C237 298 240 294 244 291 Z" fill="#FBBF24" stroke="#0B1533" stroke-width="7"/>
+    <path d="M101 186 C78 196 70 216 56 225 M277 177 C302 161 307 137 311 117" fill="none" stroke="#0B1533" stroke-width="19"/>
+    <path d="M101 186 C78 196 70 216 56 225 M277 177 C302 161 307 137 311 117" fill="none" stroke="#3B82F6" stroke-width="9"/>
+  </g>
+  <g transform="translate(49 228) rotate(20)" stroke="#0B1533" stroke-width="6">
+    <path d="M0 -10 C-10 -19 -19 -12 -15 -3 C-26 -5 -29 6 -19 11 C-25 20 -15 28 -7 21 C1 29 12 22 12 12 C18 1 12 -8 0 -10 Z" fill="#FFFFFF"/>
+  </g>
+  <g transform="translate(312 102) rotate(7)" stroke="#0B1533" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-16 17 C-26 5 -24 -6 -17 -9 C-22 -22 -13 -27 -7 -15 L-3 -7 L-5 -32 C-5 -44 7 -45 9 -32 L12 -12 L17 -34 C20 -45 31 -40 28 -29 L23 -8 L32 -21 C39 -29 47 -22 41 -12 L29 11 C20 26 4 30 -8 25 Z" fill="#FFFFFF"/>
+  </g>
+
+  <g filter="url(#shadow)" transform="rotate(-5 190 181)">
+    <path d="M190 75 C224 73 257 87 278 112 C300 138 306 173 298 205 C289 239 267 265 236 280 C204 294 167 292 137 275 C107 258 88 229 84 195 C80 160 92 127 116 103 C136 84 162 77 190 75 Z
+             M190 140 C168 139 151 156 150 178 C149 200 167 218 189 219 C212 220 230 202 231 180 C232 158 213 141 190 140 Z"
+          fill="url(#dough)" fill-rule="evenodd" stroke="#0B1533" stroke-width="9"/>
+    <path d="M111 145 C122 112 151 94 185 93 C210 92 233 99 251 113" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="11" stroke-linecap="round"/>
+    <path d="M116 130 C129 118 145 117 158 125 M222 121 C236 111 253 114 264 127" fill="none" stroke="#0B1533" stroke-width="9" stroke-linecap="round"/>
+    <ellipse cx="136" cy="157" rx="25" ry="32" fill="#FFFFFF" stroke="#0B1533" stroke-width="7"/>
+    <ellipse cx="246" cy="153" rx="25" ry="32" fill="#FFFFFF" stroke="#0B1533" stroke-width="7"/>
+    <ellipse cx="143" cy="164" rx="11" ry="16" fill="#0F1B3D"/>
+    <ellipse cx="239" cy="161" rx="11" ry="16" fill="#0F1B3D"/>
+    <circle cx="147" cy="157" r="4" fill="#FFFFFF"/>
+    <circle cx="243" cy="154" r="4" fill="#FFFFFF"/>
+    <ellipse cx="108" cy="209" rx="20" ry="10" fill="#FBBF24" opacity="0.5"/>
+    <ellipse cx="273" cy="204" rx="20" ry="10" fill="#FBBF24" opacity="0.5"/>
+    <path d="M132 231 C158 247 197 245 228 222 C224 254 203 270 178 269 C156 268 140 253 132 231 Z" fill="#0B1533" stroke="#0B1533" stroke-width="5"/>
+    <path d="M142 234 C164 243 194 240 217 228 C208 241 193 247 177 248 C162 248 150 243 142 234 Z" fill="#FFFFFF"/>
+    <path d="M163 264 C173 253 192 251 205 259 C197 266 188 269 178 269 C173 269 167 267 163 264 Z" fill="#5EEAD4"/>
+  </g>
+
+  <!-- Шарфик слева, чтобы не спорить с надписью -->
+  <g stroke="#0B1533" stroke-width="6" stroke-linejoin="round">
+    <path d="M105 238 C82 238 64 252 48 271 C72 274 98 267 116 251 Z" fill="#FBBF24"/>
+    <path d="M77 245 L86 266 M57 258 L65 272" stroke="#5EEAD4" stroke-width="8"/>
+    <path d="M104 232 C115 227 128 234 129 246 C121 256 107 256 99 247 Z" fill="#FBBF24"/>
+  </g>
+
+  <!-- Надпись «СИНИЙ БУБЛИК»: сначала тёмный контур, затем цветные линии -->
+  <g fill="none" stroke="#0B1533" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#cy-s" transform="translate(425 126) rotate(-3 26 46)"/>
+    <use href="#cy-i" transform="translate(489 126) rotate(2 26 46)"/>
+    <use href="#cy-n" transform="translate(553 126)"/>
+    <use href="#cy-i" transform="translate(617 126) rotate(-2 26 46)"/>
+    <use href="#cy-y" transform="translate(681 126) rotate(3 26 46)"/>
+    <use href="#cy-b" transform="translate(775 126) rotate(-2 26 46)"/>
+    <use href="#cy-u" transform="translate(839 126) rotate(2 26 46)"/>
+    <use href="#cy-b" transform="translate(903 126) rotate(-2 26 46)"/>
+    <use href="#cy-l" transform="translate(967 126) rotate(2 26 46)"/>
+    <use href="#cy-i" transform="translate(1031 126) rotate(-2 26 46)"/>
+    <use href="#cy-k" transform="translate(1095 126) rotate(2 26 46)"/>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#cy-s" transform="translate(425 126) rotate(-3 26 46)"/>
+    <use href="#cy-i" transform="translate(489 126) rotate(2 26 46)"/>
+    <use href="#cy-n" transform="translate(553 126)"/>
+    <use href="#cy-i" transform="translate(617 126) rotate(-2 26 46)"/>
+    <use href="#cy-y" transform="translate(681 126) rotate(3 26 46)"/>
+  </g>
+  <g fill="none" stroke="#60A5FA" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#cy-b" transform="translate(775 126) rotate(-2 26 46)"/>
+    <use href="#cy-u" transform="translate(839 126) rotate(2 26 46)"/>
+    <use href="#cy-b" transform="translate(903 126) rotate(-2 26 46)"/>
+    <use href="#cy-l" transform="translate(967 126) rotate(2 26 46)"/>
+    <use href="#cy-i" transform="translate(1031 126) rotate(-2 26 46)"/>
+    <use href="#cy-k" transform="translate(1095 126) rotate(2 26 46)"/>
+  </g>
+
+  <!-- Маленькая латинская подпись, тоже только вектор -->
+  <g transform="translate(654 265) scale(0.5)" fill="none" stroke="#0B1533" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#lat-b" x="0"/><use href="#lat-l" x="70"/><use href="#lat-u" x="140"/><use href="#lat-e" x="210"/>
+    <use href="#lat-b" x="310"/><use href="#lat-u" x="380"/><use href="#lat-b" x="450"/><use href="#lat-l" x="520"/><use href="#lat-i" x="590"/><use href="#lat-k" x="660"/>
+  </g>
+  <g transform="translate(654 265) scale(0.5)" fill="none" stroke="#5EEAD4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#lat-b" x="0"/><use href="#lat-l" x="70"/><use href="#lat-u" x="140"/><use href="#lat-e" x="210"/>
+    <use href="#lat-b" x="310"/><use href="#lat-u" x="380"/><use href="#lat-b" x="450"/><use href="#lat-l" x="520"/><use href="#lat-i" x="590"/><use href="#lat-k" x="660"/>
+  </g>
+
+  <path d="M381 251 L386 265 L400 270 L386 275 L381 289 L376 275 L362 270 L376 265 Z" fill="#FBBF24"/>
+  <path d="M1162 75 L1165 83 L1173 86 L1165 89 L1162 97 L1159 89 L1151 86 L1159 83 Z" fill="#5EEAD4"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Синий Бублик — ручной стикер</title>
+  <desc id="desc">Нарочито неровный синий бублик с доброй мордочкой, голубым румянцем, тёмным контуром и белой стикерной обводкой.</desc>
+  <rect width="512" height="512" fill="#0B1533"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#0F1B3D"/>
+  <g transform="rotate(-4 256 256)" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="30" fill-rule="evenodd" d="M259 64C288 59 310 71 334 79C361 88 386 91 402 116C419 141 417 166 429 191C442 219 442 244 434 271C427 298 430 326 411 348C392 371 369 380 347 399C324 419 300 431 271 429C244 427 219 439 192 427C166 416 151 394 128 378C103 361 91 339 86 311C81 283 65 262 72 232C78 204 91 183 99 156C108 128 127 110 151 96C176 81 199 83 225 72C237 67 248 65 259 64ZM257 153C222 150 190 168 178 197C165 228 179 259 209 274C240 290 278 286 306 267C334 248 344 216 329 188C315 162 286 154 257 153Z"/>
+    <path fill="#3B82F6" stroke="#0F1B3D" stroke-width="12" fill-rule="evenodd" d="M259 64C288 59 310 71 334 79C361 88 386 91 402 116C419 141 417 166 429 191C442 219 442 244 434 271C427 298 430 326 411 348C392 371 369 380 347 399C324 419 300 431 271 429C244 427 219 439 192 427C166 416 151 394 128 378C103 361 91 339 86 311C81 283 65 262 72 232C78 204 91 183 99 156C108 128 127 110 151 96C176 81 199 83 225 72C237 67 248 65 259 64ZM257 153C222 150 190 168 178 197C165 228 179 259 209 274C240 290 278 286 306 267C334 248 344 216 329 188C315 162 286 154 257 153Z"/>
+    <path d="M113 210C121 159 159 119 210 99" fill="none" stroke="#FFFFFF" stroke-opacity="0.56" stroke-width="14"/>
+    <path d="M102 249C100 263 102 275 106 286M127 146L137 134" fill="none" stroke="#60A5FA" stroke-width="8"/>
+    <path d="M342 121C361 134 374 151 382 170M365 359C350 376 331 387 313 393" fill="none" stroke="#0F1B3D" stroke-opacity="0.22" stroke-width="8"/>
+    <ellipse cx="195" cy="307" rx="13" ry="18" transform="rotate(-8 195 307)" fill="#0F1B3D"/>
+    <ellipse cx="309" cy="302" rx="13" ry="18" transform="rotate(7 309 302)" fill="#0F1B3D"/>
+    <circle cx="200" cy="300" r="4" fill="#FFFFFF"/>
+    <circle cx="314" cy="295" r="4" fill="#FFFFFF"/>
+    <path d="M216 340C233 361 266 368 292 335" fill="none" stroke="#0F1B3D" stroke-width="11"/>
+    <path d="M243 359C254 363 265 360 273 354" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+    <g fill="#60A5FA" opacity="0.9">
+      <ellipse cx="151" cy="340" rx="25" ry="14" transform="rotate(9 151 340)"/>
+      <ellipse cx="354" cy="334" rx="25" ry="14" transform="rotate(-8 354 334)"/>
+    </g>
+    <path d="M141 340L148 333M153 345L160 337M345 337L352 329M357 339L364 331" fill="none" stroke="#0F1B3D" stroke-opacity="0.28" stroke-width="4"/>
+  </g>
+  <path d="M424 79V103M412 91H436" fill="none" stroke="#FBBF24" stroke-width="8" stroke-linecap="round"/>
+  <path d="M70 393L81 404M81 393L70 404" fill="none" stroke="#5EEAD4" stroke-width="7" stroke-linecap="round"/>
+</svg>

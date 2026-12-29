@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Синий Бублик — глянцевая объёмная иконка</title>
+  <desc id="desc">Объёмный глянцевый синий бублик без лица, с глубоким отверстием, яркими бликами и мягкой тенью.</desc>
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientTransform="translate(177 127) rotate(48) scale(451)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </radialGradient>
+    <radialGradient id="gloss" cx="0" cy="0" r="1" gradientTransform="translate(177 132) rotate(47) scale(337 316)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.4" stop-color="#3B82F6"/>
+      <stop offset="0.78" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#0F1B3D"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="176" y1="149" x2="316" y2="281" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1533"/>
+      <stop offset="0.58" stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-100%" width="180%" height="300%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="#0B1533"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <ellipse cx="256" cy="425" rx="151" ry="25" fill="#0B1533" opacity="0.9" filter="url(#shadow)"/>
+  <path transform="translate(0 18)" fill="#0F1B3D" fill-rule="evenodd" opacity="0.82" d="M256 66C347 64 417 119 430 199C445 288 388 369 301 391C209 414 120 364 94 282C65 192 119 101 207 74C223 69 240 66 256 66ZM256 149C212 149 178 176 178 213C178 251 212 278 256 278C300 278 334 251 334 213C334 176 300 149 256 149Z"/>
+  <path fill="url(#gloss)" fill-rule="evenodd" d="M256 66C347 64 417 119 430 199C445 288 388 369 301 391C209 414 120 364 94 282C65 192 119 101 207 74C223 69 240 66 256 66ZM256 149C212 149 178 176 178 213C178 251 212 278 256 278C300 278 334 251 334 213C334 176 300 149 256 149Z"/>
+  <ellipse cx="256" cy="213" rx="78" ry="64.5" fill="none" stroke="url(#edge)" stroke-width="15" opacity="0.72"/>
+  <path d="M187 235C203 262 231 275 260 275C290 275 314 261 327 238" fill="none" stroke="#60A5FA" stroke-opacity="0.42" stroke-width="8" stroke-linecap="round"/>
+  <path d="M113 202C127 139 179 96 239 88" fill="none" stroke="#FFFFFF" stroke-opacity="0.62" stroke-width="22" stroke-linecap="round"/>
+  <path d="M145 148C163 126 185 112 208 105" fill="none" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="329" cy="116" rx="25" ry="10" transform="rotate(34 329 116)" fill="#FFFFFF" opacity="0.48"/>
+  <path d="M151 331C208 388 316 397 379 323" fill="none" stroke="#60A5FA" stroke-opacity="0.28" stroke-width="14" stroke-linecap="round"/>
+</svg>

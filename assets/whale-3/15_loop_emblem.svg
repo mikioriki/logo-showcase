@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Полосатый кит — круг-оберег</title>
+  <desc id="desc">Симметричная круговая эмблема из кита и волны с полосами в дугах и жёлтой звездой в центре.</desc>
+  <defs>
+    <path id="loopArc" d="M104 274C91 192 140 114 222 94C304 74 385 116 414 188C425 216 409 240 385 242C365 244 352 231 346 211C327 158 273 132 222 146C176 159 145 199 151 246C154 270 137 287 117 285C111 284 107 280 104 274Z"/>
+    <clipPath id="arcClip">
+      <use href="#loopArc"/>
+    </clipPath>
+    <g id="arcStripes" clip-path="url(#arcClip)" fill="none" stroke="#0B1533" stroke-width="13">
+      <path d="M159 111C174 143 190 169 211 190"/>
+      <path d="M226 77C226 108 233 132 247 153"/>
+      <path d="M298 79C285 107 282 130 287 151"/>
+      <path d="M360 105C339 131 328 154 325 180"/>
+    </g>
+    <g id="tailFins">
+      <path d="M128 249C99 243 75 224 67 197C95 197 121 212 137 236Z"/>
+      <path d="M116 270C89 284 63 281 45 265C63 244 89 237 116 246Z"/>
+    </g>
+  </defs>
+
+  <rect width="512" height="512" fill="#0B1533"/>
+  <circle cx="256" cy="256" r="215" fill="none" stroke="#60A5FA" stroke-width="2" opacity=".13"/>
+  <circle cx="256" cy="256" r="194" fill="none" stroke="#5EEAD4" stroke-width="2" opacity=".08"/>
+
+  <!-- Верхняя дуга — кит; поворот на 180° создаёт встречную волну. -->
+  <g>
+    <use href="#tailFins" fill="#60A5FA"/>
+    <use href="#loopArc" fill="#60A5FA"/>
+    <use href="#arcStripes"/>
+    <path d="M112 259C128 253 140 239 143 222" fill="none" stroke="#0B1533" stroke-width="8" stroke-linecap="round" opacity=".9"/>
+  </g>
+  <g transform="rotate(180 256 256)">
+    <use href="#tailFins" fill="#5EEAD4"/>
+    <use href="#loopArc" fill="#5EEAD4"/>
+    <use href="#arcStripes"/>
+    <path d="M112 259C128 253 140 239 143 222" fill="none" stroke="#0B1533" stroke-width="8" stroke-linecap="round" opacity=".9"/>
+  </g>
+
+  <!-- Две короткие дуги связывают силуэты в единый спокойный ритм. -->
+  <path d="M82 314C94 348 114 376 141 398" fill="none" stroke="#60A5FA" stroke-width="8" stroke-linecap="round"/>
+  <path d="M430 198C418 164 398 136 371 114" fill="none" stroke="#5EEAD4" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Звезда-точка: единственный тёплый акцент. -->
+  <path d="M256 229L264 248L284 256L264 264L256 284L248 264L228 256L248 248Z" fill="#FBBF24"/>
+</svg>

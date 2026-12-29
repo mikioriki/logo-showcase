@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Полосатый кит — эмблема-крест</title>
+  <desc id="desc">Дружелюбный дерзкий полосатый кит в угловатом киберспортивном щите со звездой и крестовиной.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </linearGradient>
+    <clipPath id="whaleBody">
+      <path d="M168 248 207 218 257 204 319 210 365 231 398 261 385 288 342 307 283 314 230 303 190 283 165 277Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <path d="M0 0H176L74 102 0 142ZM512 0H391L453 62 512 93ZM0 512V404L61 448 99 512ZM512 512V395L457 448 421 512Z" fill="#3B82F6" opacity=".08"/>
+  <path d="M42 161 42 82 121 82M391 82H470V161M42 351V430H121M391 430H470V351" fill="none" stroke="#60A5FA" stroke-width="3" opacity=".22"/>
+
+  <!-- Angular tournament shield -->
+  <path d="M256 27 427 87 409 299 353 392 256 463 159 392 103 299 85 87Z" fill="#60A5FA"/>
+  <path d="M256 47 405 101 388 290 337 372 256 433 175 372 124 290 107 101Z" fill="#0F1B3D"/>
+  <path d="M256 47 405 101 400 151 256 93 112 151 107 101Z" fill="#3B82F6" opacity=".22"/>
+  <path d="M256 47 405 101 402 139" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="square" opacity=".8"/>
+  <path d="M85 87 107 101 124 290 175 372 159 392 103 299Z" fill="#3B82F6"/>
+  <path d="M427 87 405 101 388 290 337 372 353 392 409 299Z" fill="#3B82F6"/>
+  <path d="M103 299 124 290 127 313 112 330Z" fill="#FBBF24"/>
+  <path d="M409 299 388 290 385 313 400 330Z" fill="#FBBF24"/>
+
+  <!-- Star and small lightning accents -->
+  <path d="M256 70 265 91 288 94 271 110 275 133 256 122 237 133 241 110 224 94 247 91Z" fill="#FBBF24"/>
+  <path d="M147 141 169 128 160 150 179 147 151 178 158 155 140 159Z" fill="#5EEAD4"/>
+  <path d="M365 141 343 128 352 150 333 147 361 178 354 155 372 159Z" fill="#5EEAD4"/>
+
+  <!-- Tail, dorsal fin and lower fin -->
+  <path d="M177 249 139 216 91 209 114 249 78 273 134 280 176 270Z" fill="#3B82F6" stroke="#0B1533" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M114 249 139 249 134 280 78 273Z" fill="#60A5FA"/>
+  <path d="M238 211 266 158 286 211Z" fill="#60A5FA" stroke="#0B1533" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M278 300 247 353 313 309Z" fill="#60A5FA" stroke="#0B1533" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- Whale body and lightning-stripes -->
+  <path d="M168 248 207 218 257 204 319 210 365 231 398 261 385 288 342 307 283 314 230 303 190 283 165 277Z" fill="#3B82F6"/>
+  <g clip-path="url(#whaleBody)">
+    <path d="M158 271 225 286 289 294 350 287 400 263 394 303 341 327 250 326 183 299Z" fill="#0F1B3D" opacity=".34"/>
+    <path d="M197 219 225 211 207 249 231 245 204 303 178 294 201 258 180 262Z" fill="#5EEAD4"/>
+    <path d="M248 199 277 203 257 244 282 240 254 315 226 307 251 258 229 262Z" fill="#FFFFFF"/>
+    <path d="M299 204 326 211 305 250 330 248 305 316 277 316 300 264 279 267Z" fill="#5EEAD4"/>
+    <path d="M319 207 366 227 401 259 369 258 337 239Z" fill="#60A5FA"/>
+  </g>
+  <path d="M168 248 207 218 257 204 319 210 365 231 398 261 385 288 342 307 283 314 230 303 190 283 165 277Z" fill="none" stroke="#0B1533" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- Confident, friendly face -->
+  <path d="M328 232 367 239 356 263 329 256Z" fill="#FFFFFF"/>
+  <path d="M345 241 360 245 354 258 341 254Z" fill="#0B1533"/>
+  <circle cx="353" cy="246" r="3.5" fill="#FFFFFF"/>
+  <path d="M326 225 366 233" fill="none" stroke="#0B1533" stroke-width="7" stroke-linecap="round"/>
+  <path d="M348 280Q368 294 387 276" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+  <path d="M381 270 393 263 388 278Z" fill="#FBBF24"/>
+
+  <!-- D-pad tournament mark -->
+  <path d="M246 354H266V370H282V394H266V410H246V394H230V370H246Z" fill="#FBBF24" stroke="#0B1533" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="256" cy="382" r="6" fill="#0F1B3D"/>
+  <path d="M173 388 156 374 164 397 149 402 181 416ZM339 388 356 374 348 397 363 402 331 416Z" fill="#5EEAD4"/>
+</svg>

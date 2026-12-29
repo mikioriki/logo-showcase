@@ -1,0 +1,1401 @@
+{
+  "ok": true,
+  "page": "index.html",
+  "generatedAt": "2026-12-29T01:39:16.048Z",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/159.0.8154.113",
+    "revision": "@d5259508ce2741a8a95a777bc5322901f84ffbf2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "jsVersion": "15.9.128.73"
+  },
+  "content": {
+    "logos": 57,
+    "collections": 5,
+    "svg": 57,
+    "png": 57,
+    "square48": 53,
+    "wideWordmarks": 4,
+    "collectionCounts": {
+      "bublik": 17,
+      "cipollino": 5,
+      "whale-1": 10,
+      "whale-2": 10,
+      "whale-3": 15
+    }
+  },
+  "assets": {
+    "httpRequests": 118,
+    "allHttp200": true,
+    "browserSvg": {
+      "total": 57,
+      "loaded": 57,
+      "failures": []
+    },
+    "fileSvg": {
+      "total": 57,
+      "loaded": 57,
+      "failures": []
+    },
+    "items": [
+      {
+        "file": "index.html",
+        "status": 200,
+        "bytes": 164402,
+        "ok": true
+      },
+      {
+        "file": "styles.css",
+        "status": 200,
+        "bytes": 20876,
+        "ok": true
+      },
+      {
+        "file": "app.js",
+        "status": 200,
+        "bytes": 8629,
+        "ok": true
+      },
+      {
+        "file": "data.js",
+        "status": 200,
+        "bytes": 51790,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/01_icon_flat.svg",
+        "status": 200,
+        "bytes": 2083,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/01_icon_flat.png",
+        "status": 200,
+        "bytes": 80146,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/02_mascot_gamepad.svg",
+        "status": 200,
+        "bytes": 3682,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/02_mascot_gamepad.png",
+        "status": 200,
+        "bytes": 89163,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/03_pixel_art_icon.svg",
+        "status": 200,
+        "bytes": 2854,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/03_pixel_art_icon.png",
+        "status": 200,
+        "bytes": 4371,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/04_monogram_bb.svg",
+        "status": 200,
+        "bytes": 2016,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/04_monogram_bb.png",
+        "status": 200,
+        "bytes": 90397,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/05_wordmark_latin.svg",
+        "status": 200,
+        "bytes": 9318,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/05_wordmark_latin.png",
+        "status": 200,
+        "bytes": 117423,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/05b_wordmark_ru.svg",
+        "status": 200,
+        "bytes": 7911,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/05b_wordmark_ru.png",
+        "status": 200,
+        "bytes": 120140,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/06_badge_emblem.svg",
+        "status": 200,
+        "bytes": 2509,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/06_badge_emblem.png",
+        "status": 200,
+        "bytes": 52077,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/07_dpad_ring.svg",
+        "status": 200,
+        "bytes": 1534,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/07_dpad_ring.png",
+        "status": 200,
+        "bytes": 18589,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/08_planet_bublik.svg",
+        "status": 200,
+        "bytes": 2245,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/08_planet_bublik.png",
+        "status": 200,
+        "bytes": 81819,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/09_ribbon_ring.svg",
+        "status": 200,
+        "bytes": 1992,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/09_ribbon_ring.png",
+        "status": 200,
+        "bytes": 60474,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/10_cursor_click.svg",
+        "status": 200,
+        "bytes": 1701,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/10_cursor_click.png",
+        "status": 200,
+        "bytes": 17354,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/11_gamer_headphones.svg",
+        "status": 200,
+        "bytes": 2935,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/11_gamer_headphones.png",
+        "status": 200,
+        "bytes": 39260,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/12_neon_ring.svg",
+        "status": 200,
+        "bytes": 2687,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/12_neon_ring.png",
+        "status": 200,
+        "bytes": 148220,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/13_glossy_3d.svg",
+        "status": 200,
+        "bytes": 3116,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/13_glossy_3d.png",
+        "status": 200,
+        "bytes": 93718,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/14_cyrillic_b.svg",
+        "status": 200,
+        "bytes": 1049,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/14_cyrillic_b.png",
+        "status": 200,
+        "bytes": 30169,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/15_sticker_sketch.svg",
+        "status": 200,
+        "bytes": 3231,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/15_sticker_sketch.png",
+        "status": 200,
+        "bytes": 45109,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/16_portal_games.svg",
+        "status": 200,
+        "bytes": 2155,
+        "ok": true
+      },
+      {
+        "file": "assets/bublik/16_portal_games.png",
+        "status": 200,
+        "bytes": 39251,
+        "ok": true
+      },
+      {
+        "file": "assets/cipollino/01_bublik_hero.svg",
+        "status": 200,
+        "bytes": 9377,
+        "ok": true
+      },
+      {
+        "file": "assets/cipollino/01_bublik_hero.png",
+        "status": 200,
+        "bytes": 142304,
+        "ok": true
+      },
+      {
+        "file": "assets/cipollino/02_bublik_wave.svg",
+        "status": 200,
+        "bytes": 5724,
+        "ok": true
+      },
+      {
+        "file": "assets/cipollino/02_bublik_wave.png",
+        "status": 200,
+        "bytes": 130053,
+        "ok": true
+      },
+      {
+        "file": "assets/cipollino/03_bublik_sorvigolova.svg",
+        "status": 200,
+        "bytes": 8340,
+        "ok": true
+      },
+      {
+        "file": "assets/cipollino/03_bublik_sorvigolova.png",
+        "status": 200,
+        "bytes": 137161,
+        "ok": true
+      },
+      {
+        "file": "assets/cipollino/04_bublik_portal_friends.svg",
+        "status": 200,
+        "bytes": 10001,
+        "ok": true
+      },
+      {
+        "file": "assets/cipollino/04_bublik_portal_friends.png",
+        "status": 200,
+        "bytes": 172346,
+        "ok": true
+      },
+      {
+        "file": "assets/cipollino/05_bublik_wordmark.svg",
+        "status": 200,
+        "bytes": 9982,
+        "ok": true
+      },
+      {
+        "file": "assets/cipollino/05_bublik_wordmark.png",
+        "status": 200,
+        "bytes": 173131,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/01_whale_smile.svg",
+        "status": 200,
+        "bytes": 3602,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/01_whale_smile.png",
+        "status": 200,
+        "bytes": 137547,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/02_whale_gamepad.svg",
+        "status": 200,
+        "bytes": 4562,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/02_whale_gamepad.png",
+        "status": 200,
+        "bytes": 132117,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/03_whale_bubbles.svg",
+        "status": 200,
+        "bytes": 5670,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/03_whale_bubbles.png",
+        "status": 200,
+        "bytes": 157950,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/04_whale_arcade.svg",
+        "status": 200,
+        "bytes": 5325,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/04_whale_arcade.png",
+        "status": 200,
+        "bytes": 130891,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/05_whale_wordmark.svg",
+        "status": 200,
+        "bytes": 6813,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/05_whale_wordmark.png",
+        "status": 200,
+        "bytes": 168471,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/06_whale_puzzle.svg",
+        "status": 200,
+        "bytes": 5667,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/06_whale_puzzle.png",
+        "status": 200,
+        "bytes": 119123,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/07_whale_badge.svg",
+        "status": 200,
+        "bytes": 6053,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/07_whale_badge.png",
+        "status": 200,
+        "bytes": 134161,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/08_whale_captain.svg",
+        "status": 200,
+        "bytes": 5038,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/08_whale_captain.png",
+        "status": 200,
+        "bytes": 77049,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/09_whale_dice.svg",
+        "status": 200,
+        "bytes": 5176,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/09_whale_dice.png",
+        "status": 200,
+        "bytes": 90375,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/10_whale_cards.svg",
+        "status": 200,
+        "bytes": 6680,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-1/10_whale_cards.png",
+        "status": 200,
+        "bytes": 98336,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/01_minimal_line.svg",
+        "status": 200,
+        "bytes": 975,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/01_minimal_line.png",
+        "status": 200,
+        "bytes": 29667,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/02_geo_tail.svg",
+        "status": 200,
+        "bytes": 797,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/02_geo_tail.png",
+        "status": 200,
+        "bytes": 19770,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/03_pixel_arcade.svg",
+        "status": 200,
+        "bytes": 4958,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/03_pixel_arcade.png",
+        "status": 200,
+        "bytes": 8794,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/04_glossy_3d.svg",
+        "status": 200,
+        "bytes": 8634,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/04_glossy_3d.png",
+        "status": 200,
+        "bytes": 197395,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/05_storybook.svg",
+        "status": 200,
+        "bytes": 10011,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/05_storybook.png",
+        "status": 200,
+        "bytes": 145746,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/06_neon_arcade.svg",
+        "status": 200,
+        "bytes": 8751,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/06_neon_arcade.png",
+        "status": 200,
+        "bytes": 183403,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/07_vintage_badge.svg",
+        "status": 200,
+        "bytes": 10148,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/07_vintage_badge.png",
+        "status": 200,
+        "bytes": 86027,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/08_doodle_sticker.svg",
+        "status": 200,
+        "bytes": 7079,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/08_doodle_sticker.png",
+        "status": 200,
+        "bytes": 67670,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/09_constructivist.svg",
+        "status": 200,
+        "bytes": 2868,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/09_constructivist.png",
+        "status": 200,
+        "bytes": 33306,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/10_monogram_k.svg",
+        "status": 200,
+        "bytes": 2019,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-2/10_monogram_k.png",
+        "status": 200,
+        "bytes": 12570,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/01_negative_space.svg",
+        "status": 200,
+        "bytes": 1882,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/01_negative_space.png",
+        "status": 200,
+        "bytes": 25626,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/02_origami.svg",
+        "status": 200,
+        "bytes": 3806,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/02_origami.png",
+        "status": 200,
+        "bytes": 41660,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/03_ribbon.svg",
+        "status": 200,
+        "bytes": 2111,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/03_ribbon.png",
+        "status": 200,
+        "bytes": 90080,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/04_gzhel.svg",
+        "status": 200,
+        "bytes": 8152,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/04_gzhel.png",
+        "status": 200,
+        "bytes": 145062,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/05_ukiyoe.svg",
+        "status": 200,
+        "bytes": 8049,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/05_ukiyoe.png",
+        "status": 200,
+        "bytes": 104556,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/06_constellation.svg",
+        "status": 200,
+        "bytes": 9495,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/06_constellation.png",
+        "status": 200,
+        "bytes": 175647,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/07_esports_crest.svg",
+        "status": 200,
+        "bytes": 4321,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/07_esports_crest.png",
+        "status": 200,
+        "bytes": 74973,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/08_submarine.svg",
+        "status": 200,
+        "bytes": 7504,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/08_submarine.png",
+        "status": 200,
+        "bytes": 65044,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/09_windup_toy.svg",
+        "status": 200,
+        "bytes": 6680,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/09_windup_toy.png",
+        "status": 200,
+        "bytes": 71640,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/10_stained_glass.svg",
+        "status": 200,
+        "bytes": 10877,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/10_stained_glass.png",
+        "status": 200,
+        "bytes": 178895,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/11_isometric_voxel.svg",
+        "status": 200,
+        "bytes": 7934,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/11_isometric_voxel.png",
+        "status": 200,
+        "bytes": 139754,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/12_clay.svg",
+        "status": 200,
+        "bytes": 12396,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/12_clay.png",
+        "status": 200,
+        "bytes": 272209,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/13_graffiti.svg",
+        "status": 200,
+        "bytes": 7414,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/13_graffiti.png",
+        "status": 200,
+        "bytes": 121992,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/14_popart.svg",
+        "status": 200,
+        "bytes": 7087,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/14_popart.png",
+        "status": 200,
+        "bytes": 71100,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/15_loop_emblem.svg",
+        "status": 200,
+        "bytes": 2664,
+        "ok": true
+      },
+      {
+        "file": "assets/whale-3/15_loop_emblem.png",
+        "status": 200,
+        "bytes": 46025,
+        "ok": true
+      }
+    ]
+  },
+  "interactions": {
+    "filters": [
+      {
+        "id": "bublik",
+        "visible": 17,
+        "status": "Показано 17 из 57",
+        "pressed": "true"
+      },
+      {
+        "id": "cipollino",
+        "visible": 5,
+        "status": "Показано 5 из 57",
+        "pressed": "true"
+      },
+      {
+        "id": "whale-1",
+        "visible": 10,
+        "status": "Показано 10 из 57",
+        "pressed": "true"
+      },
+      {
+        "id": "whale-2",
+        "visible": 10,
+        "status": "Показано 10 из 57",
+        "pressed": "true"
+      },
+      {
+        "id": "whale-3",
+        "visible": 15,
+        "status": "Показано 15 из 57",
+        "pressed": "true"
+      },
+      {
+        "id": "all",
+        "visible": 57,
+        "status": "Показано 57 из 57",
+        "pressed": "true"
+      }
+    ],
+    "search": {
+      "found": {
+        "visible": 1,
+        "status": "Показано 1 из 57"
+      },
+      "empty": {
+        "visible": 0,
+        "shown": true
+      },
+      "reset": {
+        "visible": 57,
+        "query": "",
+        "status": "Показано 57 из 57"
+      }
+    },
+    "skipLink": {
+      "focused": true,
+      "top": 8,
+      "height": 45.59375,
+      "outlineWidth": "3px",
+      "outlineStyle": "solid"
+    },
+    "modal": {
+      "opened": {
+        "shown": true,
+        "title": "Плоская иконка",
+        "role": "dialog",
+        "ariaModal": "true",
+        "focus": "modal-close",
+        "scrollLocked": true,
+        "svg": "assets/bublik/01_icon_flat.svg",
+        "png": "assets/bublik/01_icon_flat.png"
+      },
+      "next": "Маскот с геймпадом",
+      "arrowRight": "Пиксель-арт",
+      "arrowLeft": "Маскот с геймпадом",
+      "tabWrap": "modal-close",
+      "shiftTabWrap": "modal-next",
+      "closed": {
+        "hidden": true,
+        "focus": "bublik-01",
+        "scrollUnlocked": true
+      },
+      "closeButton": {
+        "hidden": true,
+        "focus": "bublik-01"
+      },
+      "backdrop": {
+        "hidden": true,
+        "focus": "bublik-01"
+      },
+      "filteredNext": "Приветственный портрет",
+      "filteredWrap": {
+        "title": "Главный герой",
+        "position": "1 из 5"
+      }
+    }
+  },
+  "http": {
+    "page": {
+      "viewport": 1440,
+      "dataLogos": 57,
+      "dataCollections": 5,
+      "domCards": 57,
+      "visibleCards": 57,
+      "uniqueGalleryPng": 57,
+      "loadedGalleryPng": 57,
+      "wrongPngDimensions": [],
+      "brokenImages": [],
+      "size48Count": 53,
+      "size48Actual": true,
+      "downloadLinks": 114,
+      "previewLinks": 57,
+      "nonRelativeLinks": [],
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "horizontalOverflow": false,
+      "smallControls": []
+    },
+    "interactions": {
+      "filters": [
+        {
+          "id": "bublik",
+          "visible": 17,
+          "status": "Показано 17 из 57",
+          "pressed": "true"
+        },
+        {
+          "id": "cipollino",
+          "visible": 5,
+          "status": "Показано 5 из 57",
+          "pressed": "true"
+        },
+        {
+          "id": "whale-1",
+          "visible": 10,
+          "status": "Показано 10 из 57",
+          "pressed": "true"
+        },
+        {
+          "id": "whale-2",
+          "visible": 10,
+          "status": "Показано 10 из 57",
+          "pressed": "true"
+        },
+        {
+          "id": "whale-3",
+          "visible": 15,
+          "status": "Показано 15 из 57",
+          "pressed": "true"
+        },
+        {
+          "id": "all",
+          "visible": 57,
+          "status": "Показано 57 из 57",
+          "pressed": "true"
+        }
+      ],
+      "search": {
+        "found": {
+          "visible": 1,
+          "status": "Показано 1 из 57"
+        },
+        "empty": {
+          "visible": 0,
+          "shown": true
+        },
+        "reset": {
+          "visible": 57,
+          "query": "",
+          "status": "Показано 57 из 57"
+        }
+      },
+      "skipLink": {
+        "focused": true,
+        "top": 8,
+        "height": 45.59375,
+        "outlineWidth": "3px",
+        "outlineStyle": "solid"
+      },
+      "modal": {
+        "opened": {
+          "shown": true,
+          "title": "Плоская иконка",
+          "role": "dialog",
+          "ariaModal": "true",
+          "focus": "modal-close",
+          "scrollLocked": true,
+          "svg": "assets/bublik/01_icon_flat.svg",
+          "png": "assets/bublik/01_icon_flat.png"
+        },
+        "next": "Маскот с геймпадом",
+        "arrowRight": "Пиксель-арт",
+        "arrowLeft": "Маскот с геймпадом",
+        "tabWrap": "modal-close",
+        "shiftTabWrap": "modal-next",
+        "closed": {
+          "hidden": true,
+          "focus": "bublik-01",
+          "scrollUnlocked": true
+        },
+        "closeButton": {
+          "hidden": true,
+          "focus": "bublik-01"
+        },
+        "backdrop": {
+          "hidden": true,
+          "focus": "bublik-01"
+        },
+        "filteredNext": "Приветственный портрет",
+        "filteredWrap": {
+          "title": "Главный герой",
+          "position": "1 из 5"
+        }
+      }
+    },
+    "svg": {
+      "total": 57,
+      "loaded": 57,
+      "failures": []
+    },
+    "network": {
+      "name": "http-1440",
+      "consoleErrors": [],
+      "exceptions": [],
+      "logErrors": [],
+      "externalRequests": [],
+      "kasperskyRequests": [
+        "http://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=VOdWmWu9p93zyyEs-2P8AaTmH7n90bnEyrb5wAcXAP5yK0rxaKlwU3TLaP1jP7j0tZNNys9UjzYFmvtXGjXKsQ",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/7D8B79A2-8974-4D7B-A76A-F4F29624C06BMufcZQtdaKrGYJ9FMC4TPxqYl7ymwMTwm5fj_zLcaGCNDyGijQ0wHpHBNRMOvd1z2y3lRgbhJGd5UGoAGGLsDA/init?data=eyJ1cmwiOiJodHRwOi8vMTI3LjAuMC4xOjE4OTMvaW5kZXguaHRtbCIsInBsdWdpbnMiOiJ3bnQmd3NtJnZzJnVhJmNiJnhocl9jb250ZW50IiwiZGF0YSI6eyJkYXRhIjpbeyJwbHVnaW4iOiJ3bnQiLCJwYXJhbWV0ZXJzIjoie1wicmVmZXJyZXJcIjpcIlwifSJ9LHsicGx1Z2luIjoid3NtIiwicGFyYW1ldGVycyI6IntcInJlZmVycmVyXCI6XCJcIixcInN0dWJJZFwiOlwiXCJ9In0seyJwbHVnaW4iOiJ1YSIsInBhcmFtZXRlcnMiOiJ7fSJ9LHsicGx1Z2luIjoieGhyX2NvbnRlbnQiLCJwYXJhbWV0ZXJzIjoie1wicmVmZXJyZXJcIjpcIlwifSJ9XX0sImlzVG9wTGV2ZWwiOnRydWUsInBhZ2VTdGFydFRpbWUiOjAsIm5hdmlnYXRpb25TdGFydFRpbWUiOjE3OTg1MDgyOTI3MzZ9&nocache=14efc&tm=2026-12-29T01%3A38%3A12.855Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=1c250&tm=2026-12-29T01%3A38%3A15.045Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=11bb7&tm=2026-12-29T01%3A38%3A15.556Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=17465&tm=2026-12-29T01%3A38%3A16.066Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=16884&tm=2026-12-29T01%3A38%3A16.567Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=1d0a2&tm=2026-12-29T01%3A38%3A17.084Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=157cd&tm=2026-12-29T01%3A38%3A17.599Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=1e49e&tm=2026-12-29T01%3A38%3A18.114Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=1ac61&tm=2026-12-29T01%3A38%3A18.630Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=1bf19&tm=2026-12-29T01%3A38%3A19.133Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=1b56f&tm=2026-12-29T01%3A38%3A19.647Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=15ed2&tm=2026-12-29T01%3A38%3A20.155Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=1f76e&tm=2026-12-29T01%3A38%3A20.663Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=12e3e&tm=2026-12-29T01%3A38%3A21.171Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=17d89&tm=2026-12-29T01%3A38%3A21.679Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=1cf38&tm=2026-12-29T01%3A38%3A22.187Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=16352&tm=2026-12-29T01%3A38%3A22.694Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=13995&tm=2026-12-29T01%3A38%3A23.197Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/to/wsm.sessionActivated?tm=2026-12-29T01%3A38%3A23.251Z",
+        "http://gc.kis.v2.scr.kaspersky-labs.com/72325A44-B5A8-4013-B206-FC307B68982D/F618178A-1E78-4D01-812E-945F7AE96419/from?get&nocache=16fa0&tm=2026-12-29T01%3A38%3A25.199Z"
+      ],
+      "badResponses": [],
+      "failedRequests": []
+    },
+    "note": "Kaspersky requests, if present, are reported separately from site requests. Final clean network verdict uses file:// runs."
+  },
+  "fileRuns": [
+    {
+      "width": 1440,
+      "page": {
+        "viewport": 1440,
+        "dataLogos": 57,
+        "dataCollections": 5,
+        "domCards": 57,
+        "visibleCards": 57,
+        "uniqueGalleryPng": 57,
+        "loadedGalleryPng": 57,
+        "wrongPngDimensions": [],
+        "brokenImages": [],
+        "size48Count": 53,
+        "size48Actual": true,
+        "downloadLinks": 114,
+        "previewLinks": 57,
+        "nonRelativeLinks": [],
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "horizontalOverflow": false,
+        "smallControls": []
+      },
+      "svg": {
+        "total": 57,
+        "loaded": 57,
+        "failures": []
+      },
+      "interactions": {
+        "filters": [
+          {
+            "id": "bublik",
+            "visible": 17,
+            "status": "Показано 17 из 57",
+            "pressed": "true"
+          },
+          {
+            "id": "cipollino",
+            "visible": 5,
+            "status": "Показано 5 из 57",
+            "pressed": "true"
+          },
+          {
+            "id": "whale-1",
+            "visible": 10,
+            "status": "Показано 10 из 57",
+            "pressed": "true"
+          },
+          {
+            "id": "whale-2",
+            "visible": 10,
+            "status": "Показано 10 из 57",
+            "pressed": "true"
+          },
+          {
+            "id": "whale-3",
+            "visible": 15,
+            "status": "Показано 15 из 57",
+            "pressed": "true"
+          },
+          {
+            "id": "all",
+            "visible": 57,
+            "status": "Показано 57 из 57",
+            "pressed": "true"
+          }
+        ],
+        "search": {
+          "found": {
+            "visible": 1,
+            "status": "Показано 1 из 57"
+          },
+          "empty": {
+            "visible": 0,
+            "shown": true
+          },
+          "reset": {
+            "visible": 57,
+            "query": "",
+            "status": "Показано 57 из 57"
+          }
+        },
+        "skipLink": {
+          "focused": true,
+          "top": 8,
+          "height": 45.59375,
+          "outlineWidth": "3px",
+          "outlineStyle": "solid"
+        },
+        "modal": {
+          "opened": {
+            "shown": true,
+            "title": "Плоская иконка",
+            "role": "dialog",
+            "ariaModal": "true",
+            "focus": "modal-close",
+            "scrollLocked": true,
+            "svg": "assets/bublik/01_icon_flat.svg",
+            "png": "assets/bublik/01_icon_flat.png"
+          },
+          "next": "Маскот с геймпадом",
+          "arrowRight": "Пиксель-арт",
+          "arrowLeft": "Маскот с геймпадом",
+          "tabWrap": "modal-close",
+          "shiftTabWrap": "modal-next",
+          "closed": {
+            "hidden": true,
+            "focus": "bublik-01",
+            "scrollUnlocked": true
+          },
+          "closeButton": {
+            "hidden": true,
+            "focus": "bublik-01"
+          },
+          "backdrop": {
+            "hidden": true,
+            "focus": "bublik-01"
+          },
+          "filteredNext": "Приветственный портрет",
+          "filteredWrap": {
+            "title": "Главный герой",
+            "position": "1 из 5"
+          }
+        }
+      },
+      "network": {
+        "name": "file-1440",
+        "consoleErrors": [],
+        "exceptions": [],
+        "logErrors": [],
+        "externalRequests": [],
+        "kasperskyRequests": [],
+        "badResponses": [],
+        "failedRequests": []
+      }
+    },
+    {
+      "width": 1000,
+      "page": {
+        "viewport": 1000,
+        "dataLogos": 57,
+        "dataCollections": 5,
+        "domCards": 57,
+        "visibleCards": 57,
+        "uniqueGalleryPng": 57,
+        "loadedGalleryPng": 57,
+        "wrongPngDimensions": [],
+        "brokenImages": [],
+        "size48Count": 53,
+        "size48Actual": true,
+        "downloadLinks": 114,
+        "previewLinks": 57,
+        "nonRelativeLinks": [],
+        "scrollWidth": 1000,
+        "clientWidth": 1000,
+        "horizontalOverflow": false,
+        "smallControls": []
+      },
+      "network": {
+        "name": "file-1000",
+        "consoleErrors": [],
+        "exceptions": [],
+        "logErrors": [],
+        "externalRequests": [],
+        "kasperskyRequests": [],
+        "badResponses": [],
+        "failedRequests": []
+      }
+    },
+    {
+      "width": 390,
+      "page": {
+        "viewport": 390,
+        "dataLogos": 57,
+        "dataCollections": 5,
+        "domCards": 57,
+        "visibleCards": 57,
+        "uniqueGalleryPng": 57,
+        "loadedGalleryPng": 57,
+        "wrongPngDimensions": [],
+        "brokenImages": [],
+        "size48Count": 53,
+        "size48Actual": true,
+        "downloadLinks": 114,
+        "previewLinks": 57,
+        "nonRelativeLinks": [],
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "horizontalOverflow": false,
+        "smallControls": []
+      },
+      "responsiveModal": {
+        "left": 16,
+        "right": 374,
+        "viewport": 390,
+        "dialogOverflow": false,
+        "smallControls": 0,
+        "bodyLocked": true
+      },
+      "network": {
+        "name": "file-390",
+        "consoleErrors": [],
+        "exceptions": [],
+        "logErrors": [],
+        "externalRequests": [],
+        "kasperskyRequests": [],
+        "badResponses": [],
+        "failedRequests": []
+      }
+    },
+    {
+      "width": 360,
+      "page": {
+        "viewport": 360,
+        "dataLogos": 57,
+        "dataCollections": 5,
+        "domCards": 57,
+        "visibleCards": 57,
+        "uniqueGalleryPng": 57,
+        "loadedGalleryPng": 57,
+        "wrongPngDimensions": [],
+        "brokenImages": [],
+        "size48Count": 53,
+        "size48Actual": true,
+        "downloadLinks": 114,
+        "previewLinks": 57,
+        "nonRelativeLinks": [],
+        "scrollWidth": 360,
+        "clientWidth": 360,
+        "horizontalOverflow": false,
+        "smallControls": []
+      },
+      "responsiveModal": {
+        "left": 16,
+        "right": 344,
+        "viewport": 360,
+        "dialogOverflow": false,
+        "smallControls": 0,
+        "bodyLocked": true
+      },
+      "network": {
+        "name": "file-360",
+        "consoleErrors": [],
+        "exceptions": [],
+        "logErrors": [],
+        "externalRequests": [],
+        "kasperskyRequests": [],
+        "badResponses": [],
+        "failedRequests": []
+      }
+    }
+  ],
+  "accessibility": {
+    "skipLink": {
+      "focused": true,
+      "top": 8,
+      "height": 45.59375,
+      "outlineWidth": "3px",
+      "outlineStyle": "solid"
+    },
+    "reducedMotion": {
+      "media": true,
+      "cardTransition": "1e-05s",
+      "scrollBehavior": "auto"
+    },
+    "networkReducedMotion": {
+      "name": "file-reduced-motion",
+      "consoleErrors": [],
+      "exceptions": [],
+      "logErrors": [],
+      "externalRequests": [],
+      "kasperskyRequests": [],
+      "badResponses": [],
+      "failedRequests": []
+    },
+    "noJs": {
+      "cards": 57,
+      "visibleCards": 57,
+      "previewLinks": 57,
+      "downloadLinks": 114,
+      "searchHidden": true,
+      "noteVisible": true
+    },
+    "networkNoJs": {
+      "name": "file-no-js",
+      "consoleErrors": [],
+      "exceptions": [],
+      "logErrors": [],
+      "externalRequests": [],
+      "kasperskyRequests": [],
+      "badResponses": [],
+      "failedRequests": []
+    },
+    "contrastAA": [
+      {
+        "pair": "Основной текст / фон",
+        "foreground": "#FFFFFF",
+        "background": "#0B1533",
+        "ratio": 17.96,
+        "ok": true
+      },
+      {
+        "pair": "Вторичный текст / фон",
+        "foreground": "#DCE7FA",
+        "background": "#0B1533",
+        "ratio": 14.41,
+        "ok": true
+      },
+      {
+        "pair": "Приглушённый текст / карточка",
+        "foreground": "#B7C6E2",
+        "background": "#0F1B3D",
+        "ratio": 9.79,
+        "ok": true
+      },
+      {
+        "pair": "Дополнительный текст / карточка",
+        "foreground": "#93A6C8",
+        "background": "#0F1B3D",
+        "ratio": 6.85,
+        "ok": true
+      },
+      {
+        "pair": "Ссылки / фон",
+        "foreground": "#60A5FA",
+        "background": "#0B1533",
+        "ratio": 7.06,
+        "ok": true
+      },
+      {
+        "pair": "Мятный акцент / карточка",
+        "foreground": "#5EEAD4",
+        "background": "#0F1B3D",
+        "ratio": 11.41,
+        "ok": true
+      },
+      {
+        "pair": "Коралловый акцент / карточка",
+        "foreground": "#FB7185",
+        "background": "#0F1B3D",
+        "ratio": 6.27,
+        "ok": true
+      },
+      {
+        "pair": "Текст primary / синяя кнопка",
+        "foreground": "#0B1533",
+        "background": "#3B82F6",
+        "ratio": 4.88,
+        "ok": true
+      },
+      {
+        "pair": "Фокус / фон",
+        "foreground": "#FBBF24",
+        "background": "#0B1533",
+        "ratio": 10.76,
+        "ok": true
+      }
+    ]
+  },
+  "checks": {
+    "cleanFile": true,
+    "layoutOk": true,
+    "interactionsOk": true,
+    "assetsOk": true,
+    "behaviorOk": true,
+    "contrastAA": true
+  },
+  "screenshots": {
+    "desktop": {
+      "width": 1440,
+      "height": 11407,
+      "mode": "full-page"
+    },
+    "modal": {
+      "width": 1440,
+      "height": 1000,
+      "mode": "viewport"
+    },
+    "tablet": {
+      "width": 1000,
+      "height": 3000,
+      "mode": "top key screens"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 3000,
+      "mode": "top key screens"
+    }
+  },
+  "limitations": [
+    "Safari and Firefox were not tested.",
+    "Real phones, tablets and desktop devices were not tested; mobile widths used CDP emulation.",
+    "No screen-reader or complete manual keyboard-user test was performed. Focus return, Escape, arrows and the modal focus trap were automated.",
+    "Print, CMYK and physical production were not tested.",
+    "Chrome was the only SVG renderer tested."
+  ]
+}

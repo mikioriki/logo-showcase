@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Полосатый кит — монограмма К</title>
+  <desc id="desc">Строгая светлая кириллическая К на тёмно-синем поле. Верхний луч буквы переходит в хвост кита, над стойкой поднимается мятный фонтанчик.</desc>
+  <defs>
+    <clipPath id="tail-arm">
+      <path d="M178 245C222 219 256 177 279 129C260 121 244 104 238 82C267 83 293 94 310 113C328 94 354 83 383 82C376 106 359 124 337 132C312 191 272 236 215 272H178Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" fill="#0B1533"/>
+
+  <!-- Три отдельные струи фонтанчика над вертикальной стойкой -->
+  <rect x="120" y="72" width="16" height="29" rx="8" fill="#5EEAD4"/>
+  <rect x="146" y="50" width="16" height="51" rx="8" fill="#5EEAD4"/>
+  <rect x="172" y="72" width="16" height="29" rx="8" fill="#5EEAD4"/>
+
+  <!-- Однозначная кириллическая К: стойка и два луча -->
+  <path d="M116 112H180V400H116Z" fill="#F4EAD8"/>
+  <path d="M178 245C222 219 256 177 279 129C260 121 244 104 238 82C267 83 293 94 310 113C328 94 354 83 383 82C376 106 359 124 337 132C312 191 272 236 215 272H178Z" fill="#F4EAD8"/>
+  <path d="M180 256H226C267 294 308 343 348 400H282C252 353 219 315 180 284Z" fill="#F4EAD8"/>
+
+  <!-- Тонкие полосы внутри китового хвоста -->
+  <g clip-path="url(#tail-arm)" fill="none" stroke="#5EEAD4" stroke-width="6" stroke-linecap="square">
+    <path d="M237 214L278 239"/>
+    <path d="M254 188L298 214"/>
+    <path d="M270 161L316 188"/>
+  </g>
+
+  <!-- Спокойная волна завершает композицию -->
+  <path d="M306 421C342 421 371 405 390 379" fill="none" stroke="#5EEAD4" stroke-width="12" stroke-linecap="round"/>
+</svg>

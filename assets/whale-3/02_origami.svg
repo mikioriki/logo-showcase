@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Полосатый кит — оригами</title>
+  <desc id="desc">Полосатый кит сложен из угловатых бумажных граней синего, голубого и мятного цвета, рядом жёлтая звезда оригами.</desc>
+  <defs>
+    <filter id="paper-shadow" x="-30%" y="-30%" width="160%" height="180%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#0B1533" flood-opacity="0.18"/>
+    </filter>
+    <path id="body" d="M137 277L196 220L254 201L277 166L298 205L355 214L407 251L423 284L407 319L365 348L296 365L223 354L169 327L137 303Z"/>
+    <clipPath id="body-clip">
+      <use href="#body"/>
+    </clipPath>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#FFF3D6"/>
+  <g filter="url(#paper-shadow)">
+    <path d="M258 327L327 341L282 402L250 385Z" fill="#0F1B3D"/>
+    <path d="M258 327L304 348L250 385Z" fill="#3B82F6"/>
+    <path d="M304 348L327 341L282 402L250 385Z" fill="#5EEAD4"/>
+    <path d="M161 313L224 347L302 356L269 385L204 369L169 345Z" fill="#5EEAD4"/>
+    <path d="M161 313L224 347L204 369L169 345Z" fill="#60A5FA"/>
+    <path d="M338 224L344 187L359 158L376 167L365 193L363 227Z" fill="#3B82F6"/>
+    <path d="M344 187L359 158L365 193L338 224Z" fill="#60A5FA"/>
+    <path d="M349 184L326 166L302 172L309 151L337 154L359 174Z" fill="#5EEAD4"/>
+    <path d="M326 166L337 154L359 174L349 184Z" fill="#60A5FA"/>
+    <path d="M365 181L382 159L399 169L385 190L366 204Z" fill="#60A5FA"/>
+    <path d="M382 159L389 145L399 169Z" fill="#3B82F6"/>
+    <path d="M153 277L119 249L91 201L64 217L73 258L101 282L67 279L43 299L79 325L123 315L159 300Z" fill="#3B82F6"/>
+    <path d="M153 277L119 249L91 201L101 282Z" fill="#60A5FA"/>
+    <path d="M91 201L64 217L73 258L101 282Z" fill="#0F1B3D" opacity="0.20"/>
+    <path d="M101 282L67 279L43 299L79 325Z" fill="#5EEAD4"/>
+    <path d="M101 282L79 325L123 315L159 300L153 277Z" fill="#60A5FA"/>
+    <path d="M101 282L119 249L112 292Z" fill="#FFFFFF"/>
+    <use href="#body" fill="#3B82F6"/>
+    <g clip-path="url(#body-clip)">
+      <path d="M137 277L196 220L254 201L238 278L169 327Z" fill="#60A5FA"/>
+      <path d="M254 201L277 166L298 205L355 214L315 272L238 278Z" fill="#60A5FA" opacity="0.58"/>
+      <path d="M355 214L407 251L423 284L315 272Z" fill="#60A5FA"/>
+      <path d="M196 220L238 278L137 277Z" fill="#FFFFFF" opacity="0.14"/>
+      <path d="M238 278L315 272L296 365L223 354L169 327Z" fill="#3B82F6"/>
+      <path d="M238 278L296 365L223 354L169 327Z" fill="#0F1B3D" opacity="0.18"/>
+      <path d="M315 272L423 284L407 319L365 348L296 365Z" fill="#3B82F6"/>
+      <path d="M315 272L407 319L365 348L296 365Z" fill="#0F1B3D" opacity="0.13"/>
+      <path d="M199 219L216 212L229 352L209 345Z" fill="#FFFFFF"/>
+      <path d="M249 201L269 194L285 365L263 361Z" fill="#FFFFFF"/>
+      <path d="M307 207L328 210L343 355L322 361Z" fill="#FFFFFF"/>
+      <path d="M360 216L379 229L394 331L374 344Z" fill="#FFFFFF"/>
+      <path d="M209 216L216 212L229 352L220 349Z" fill="#FFF3D6" opacity="0.42"/>
+      <path d="M318 208L328 210L343 355L333 358Z" fill="#FFF3D6" opacity="0.34"/>
+    </g>
+    <g transform="translate(-272 0)">
+      <polygon points="384,82 394,106 420,107 400,124 406,150 384,136 362,150 368,124 348,107 374,106" fill="#FBBF24"/>
+      <path d="M384 82V118L374 106Z" fill="#FFF3D6" opacity="0.58"/>
+      <path d="M384 118L420 107L400 124Z" fill="#0F1B3D" opacity="0.10"/>
+      <path d="M384 118L406 150L384 136L362 150Z" fill="#FFF3D6" opacity="0.28"/>
+      <path d="M384 118L348 107L368 124Z" fill="#FFF3D6" opacity="0.24"/>
+    </g>
+  </g>
+</svg>

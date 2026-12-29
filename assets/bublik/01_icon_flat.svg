@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Синий Бублик — плоская иконка</title>
+  <desc id="desc">Крупное синее кольцо из теста с белыми глазами и улыбкой на тёмно-синем скруглённом фоне.</desc>
+  <defs>
+    <linearGradient id="bg" x1="72" y1="48" x2="438" y2="474" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </linearGradient>
+    <linearGradient id="dough" x1="140" y1="102" x2="370" y2="414" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.42" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <rect x="25" y="25" width="462" height="462" rx="103" fill="none" stroke="#60A5FA" stroke-opacity="0.12" stroke-width="2"/>
+  <ellipse cx="256" cy="424" rx="137" ry="22" fill="#0B1533" opacity="0.7"/>
+  <path fill="url(#dough)" fill-rule="evenodd" d="M256 78C348 77 421 137 434 225C449 322 390 409 297 431C201 454 107 401 82 312C54 214 111 116 205 86C222 80 239 78 256 78ZM256 172C217 171 186 199 184 237C182 276 213 306 254 308C296 310 328 282 330 242C332 201 299 174 256 172Z"/>
+  <path d="M139 205C154 157 193 127 239 116" fill="none" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="18" stroke-linecap="round"/>
+  <path d="M119 252C116 269 117 285 121 300" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="10" stroke-linecap="round"/>
+  <path d="M143 365C205 423 310 431 374 364" fill="none" stroke="#0F1B3D" stroke-opacity="0.12" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="202" cy="331" r="16" fill="#FFFFFF"/>
+  <circle cx="310" cy="331" r="16" fill="#FFFFFF"/>
+  <path d="M226 361Q256 389 286 361" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+</svg>

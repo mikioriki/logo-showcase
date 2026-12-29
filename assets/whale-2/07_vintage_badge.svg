@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Полосатый кит — винтажная морская печать</title>
+  <desc id="desc">Кремовая круглая эмблема в тёмно-синей рамке. Гравированный полосатый кит над лентой с названием студии, вокруг — волны, компас, игральная кость, карта и якорь.</desc>
+  <defs>
+    <path id="vintage-whale" d="M139 221 C119 208 108 189 104 169 C88 172 72 166 60 153 C79 145 96 147 111 156 C109 137 116 119 131 106 C143 125 145 145 137 165 C167 142 206 132 250 136 C302 140 350 154 380 181 C398 197 405 216 398 235 C389 261 357 277 319 283 C263 292 209 278 171 253 C154 242 144 231 139 221 Z"/>
+    <clipPath id="vintage-whale-clip">
+      <use href="#vintage-whale"/>
+    </clipPath>
+    <clipPath id="vintage-seal-clip">
+      <circle cx="256" cy="242" r="176"/>
+    </clipPath>
+  </defs>
+
+  <!-- Matchbox-label frame -->
+  <rect x="8" y="8" width="496" height="496" rx="70" fill="#0B1533"/>
+  <rect x="22" y="22" width="468" height="468" rx="58" fill="#FFF3D6"/>
+  <rect x="34" y="34" width="444" height="444" rx="48" fill="none" stroke="#0B1533" stroke-width="3"/>
+  <rect x="43" y="43" width="426" height="426" rx="41" fill="none" stroke="#0B1533" stroke-width="1.5"/>
+
+  <!-- Small corner ornaments -->
+  <g fill="none" stroke="#0B1533" stroke-width="2" stroke-linecap="round">
+    <path d="M59 91 V62 H88 M65 82 V68 H79"/>
+    <path d="M453 91 V62 H424 M447 82 V68 H433"/>
+    <path d="M59 421 V450 H88 M65 430 V444 H79"/>
+    <path d="M453 421 V450 H424 M447 430 V444 H433"/>
+  </g>
+  <g fill="#FB7185">
+    <circle cx="59" cy="55" r="3"/><circle cx="453" cy="55" r="3"/>
+    <circle cx="59" cy="457" r="3"/><circle cx="453" cy="457" r="3"/>
+  </g>
+
+  <!-- Circular seal -->
+  <circle cx="256" cy="242" r="184" fill="#F8E7C2" stroke="#0B1533" stroke-width="3"/>
+  <circle cx="256" cy="242" r="176" fill="none" stroke="#0B1533" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
+  <circle cx="256" cy="242" r="166" fill="none" stroke="#0B1533" stroke-width="1.5"/>
+
+  <!-- Engraved sea, clipped into the seal -->
+  <g clip-path="url(#vintage-seal-clip)" fill="none" stroke="#0B1533" stroke-linecap="round">
+    <g stroke-width="1.5" opacity="0.42">
+      <path d="M66 272 Q83 261 100 272 T134 272 T168 272 T202 272 T236 272 T270 272 T304 272 T338 272 T372 272 T406 272 T440 272"/>
+      <path d="M57 285 Q74 274 91 285 T125 285 T159 285 T193 285 T227 285 T261 285 T295 285 T329 285 T363 285 T397 285 T431 285 T465 285"/>
+      <path d="M61 300 Q78 289 95 300 T129 300 T163 300 T197 300 T231 300 T265 300 T299 300 T333 300 T367 300 T401 300 T435 300"/>
+      <path d="M49 316 Q66 305 83 316 T117 316 T151 316 T185 316 T219 316 T253 316 T287 316 T321 316 T355 316 T389 316 T423 316 T457 316"/>
+      <path d="M61 331 Q78 320 95 331 T129 331 T163 331 T197 331 T231 331 T265 331 T299 331 T333 331 T367 331 T401 331 T435 331"/>
+    </g>
+    <g stroke-width="2.2">
+      <path d="M77 293 Q96 278 115 293 T153 293 T191 293"/>
+      <path d="M321 293 Q340 278 359 293 T397 293 T435 293"/>
+      <path d="M88 310 Q104 298 120 310 T152 310"/>
+      <path d="M360 310 Q376 298 392 310 T424 310"/>
+    </g>
+  </g>
+
+  <!-- Compass rose -->
+  <g transform="translate(256 88)">
+    <circle r="24" fill="#FFF3D6" stroke="#0B1533" stroke-width="2"/>
+    <circle r="18" fill="none" stroke="#0B1533" stroke-width="1" stroke-dasharray="1 4"/>
+    <path d="M0 -21 L5 -5 L21 0 L5 5 L0 21 L-5 5 L-21 0 L-5 -5 Z" fill="#0B1533"/>
+    <path d="M0 -13 L3 -3 L13 0 L3 3 L0 13 L-3 3 L-13 0 L-3 -3 Z" fill="#FFF3D6"/>
+    <circle r="4" fill="#FB7185"/>
+  </g>
+
+  <!-- Gaming relics on the upper rim -->
+  <g transform="translate(96 80) rotate(-11 19 19)">
+    <rect x="1.5" y="1.5" width="37" height="37" rx="6" fill="#FFF3D6" stroke="#0B1533" stroke-width="3"/>
+    <g fill="#0B1533">
+      <circle cx="11" cy="11" r="3"/><circle cx="29" cy="11" r="3"/>
+      <circle cx="20" cy="20" r="3"/>
+      <circle cx="11" cy="29" r="3"/><circle cx="29" cy="29" r="3"/>
+    </g>
+  </g>
+  <g transform="translate(382 77) rotate(12 17 22)">
+    <rect x="1.5" y="1.5" width="33" height="43" rx="5" fill="#FFF3D6" stroke="#0B1533" stroke-width="3"/>
+    <path d="M17 10 L20 18 L28 18 L22 23 L24 31 L17 26 L10 31 L12 23 L6 18 L14 18 Z" fill="#0B1533"/>
+    <circle cx="17" cy="37" r="2.5" fill="#FB7185"/>
+  </g>
+
+  <!-- Spout, drawn like copperplate strokes -->
+  <g fill="none" stroke="#0B1533" stroke-linecap="round">
+    <path d="M297 143 C296 124 286 112 273 105" stroke-width="3"/>
+    <path d="M301 142 C305 119 316 107 329 101" stroke-width="3"/>
+    <path d="M299 137 C298 118 300 106 302 96" stroke-width="2"/>
+    <path d="M272 105 Q264 101 263 94 M329 101 Q337 96 337 89" stroke-width="2"/>
+  </g>
+  <g fill="#0B1533">
+    <path d="M261 87 C256 94 257 99 262 100 C267 99 267 94 261 87 Z"/>
+    <path d="M339 80 C334 87 335 92 340 93 C345 92 345 87 339 80 Z"/>
+  </g>
+
+  <!-- Engraved striped whale -->
+  <use href="#vintage-whale" fill="#0B1533"/>
+  <g clip-path="url(#vintage-whale-clip)" fill="#FFF3D6">
+    <path d="M165 143 C155 181 161 228 181 264 L195 273 C175 228 174 179 183 136 Z"/>
+    <path d="M207 132 C196 175 201 242 221 283 L237 287 C216 237 216 174 225 132 Z"/>
+    <path d="M252 135 C241 178 246 250 264 291 L281 291 C263 244 263 180 271 139 Z"/>
+    <path d="M296 144 C286 187 293 250 308 285 L325 281 C309 237 310 184 315 151 Z"/>
+    <path d="M337 158 C330 195 337 244 349 269 L364 260 C350 225 352 190 354 170 Z"/>
+  </g>
+  <g clip-path="url(#vintage-whale-clip)" fill="none" stroke="#FFF3D6" stroke-width="1.4" stroke-linecap="round" opacity="0.72">
+    <path d="M145 184 C191 146 287 142 353 169"/>
+    <path d="M148 191 C197 155 286 153 347 175"/>
+    <path d="M150 199 C197 168 271 162 324 177"/>
+    <path d="M174 246 C218 275 300 286 353 263"/>
+    <path d="M181 253 C229 280 295 286 337 271"/>
+    <path d="M80 155 Q96 153 112 163 M116 127 Q129 143 128 158"/>
+    <path d="M367 191 L386 201 M365 198 L391 210 M365 206 L393 218"/>
+  </g>
+  <path d="M267 271 C278 292 296 303 315 301 C307 281 293 267 275 259 Z" fill="#0B1533"/>
+  <g fill="none" stroke="#FFF3D6" stroke-width="1.5" stroke-linecap="round">
+    <path d="M278 274 Q289 287 303 292 M283 270 Q295 281 306 285"/>
+  </g>
+  <circle cx="367" cy="201" r="5.5" fill="#FFF3D6"/>
+  <circle cx="368" cy="201" r="2.2" fill="#0B1533"/>
+  <path d="M347 237 Q371 249 394 233" fill="none" stroke="#FFF3D6" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M291 143 Q300 137 309 144" fill="none" stroke="#FFF3D6" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Side stars -->
+  <g fill="#0B1533">
+    <path d="M82 242 L86 252 L97 253 L88 260 L91 271 L82 264 L72 271 L75 260 L67 253 L78 252 Z"/>
+    <path d="M430 242 L434 252 L445 253 L436 260 L439 271 L430 264 L420 271 L423 260 L415 253 L426 252 Z"/>
+  </g>
+  <g fill="#FB7185">
+    <circle cx="108" cy="293" r="4"/><circle cx="404" cy="293" r="4"/>
+  </g>
+
+  <!-- Ribbon tails and folds -->
+  <path d="M65 329 H129 V394 H65 L84 362 Z" fill="#0B1533"/>
+  <path d="M447 329 H383 V394 H447 L428 362 Z" fill="#0B1533"/>
+  <path d="M111 385 L137 404 H107 Z M401 385 L375 404 H405 Z" fill="#FB7185"/>
+  <path d="M96 320 Q256 337 416 320 L407 389 Q256 406 105 389 Z" fill="#0B1533"/>
+  <path d="M106 330 Q256 345 406 330 M114 379 Q256 393 398 379" fill="none" stroke="#FFF3D6" stroke-width="1.4" opacity="0.65"/>
+
+  <!-- Hand-built Cyrillic lettering: ПОЛОСАТЫЙ КИТ. No fonts or text elements. -->
+  <g transform="translate(105 348)" fill="#FFF3D6" fill-rule="evenodd">
+    <!-- П -->
+    <path d="M0 24 V0 H20 V24 H16 V4 H4 V24 Z"/>
+    <!-- О -->
+    <path transform="translate(24 0)" d="M10 0 C3 0 0 5 0 12 C0 19 3 24 10 24 C17 24 20 19 20 12 C20 5 17 0 10 0 Z M10 4 C14.5 4 16 7 16 12 C16 17 14.5 20 10 20 C5.5 20 4 17 4 12 C4 7 5.5 4 10 4 Z"/>
+    <!-- Л -->
+    <path transform="translate(48 0)" d="M0 24 V20 C4 17 5 11 6 0 H20 V24 H16 V4 H10 C9 15 7 22 0 24 Z"/>
+    <!-- О -->
+    <path transform="translate(72 0)" d="M10 0 C3 0 0 5 0 12 C0 19 3 24 10 24 C17 24 20 19 20 12 C20 5 17 0 10 0 Z M10 4 C14.5 4 16 7 16 12 C16 17 14.5 20 10 20 C5.5 20 4 17 4 12 C4 7 5.5 4 10 4 Z"/>
+    <!-- С -->
+    <path transform="translate(96 0)" d="M20 3 C17 1 14 0 10 0 C3 0 0 5 0 12 C0 19 3 24 10 24 C14 24 17 23 20 21 L18 17 C16 19 13 20 10 20 C6 20 4 17 4 12 C4 7 6 4 10 4 C13 4 16 5 18 7 Z"/>
+    <!-- А -->
+    <path transform="translate(120 0)" d="M0 24 L8 0 H12 L20 24 H15.5 L13.5 17 H6.5 L4.5 24 Z M8 13 H12 L10 6 Z"/>
+    <!-- Т -->
+    <path transform="translate(144 0)" d="M0 0 H20 V4 H12 V24 H8 V4 H0 Z"/>
+    <!-- Ы -->
+    <path transform="translate(168 0)" d="M0 0 H4 V10 H8 C14 10 17 12 17 17 C17 22 14 24 8 24 H0 Z M4 14 V20 H8 C11.5 20 13 19 13 17 C13 15 11.5 14 8 14 Z M21 0 H25 V24 H21 Z"/>
+    <!-- Й: the И diagonal runs from lower left to upper right; breve above -->
+    <path transform="translate(197 0)" d="M0 0 H4 V15 L16 0 H20 V24 H16 V9 L4 24 H0 Z M5 -5 Q10 -9 15 -5 L13 -2 Q10 -5 7 -2 Z"/>
+    <!-- К -->
+    <path transform="translate(233 0)" d="M0 0 H4 V10 L14 0 H20 L9 11 L20 24 H14 L4 13 V24 H0 Z"/>
+    <!-- И: lower left to upper right -->
+    <path transform="translate(257 0)" d="M0 0 H4 V15 L16 0 H20 V24 H16 V9 L4 24 H0 Z"/>
+    <!-- Т -->
+    <path transform="translate(281 0)" d="M0 0 H20 V4 H12 V24 H8 V4 H0 Z"/>
+  </g>
+
+  <!-- Anchor makers' mark -->
+  <g fill="none" stroke="#0B1533" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="256" cy="414" r="5"/>
+    <path d="M256 420 V453 M245 428 H267 M236 439 C238 454 248 460 256 460 C264 460 274 454 276 439 M236 439 L230 446 M276 439 L282 446"/>
+  </g>
+  <g fill="#FB7185">
+    <path d="M174 430 L177 437 L184 440 L177 443 L174 450 L171 443 L164 440 L171 437 Z"/>
+    <path d="M338 430 L341 437 L348 440 L341 443 L338 450 L335 443 L328 440 L335 437 Z"/>
+  </g>
+</svg>

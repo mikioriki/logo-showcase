@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Полосатый кит — кит-субмарина</title>
+  <desc id="desc">Добрая ретро-подводная лодка в форме полосатого кита с иллюминатором-глазом, перископом, заклепками и хвостом-винтом.</desc>
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF3D6"/>
+      <stop offset=".38" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+    <radialGradient id="glass" cx="35%" cy="28%" r="75%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".22" stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop offset="0" stop-color="#0B1533" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#0B1533" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="hull">
+      <path d="M113 240C135 185 221 155 313 173 365 182 410 210 427 246 441 276 422 305 388 321 330 349 221 343 150 311 116 296 99 271 113 240Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#sea)"/>
+  <rect x="19" y="19" width="474" height="474" rx="48" fill="none" stroke="#60A5FA" stroke-width="3" opacity=".2"/>
+  <circle cx="260" cy="262" r="197" fill="none" stroke="#3B82F6" stroke-width="2" stroke-dasharray="3 13" opacity=".25"/>
+  <path d="M54 354C137 390 353 401 458 343" fill="none" stroke="#5EEAD4" stroke-width="3" opacity=".13"/>
+  <ellipse cx="261" cy="373" rx="181" ry="36" fill="url(#shadow)"/>
+
+  <!-- Bubbles -->
+  <g fill="none" stroke="#5EEAD4" stroke-width="5">
+    <circle cx="425" cy="158" r="13"/>
+    <circle cx="454" cy="124" r="7"/>
+    <circle cx="403" cy="116" r="6" opacity=".7"/>
+  </g>
+  <circle cx="420" cy="153" r="3.5" fill="#FFFFFF"/>
+  <circle cx="76" cy="147" r="7" fill="#60A5FA" opacity=".7"/>
+  <circle cx="54" cy="174" r="4" fill="#5EEAD4" opacity=".7"/>
+
+  <!-- Tail-propeller: three rounded fluke-like blades -->
+  <g transform="translate(86 262)">
+    <g fill="#FBBF24" stroke="#0B1533" stroke-width="7" stroke-linejoin="round">
+      <path d="M-8-12C-42-24-50-58-31-70-10-68 4-39 4-13Z"/>
+      <path d="M-8-12C-42-24-50-58-31-70-10-68 4-39 4-13Z" transform="rotate(120)"/>
+      <path d="M-8-12C-42-24-50-58-31-70-10-68 4-39 4-13Z" transform="rotate(240)"/>
+    </g>
+    <circle r="21" fill="#60A5FA" stroke="#0B1533" stroke-width="7"/>
+    <circle r="7" fill="#FFF3D6"/>
+  </g>
+  <path d="M91 244H139V281H91C75 281 66 273 66 262S75 244 91 244Z" fill="#FBBF24" stroke="#0B1533" stroke-width="8"/>
+
+  <!-- Periscope and hatch -->
+  <path d="M249 187V130Q249 108 271 108H298" fill="none" stroke="#0B1533" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M249 187V130Q249 108 271 108H298" fill="none" stroke="#FBBF24" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M252 126Q254 113 269 111" fill="none" stroke="#FFF3D6" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <rect x="289" y="93" width="36" height="30" rx="8" fill="#FBBF24" stroke="#0B1533" stroke-width="7"/>
+  <rect x="311" y="100" width="12" height="16" rx="4" fill="#5EEAD4"/>
+  <path d="M212 178 221 157H278L288 181Z" fill="#60A5FA" stroke="#0B1533" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="231" cy="165" r="4" fill="#FFF3D6"/>
+  <circle cx="267" cy="165" r="4" fill="#FFF3D6"/>
+
+  <!-- Rear fin -->
+  <path d="M239 319C226 347 233 374 253 379 276 367 288 346 288 327Z" fill="#3B82F6" stroke="#0B1533" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M248 341Q249 357 258 361" fill="none" stroke="#60A5FA" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Striped whale hull -->
+  <path d="M113 240C135 185 221 155 313 173 365 182 410 210 427 246 441 276 422 305 388 321 330 349 221 343 150 311 116 296 99 271 113 240Z" fill="url(#brass)"/>
+  <g clip-path="url(#hull)">
+    <path d="M101 279C173 315 278 330 363 306 396 297 419 282 437 260L441 325 367 359 202 359 113 318Z" fill="#FFF3D6" opacity=".72"/>
+    <path d="M165 186Q183 178 202 173C185 221 187 282 207 333L175 323C155 276 151 225 165 186Z" fill="#3B82F6"/>
+    <path d="M228 166 261 167C243 222 245 294 264 345L229 341C212 283 211 216 228 166Z" fill="#3B82F6"/>
+    <path d="M293 171 324 179C305 226 309 299 328 339L296 345C277 288 276 220 293 171Z" fill="#3B82F6"/>
+    <path d="M177 181 186 178C171 229 174 282 190 328L181 325C164 274 162 224 177 181Z" fill="#60A5FA"/>
+    <path d="M239 168H248C233 228 237 295 251 343L241 342C225 280 224 218 239 168Z" fill="#60A5FA"/>
+    <path d="M304 175 313 177C297 231 301 298 316 341L306 343C290 284 289 221 304 175Z" fill="#60A5FA"/>
+    <path d="M130 218C183 176 277 164 348 187" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".35"/>
+  </g>
+  <path d="M113 240C135 185 221 155 313 173 365 182 410 210 427 246 441 276 422 305 388 321 330 349 221 343 150 311 116 296 99 271 113 240Z" fill="none" stroke="#0B1533" stroke-width="9" stroke-linejoin="round"/>
+
+  <!-- Hull seams and rivets -->
+  <path d="M131 283C180 316 278 331 349 315" fill="none" stroke="#0B1533" stroke-width="3" stroke-dasharray="2 11" stroke-linecap="round" opacity=".55"/>
+  <g fill="#FFF3D6" stroke="#0B1533" stroke-width="2">
+    <circle cx="137" cy="238" r="5"/>
+    <circle cx="147" cy="217" r="5"/>
+    <circle cx="213" cy="191" r="5"/>
+    <circle cx="277" cy="185" r="5"/>
+    <circle cx="340" cy="198" r="5"/>
+    <circle cx="152" cy="293" r="5"/>
+    <circle cx="218" cy="319" r="5"/>
+    <circle cx="284" cy="326" r="5"/>
+    <circle cx="347" cy="317" r="5"/>
+  </g>
+
+  <!-- Porthole eye -->
+  <circle cx="361" cy="237" r="48" fill="#FFF3D6" stroke="#0B1533" stroke-width="8"/>
+  <circle cx="361" cy="237" r="34" fill="#0F1B3D"/>
+  <circle cx="361" cy="237" r="27" fill="url(#glass)"/>
+  <circle cx="369" cy="242" r="13" fill="#0B1533"/>
+  <circle cx="365" cy="235" r="5" fill="#FFFFFF"/>
+  <path d="M345 224Q351 214 361 212" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <g fill="#FBBF24" stroke="#0B1533" stroke-width="2">
+    <circle cx="361" cy="193" r="4.5"/>
+    <circle cx="392" cy="206" r="4.5"/>
+    <circle cx="405" cy="237" r="4.5"/>
+    <circle cx="392" cy="268" r="4.5"/>
+    <circle cx="361" cy="281" r="4.5"/>
+    <circle cx="330" cy="268" r="4.5"/>
+    <circle cx="317" cy="237" r="4.5"/>
+    <circle cx="330" cy="206" r="4.5"/>
+  </g>
+
+  <!-- Kind smile and small steering fin -->
+  <path d="M357 297Q382 313 405 289" fill="none" stroke="#0B1533" stroke-width="7" stroke-linecap="round"/>
+  <path d="M401 288 410 283" fill="none" stroke="#0B1533" stroke-width="5" stroke-linecap="round"/>
+  <path d="M272 278C247 277 222 294 217 317 241 326 268 313 285 290Z" fill="#5EEAD4" stroke="#0B1533" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="254" cy="295" r="5" fill="#FBBF24"/>
+
+  <!-- Tiny adventure sparkles -->
+  <path d="M112 106V126M102 116H122" stroke="#FBBF24" stroke-width="5" stroke-linecap="round"/>
+  <path d="M447 326V342M439 334H455" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+</svg>

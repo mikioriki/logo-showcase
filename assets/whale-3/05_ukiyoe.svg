@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <pattern id="paper" width="34" height="30" patternUnits="userSpaceOnUse">
+      <path d="M3 7L9 6M22 19L27 20M13 27L16 26" fill="none" stroke="#0F1B3D" stroke-width="1" stroke-opacity="0.08" stroke-linecap="round"/>
+      <circle cx="27" cy="5" r="1" fill="#0F1B3D" fill-opacity="0.06"/>
+      <circle cx="8" cy="19" r="0.8" fill="#0F1B3D" fill-opacity="0.07"/>
+    </pattern>
+    <pattern id="inkHatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+      <path d="M0 0V9" stroke="#FFF3D6" stroke-width="1.2" stroke-opacity="0.18"/>
+    </pattern>
+    <pattern id="seaHatch" width="13" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0 5H8" stroke="#FFF3D6" stroke-width="1.4" stroke-opacity="0.32" stroke-linecap="round"/>
+    </pattern>
+    <clipPath id="medallionClip">
+      <circle cx="256" cy="256" r="211"/>
+    </clipPath>
+    <path id="whaleBody" d="M112 286C139 234 202 199 269 199C329 199 374 219 397 252C411 273 405 299 384 314C349 339 287 343 225 326C177 313 138 297 112 286Z"/>
+    <clipPath id="bodyClip">
+      <use href="#whaleBody"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" rx="60" fill="#0F1B3D"/>
+  <rect x="10" y="10" width="492" height="492" rx="51" fill="#F8E7C2"/>
+  <rect x="19" y="19" width="474" height="474" rx="44" fill="url(#paper)" stroke="#0F1B3D" stroke-width="2"/>
+  <circle cx="256" cy="256" r="222" fill="#FFF3D6" stroke="#0F1B3D" stroke-width="7"/>
+  <circle cx="256" cy="256" r="214" fill="none" stroke="#FB7185" stroke-width="2"/>
+
+  <g clip-path="url(#medallionClip)">
+    <rect x="40" y="40" width="432" height="432" fill="#FFF3D6"/>
+    <rect x="40" y="40" width="432" height="432" fill="url(#paper)"/>
+
+    <circle cx="354" cy="155" r="68" fill="#FB7185" stroke="#0F1B3D" stroke-width="4"/>
+    <path d="M298 151H410M303 166H405" fill="none" stroke="#FFF3D6" stroke-width="2" stroke-opacity="0.45"/>
+
+    <g fill="#F8E7C2" stroke="#0F1B3D" stroke-width="3" stroke-linejoin="round">
+      <path d="M41 153H101C111 153 115 143 108 137C127 137 134 143 134 153H180C188 153 190 162 182 166H43Z"/>
+      <path d="M313 101H369C376 101 379 94 374 89C389 89 397 94 397 102H444V113H313C304 113 304 102 313 101Z"/>
+      <path d="M54 207H104C113 207 116 198 109 193C124 190 137 196 138 206H170V216H54Z"/>
+    </g>
+    <g fill="none" stroke="#0F1B3D" stroke-width="2" stroke-linecap="round" opacity="0.55">
+      <path d="M75 177H157M331 126H427M279 83H313"/>
+      <path d="M67 232H126M391 211H448"/>
+    </g>
+
+    <path d="M43 355C86 330 123 332 163 348C201 363 238 358 273 339C308 320 345 320 382 339C413 355 442 357 471 346V475H41Z" fill="#60A5FA" stroke="#0F1B3D" stroke-width="4"/>
+    <path d="M49 369C93 349 128 352 162 365M283 352C319 334 350 337 383 353M401 365C424 373 445 372 466 363" fill="none" stroke="#FFF3D6" stroke-width="3" stroke-linecap="round"/>
+
+    <g fill="none" stroke="#0F1B3D" stroke-width="5" stroke-linecap="round">
+      <path d="M318 204C309 181 309 160 320 142C328 129 328 116 322 105"/>
+      <path d="M313 173C294 164 284 150 283 133"/>
+      <path d="M319 158C338 149 348 135 349 118"/>
+    </g>
+    <g fill="#0F1B3D">
+      <path d="M281 126C273 115 277 105 287 100C294 112 291 121 281 126Z"/>
+      <path d="M350 111C344 99 349 90 359 87C364 99 360 107 350 111Z"/>
+      <path d="M323 98C317 87 321 79 330 75C336 86 332 94 323 98Z"/>
+    </g>
+
+    <path d="M124 275C103 268 88 251 82 229C65 243 63 264 77 281C58 287 47 303 48 323C74 318 98 307 117 292Z" fill="#0F1B3D" stroke="#0F1B3D" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M79 249C82 264 91 275 105 281M61 307C79 303 94 295 106 285" fill="none" stroke="#FFF3D6" stroke-width="4" stroke-linecap="round"/>
+    <path d="M70 259L93 286M62 298L89 286" fill="none" stroke="#60A5FA" stroke-width="2"/>
+
+    <use href="#whaleBody" fill="#0F1B3D"/>
+    <g clip-path="url(#bodyClip)">
+      <rect x="105" y="190" width="300" height="155" fill="url(#inkHatch)"/>
+      <path d="M167 216C184 247 181 293 165 313L192 325C210 294 211 238 197 203Z" fill="#FFF3D6"/>
+      <path d="M228 196C243 236 239 308 224 330L254 338C269 299 267 225 256 194Z" fill="#FFF3D6"/>
+      <path d="M290 198C305 238 304 313 291 341L321 337C334 298 330 231 319 202Z" fill="#FFF3D6"/>
+      <path d="M345 214C359 246 360 304 348 331L374 319C386 288 378 245 366 228Z" fill="#FFF3D6"/>
+      <g fill="none" stroke="#0F1B3D" stroke-width="2.2" stroke-linecap="round" opacity="0.7">
+        <path d="M179 230L188 247M176 248L187 267M174 271L184 288M239 216L250 235M237 246L249 265M235 279L246 298M302 218L313 238M302 251L315 271M301 286L313 305M355 237L366 254M356 271L367 289"/>
+      </g>
+      <path d="M122 288C183 307 239 311 293 305C333 301 363 304 390 315L379 341H183Z" fill="#3B82F6" fill-opacity="0.34"/>
+    </g>
+    <use href="#whaleBody" fill="none" stroke="#0F1B3D" stroke-width="6" stroke-linejoin="round"/>
+
+    <path d="M272 315C274 341 259 365 234 378C235 348 248 324 260 310Z" fill="#3B82F6" stroke="#0F1B3D" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M260 326L244 360M266 331L253 354" fill="none" stroke="#FFF3D6" stroke-width="2.5" stroke-linecap="round"/>
+
+    <circle cx="367" cy="255" r="9" fill="#FFF3D6"/>
+    <circle cx="369" cy="256" r="4.5" fill="#0F1B3D"/>
+    <circle cx="371" cy="253" r="1.5" fill="#FFF3D6"/>
+    <path d="M362 288C375 296 389 291 397 281" fill="none" stroke="#FFF3D6" stroke-width="4" stroke-linecap="round"/>
+    <path d="M305 207C312 203 320 203 327 207" fill="none" stroke="#FFF3D6" stroke-width="3" stroke-linecap="round"/>
+
+    <path d="M35 421C65 378 99 359 132 371C154 379 175 374 190 351C197 381 182 405 154 413C194 402 227 403 258 421C289 439 321 434 347 407C372 381 400 378 430 392C452 403 467 401 479 389V475H35Z" fill="#0F1B3D" stroke="#0F1B3D" stroke-width="5"/>
+    <path d="M38 421C57 377 79 342 111 334C139 327 162 340 172 361C153 349 133 351 122 367C112 382 122 399 140 396C125 414 100 410 94 389C80 409 64 429 47 439Z" fill="#3B82F6" stroke="#0F1B3D" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M300 432C333 408 347 371 382 353C412 337 442 350 452 379C435 365 415 365 402 379C390 393 400 409 416 407C400 425 374 416 370 395C357 419 338 438 313 449Z" fill="#3B82F6" stroke="#0F1B3D" stroke-width="5" stroke-linejoin="round"/>
+
+    <g fill="#FFF3D6" stroke="#0F1B3D" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M91 347C86 330 93 319 107 316C113 331 107 342 91 347Z"/>
+      <path d="M120 338C119 320 129 311 143 314C143 329 135 337 120 338Z"/>
+      <path d="M151 350C157 333 169 329 181 337C175 351 165 355 151 350Z"/>
+      <path d="M374 363C369 346 376 335 390 332C396 346 390 358 374 363Z"/>
+      <path d="M403 352C405 335 416 328 429 333C426 348 417 354 403 352Z"/>
+      <path d="M435 367C444 352 457 351 467 361C458 373 447 375 435 367Z"/>
+    </g>
+
+    <g fill="none" stroke="#FFF3D6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M49 414C66 380 85 354 109 349C132 344 151 354 153 370C155 385 140 393 128 385" stroke-width="5"/>
+      <path d="M316 428C341 405 354 376 381 365C405 355 428 364 432 382C435 396 422 405 410 399" stroke-width="5"/>
+      <path d="M160 429C196 414 227 419 255 435C278 449 302 448 326 435" stroke-width="4"/>
+      <path d="M72 450C110 432 142 435 173 449M348 455C386 434 423 438 459 451" stroke-width="3"/>
+    </g>
+    <path d="M43 438C99 420 137 438 179 453C222 468 265 453 300 443C344 431 393 445 471 428V475H43Z" fill="url(#seaHatch)" opacity="0.8"/>
+
+    <g fill="#FFF3D6" stroke="#0F1B3D" stroke-width="2">
+      <circle cx="77" cy="322" r="5"/>
+      <circle cx="184" cy="329" r="4"/>
+      <circle cx="363" cy="335" r="5"/>
+      <circle cx="448" cy="337" r="4"/>
+    </g>
+  </g>
+
+  <circle cx="256" cy="256" r="211" fill="none" stroke="#0F1B3D" stroke-width="5"/>
+  <path d="M77 124C95 96 118 76 146 61M366 451C396 435 420 413 438 386" fill="none" stroke="#FB7185" stroke-width="4" stroke-linecap="round"/>
+</svg>

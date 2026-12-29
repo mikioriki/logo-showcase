@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Полосатый кит — горизонтальный логотип</title>
+  <desc id="desc">Слева улыбающийся полосатый кит, справа надпись ПОЛОСАТЫЙ КИТ и подпись STRIPED WHALE. Все буквы нарисованы векторными контурами.</desc>
+  <defs>
+    <linearGradient id="bg" x1="50" y1="20" x2="1130" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(193 173) rotate(90) scale(177)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="208" y1="150" x2="328" y2="370" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset=".48" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#2F73DD"/>
+    </linearGradient>
+    <clipPath id="bodyClip">
+      <path d="M116 250C121 188 183 146 270 142C347 138 407 174 430 226C454 281 425 330 365 355C304 381 222 368 169 332C134 307 113 278 116 250Z"/>
+    </clipPath>
+    <!-- Оригинальные геометрические контуры букв; шрифты не используются. -->
+    <path id="glyph-p" d="M2 72V2H44V72"/>
+    <path id="glyph-o" d="M23 2C8 2 2 14 2 36C2 58 8 70 23 70C38 70 44 58 44 36C44 14 38 2 23 2Z"/>
+    <path id="glyph-lc" d="M2 72C8 48 11 24 17 2H44V72"/>
+    <path id="glyph-c" d="M44 12C38 4 31 2 23 2C8 2 2 15 2 36C2 58 9 70 24 70C32 70 39 67 44 60"/>
+    <path id="glyph-a" d="M2 72L18 2H28L44 72M10 46H36"/>
+    <path id="glyph-t" d="M2 2H44M23 2V72"/>
+    <path id="glyph-yeri" d="M2 2V72M2 36H18C31 36 36 42 36 54C36 66 30 72 18 72H2M52 2V72"/>
+    <path id="glyph-i" d="M2 2V72M2 72L44 2M44 2V72"/>
+    <path id="glyph-short-i" d="M2 2V72M2 72L44 2M44 2V72M13-12Q23-1 33-12"/>
+    <path id="glyph-k" d="M2 2V72M44 2L6 38L44 72"/>
+    <path id="glyph-s" d="M44 10C38 2 30 2 22 2C10 2 3 8 3 18C3 29 11 32 24 36C37 40 43 44 43 55C43 65 35 70 23 70C14 70 7 67 2 61"/>
+    <path id="glyph-r" d="M2 72V2H23C37 2 44 9 44 21C44 33 36 38 23 38H2M24 38L46 72"/>
+    <path id="glyph-ii" d="M23 2V72M8 2H38M8 72H38"/>
+    <path id="glyph-pe" d="M2 72V2H23C38 2 44 10 44 22C44 34 36 40 23 40H2"/>
+    <path id="glyph-e" d="M44 2H2V72H44M2 36H36"/>
+    <path id="glyph-d" d="M2 72V2H20C37 2 44 14 44 36C44 58 37 72 20 72H2"/>
+    <path id="glyph-w" d="M2 2L12 72L24 38L36 72L46 2"/>
+    <path id="glyph-h" d="M2 2V72M44 2V72M2 36H44"/>
+    <path id="glyph-l" d="M2 2V72H44"/>
+  </defs>
+  <rect x="8" y="8" width="1184" height="344" rx="76" fill="url(#bg)"/>
+  <rect x="9" y="9" width="1182" height="342" rx="75" fill="none" stroke="#FFFFFF" stroke-opacity=".07" stroke-width="2"/>
+  <rect x="36" y="36" width="288" height="288" rx="72" fill="#101F46" stroke="#60A5FA" stroke-opacity=".16" stroke-width="2"/>
+  <circle cx="180" cy="180" r="137" fill="url(#halo)"/>
+  <g transform="translate(35 32) scale(.58)">
+    <path d="M281 145C268 124 267 104 281 86C295 105 295 127 281 145Z" fill="#5EEAD4"/>
+    <path d="M250 128C231 119 225 104 229 88C246 94 258 108 250 128Z" fill="#60A5FA"/>
+    <path d="M309 129C328 120 335 105 331 89C314 95 302 109 309 129Z" fill="#FFFFFF"/>
+    <circle cx="337" cy="69" r="13" fill="none" stroke="#5EEAD4" stroke-width="6"/>
+    <circle cx="332" cy="64" r="3" fill="#FFFFFF"/>
+    <path d="M132 238C107 229 94 207 94 180C71 184 52 202 48 226C71 223 90 232 100 248C79 256 65 273 62 295C91 294 116 281 134 260Z" fill="url(#body)" stroke="#0B1533" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M66 213C82 211 99 219 111 233L99 251C87 238 72 233 54 235" fill="none" stroke="#5EEAD4" stroke-width="17" stroke-linecap="round"/>
+    <path d="M116 250C121 188 183 146 270 142C347 138 407 174 430 226C454 281 425 330 365 355C304 381 222 368 169 332C134 307 113 278 116 250Z" fill="url(#body)" stroke="#0B1533" stroke-width="10" stroke-linejoin="round"/>
+    <g clip-path="url(#bodyClip)">
+      <path d="M102 224C207 256 331 251 437 210L447 250C336 291 210 291 105 259Z" fill="#5EEAD4"/>
+      <path d="M105 282C211 317 335 312 432 270L420 315C320 351 211 349 124 318Z" fill="#FFFFFF"/>
+      <path d="M144 186C197 148 274 143 333 158" fill="none" stroke="#FFFFFF" stroke-opacity=".2" stroke-width="12" stroke-linecap="round"/>
+    </g>
+    <path d="M248 326C250 353 235 378 207 391C248 400 289 376 302 340Z" fill="#60A5FA" stroke="#0B1533" stroke-width="10" stroke-linejoin="round"/>
+    <circle cx="365" cy="207" r="24" fill="#FFFFFF"/>
+    <circle cx="371" cy="211" r="12" fill="#0B1533"/>
+    <circle cx="376" cy="205" r="4" fill="#FFFFFF"/>
+    <ellipse cx="395" cy="246" rx="17" ry="10" fill="#FB7185"/>
+    <path d="M347 254C359 274 383 279 402 257" fill="none" stroke="#0B1533" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(355 103) scale(1.12)" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#glyph-p" x="0"/>
+    <use href="#glyph-o" x="56"/>
+    <use href="#glyph-lc" x="112"/>
+    <use href="#glyph-o" x="168"/>
+    <use href="#glyph-c" x="224"/>
+    <use href="#glyph-a" x="280"/>
+    <use href="#glyph-t" x="336"/>
+    <use href="#glyph-yeri" x="392"/>
+    <use href="#glyph-short-i" x="456"/>
+    <g stroke="#FBBF24">
+      <use href="#glyph-k" x="532"/>
+      <use href="#glyph-i" x="588"/>
+      <use href="#glyph-t" x="644"/>
+    </g>
+  </g>
+  <g transform="translate(363 233) scale(.54)" fill="none" stroke="#5EEAD4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#glyph-s" x="0"/>
+    <use href="#glyph-t" x="54"/>
+    <use href="#glyph-r" x="108"/>
+    <use href="#glyph-ii" x="162"/>
+    <use href="#glyph-pe" x="216"/>
+    <use href="#glyph-e" x="270"/>
+    <use href="#glyph-d" x="324"/>
+    <use href="#glyph-w" x="396"/>
+    <use href="#glyph-h" x="450"/>
+    <use href="#glyph-a" x="504"/>
+    <use href="#glyph-l" x="558"/>
+    <use href="#glyph-e" x="612"/>
+  </g>
+  <path d="M363 302H581" fill="none" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
+  <path d="M597 302H665" fill="none" stroke="#5EEAD4" stroke-width="8" stroke-linecap="round"/>
+  <path d="M681 302H717" fill="none" stroke="#FBBF24" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="1093" cy="263" r="17" fill="none" stroke="#60A5FA" stroke-width="5"/>
+  <circle cx="1128" cy="224" r="9" fill="#5EEAD4"/>
+</svg>

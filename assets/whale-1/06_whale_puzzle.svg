@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Полосатый кит из блоков головоломки</title>
+  <desc id="desc">Силуэт улыбающегося кита собран из крупных скруглённых блоков; цветные ряды образуют полосы, в глазу и у хвоста сияют искры.</desc>
+  <defs>
+    <linearGradient id="bg" x1="64" y1="30" x2="446" y2="486" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(264 258) rotate(90) scale(212)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5EEAD4" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="whaleClip">
+      <path d="M132 238C107 229 94 207 94 180C71 184 52 202 48 226C71 223 90 232 100 248C79 256 65 273 62 295C91 294 116 281 134 260Z"/>
+      <path d="M116 250C121 188 183 146 270 142C347 138 407 174 430 226C454 281 425 330 365 355C304 381 222 368 169 332C134 307 113 278 116 250Z"/>
+      <path d="M248 326C250 353 235 378 207 391C248 400 289 376 302 340Z"/>
+    </clipPath>
+  </defs>
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#bg)"/>
+  <rect x="9" y="9" width="494" height="494" rx="111" fill="none" stroke="#FFFFFF" stroke-opacity=".07" stroke-width="2"/>
+  <circle cx="264" cy="258" r="212" fill="url(#halo)"/>
+  <rect x="257" y="94" width="31" height="31" rx="8" fill="#5EEAD4" transform="rotate(-10 272 110)"/>
+  <rect x="290" y="62" width="34" height="34" rx="9" fill="#60A5FA" transform="rotate(9 307 79)"/>
+  <rect x="326" y="99" width="27" height="27" rx="7" fill="#FFFFFF" transform="rotate(13 339 112)"/>
+  <path d="M279 140C279 127 285 119 299 111" fill="none" stroke="#5EEAD4" stroke-width="9" stroke-linecap="round"/>
+  <g clip-path="url(#whaleClip)">
+    <rect x="38" y="130" width="422" height="272" fill="#0B1533"/>
+    <g stroke="#0B1533" stroke-width="5">
+      <rect x="42" y="139" width="58" height="57" rx="12" fill="#3B82F6"/>
+      <rect x="100" y="139" width="58" height="57" rx="12" fill="#60A5FA"/>
+      <rect x="158" y="139" width="58" height="57" rx="12" fill="#3B82F6"/>
+      <rect x="216" y="139" width="58" height="57" rx="12" fill="#60A5FA"/>
+      <rect x="274" y="139" width="58" height="57" rx="12" fill="#3B82F6"/>
+      <rect x="332" y="139" width="58" height="57" rx="12" fill="#60A5FA"/>
+      <rect x="390" y="139" width="58" height="57" rx="12" fill="#3B82F6"/>
+      <rect x="36" y="197" width="64" height="57" rx="12" fill="#5EEAD4"/>
+      <rect x="100" y="197" width="58" height="57" rx="12" fill="#5EEAD4"/>
+      <rect x="158" y="197" width="70" height="57" rx="12" fill="#5EEAD4"/>
+      <rect x="228" y="197" width="58" height="57" rx="12" fill="#5EEAD4"/>
+      <rect x="286" y="197" width="58" height="57" rx="12" fill="#5EEAD4"/>
+      <rect x="344" y="197" width="70" height="57" rx="12" fill="#5EEAD4"/>
+      <rect x="414" y="197" width="48" height="57" rx="12" fill="#5EEAD4"/>
+      <rect x="42" y="255" width="58" height="57" rx="12" fill="#FFFFFF"/>
+      <rect x="100" y="255" width="70" height="57" rx="12" fill="#FFFFFF"/>
+      <rect x="170" y="255" width="58" height="57" rx="12" fill="#FFFFFF"/>
+      <rect x="228" y="255" width="58" height="57" rx="12" fill="#FFFFFF"/>
+      <rect x="286" y="255" width="70" height="57" rx="12" fill="#FFFFFF"/>
+      <rect x="356" y="255" width="58" height="57" rx="12" fill="#FFFFFF"/>
+      <rect x="414" y="255" width="48" height="57" rx="12" fill="#FFFFFF"/>
+      <rect x="36" y="313" width="64" height="72" rx="12" fill="#60A5FA"/>
+      <rect x="100" y="313" width="58" height="72" rx="12" fill="#3B82F6"/>
+      <rect x="158" y="313" width="58" height="72" rx="12" fill="#60A5FA"/>
+      <rect x="216" y="313" width="70" height="72" rx="12" fill="#3B82F6"/>
+      <rect x="286" y="313" width="58" height="72" rx="12" fill="#60A5FA"/>
+      <rect x="344" y="313" width="70" height="72" rx="12" fill="#3B82F6"/>
+      <rect x="414" y="313" width="48" height="72" rx="12" fill="#60A5FA"/>
+    </g>
+    <path d="M150 157H196M232 215H267M185 273H214" fill="none" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <path d="M132 238C107 229 94 207 94 180C71 184 52 202 48 226C71 223 90 232 100 248C79 256 65 273 62 295C91 294 116 281 134 260Z" fill="none" stroke="#0B1533" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M116 250C121 188 183 146 270 142C347 138 407 174 430 226C454 281 425 330 365 355C304 381 222 368 169 332C134 307 113 278 116 250Z" fill="none" stroke="#0B1533" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M248 326C250 353 235 378 207 391C248 400 289 376 302 340Z" fill="none" stroke="#0B1533" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="365" cy="207" r="27" fill="#FFFFFF" stroke="#0B1533" stroke-width="6"/>
+  <circle cx="369" cy="211" r="14" fill="#0B1533"/>
+  <path d="M372 197L375 204L383 205L377 211L379 219L372 215L365 219L367 211L361 205L369 204Z" fill="#FBBF24"/>
+  <ellipse cx="398" cy="249" rx="15" ry="9" fill="#FB7185"/>
+  <path d="M348 257C361 275 384 279 402 259" fill="none" stroke="#0B1533" stroke-width="9" stroke-linecap="round"/>
+  <path d="M76 155L82 172L100 174L86 186L90 204L76 195L61 204L65 186L52 174L69 172Z" fill="#FBBF24" stroke="#0B1533" stroke-width="4" stroke-linejoin="round"/>
+</svg>

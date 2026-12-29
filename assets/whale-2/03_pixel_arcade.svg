@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Пиксельный полосатый кит с монеткой, сердцем и тетромино">
+  <defs>
+    <clipPath id="pixel-body-clip">
+      <path d="M144 160H352V176H384V192H416V224H432V288H416V320H384V336H352V352H176V336H144V320H128V192H144Z"/>
+    </clipPath>
+    <clipPath id="pixel-tail-clip">
+      <path d="M64 144H112V176H144V208H176V288H144V320H112V352H64V320H80V288H96V272H64V240H96V224H80V176H64Z"/>
+    </clipPath>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="88" fill="#0B1533"/>
+  <rect x="28" y="28" width="456" height="456" rx="76" fill="#0F1B3D"/>
+
+  <g shape-rendering="crispEdges">
+    <path d="M40 88V40H88M424 40H472V88M472 424V472H424M88 472H40V424" fill="none" stroke="#29466F" stroke-width="4"/>
+    <path d="M40 64H48V40H64V48H48V64Z" fill="#60A5FA"/>
+    <path d="M448 448H464V432H472V456H448Z" fill="#5EEAD4"/>
+
+    <g fill="#31527D">
+      <rect x="144" y="72" width="8" height="8"/>
+      <rect x="348" y="80" width="8" height="8"/>
+      <rect x="432" y="152" width="8" height="8"/>
+      <rect x="56" y="360" width="8" height="8"/>
+      <rect x="344" y="416" width="8" height="8"/>
+    </g>
+    <g fill="#60A5FA">
+      <rect x="156" y="104" width="8" height="24"/>
+      <rect x="148" y="112" width="24" height="8"/>
+      <rect x="424" y="344" width="8" height="24"/>
+      <rect x="416" y="352" width="24" height="8"/>
+    </g>
+    <g fill="#FBBF24">
+      <rect x="360" y="120" width="8" height="24"/>
+      <rect x="352" y="128" width="24" height="8"/>
+    </g>
+
+    <!-- Pixel coin -->
+    <path d="M80 64H112V72H120V104H112V112H80V104H72V72H80Z" fill="#FBBF24"/>
+    <path d="M88 72H104V80H112V96H104V104H88V96H80V80H88Z" fill="#FDE68A"/>
+    <rect x="88" y="80" width="8" height="16" fill="#FBBF24"/>
+
+    <!-- Pixel heart -->
+    <path d="M384 72H400V80H416V72H432V80H440V104H432V112H424V120H416V128H400V120H392V112H384V104H376V80H384Z" fill="#FB7185"/>
+    <rect x="384" y="80" width="16" height="8" fill="#FDA4AF"/>
+
+    <!-- Water spout -->
+    <rect x="272" y="144" width="32" height="16" fill="#5EEAD4"/>
+    <rect x="280" y="112" width="16" height="32" fill="#60A5FA"/>
+    <rect x="264" y="104" width="16" height="16" fill="#5EEAD4"/>
+    <rect x="248" y="88" width="16" height="16" fill="#5EEAD4"/>
+    <rect x="296" y="96" width="16" height="16" fill="#60A5FA"/>
+    <rect x="312" y="80" width="16" height="16" fill="#60A5FA"/>
+
+    <!-- Tail, built on a 16 px grid -->
+    <g clip-path="url(#pixel-tail-clip)">
+      <rect x="48" y="144" width="144" height="32" fill="#60A5FA"/>
+      <rect x="48" y="176" width="144" height="32" fill="#3B82F6"/>
+      <rect x="48" y="208" width="144" height="32" fill="#F8FAFC"/>
+      <rect x="48" y="240" width="144" height="32" fill="#3B82F6"/>
+      <rect x="48" y="272" width="144" height="32" fill="#F8FAFC"/>
+      <rect x="48" y="304" width="144" height="32" fill="#60A5FA"/>
+      <rect x="48" y="336" width="144" height="32" fill="#3B82F6"/>
+    </g>
+    <path d="M64 144H112V176H144V208H176V288H144V320H112V352H64V320H80V288H96V272H64V240H96V224H80V176H64Z" fill="none" stroke="#050B1D" stroke-width="8" stroke-linejoin="miter"/>
+
+    <!-- Striped body -->
+    <g clip-path="url(#pixel-body-clip)">
+      <rect x="120" y="160" width="320" height="32" fill="#60A5FA"/>
+      <rect x="120" y="192" width="320" height="32" fill="#3B82F6"/>
+      <rect x="120" y="224" width="320" height="32" fill="#F8FAFC"/>
+      <rect x="120" y="256" width="320" height="32" fill="#60A5FA"/>
+      <rect x="120" y="288" width="320" height="32" fill="#3B82F6"/>
+      <rect x="120" y="320" width="320" height="32" fill="#F8FAFC"/>
+    </g>
+    <path d="M144 160H352V176H384V192H416V224H432V288H416V320H384V336H352V352H176V336H144V320H128V192H144Z" fill="none" stroke="#050B1D" stroke-width="8" stroke-linejoin="miter"/>
+
+    <!-- Flipper -->
+    <path d="M208 304H256V320H272V352H240V336H208Z" fill="#2563EB" stroke="#050B1D" stroke-width="8" stroke-linejoin="miter"/>
+    <rect x="216" y="312" width="24" height="8" fill="#60A5FA"/>
+
+    <!-- Face -->
+    <rect x="368" y="208" width="24" height="24" fill="#050B1D"/>
+    <rect x="368" y="208" width="8" height="8" fill="#FFFFFF"/>
+    <rect x="392" y="272" width="16" height="8" fill="#050B1D"/>
+    <rect x="376" y="280" width="16" height="8" fill="#050B1D"/>
+    <rect x="400" y="248" width="16" height="8" fill="#FB7185"/>
+
+    <!-- Tiny T-tetromino: four 16 px cells -->
+    <path d="M64 384H112V400H96V416H80V400H64Z" fill="#5EEAD4"/>
+    <path d="M80 384H96V400H80Z" fill="#99F6E4"/>
+    <path d="M64 384H112V400H96V416H80V400H64Z" fill="none" stroke="#050B1D" stroke-width="4"/>
+
+    <!-- Small arcade star -->
+    <path d="M392 376H408V392H424V408H408V424H392V408H376V392H392Z" fill="#FBBF24"/>
+    <rect x="392" y="392" width="16" height="16" fill="#FDE68A"/>
+  </g>
+</svg>

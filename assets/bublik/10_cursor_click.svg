@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Синий Бублик — игровой клик</title>
+  <desc id="desc">Синий бублик, по которому кликает крупный белый пиксельный курсор, с жёлтыми и мятными искрами.</desc>
+  <rect width="512" height="512" fill="#0B1533"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#0F1B3D"/>
+  <path fill="#3B82F6" fill-rule="evenodd" d="M213 72C296 70 361 122 369 197C379 279 325 348 246 365C162 383 86 335 72 259C56 176 110 97 189 77C197 75 205 73 213 72ZM214 148C180 147 154 168 152 197C150 228 176 250 212 252C249 254 277 233 279 203C281 172 252 149 214 148Z"/>
+  <path d="M101 187C114 142 148 112 190 102" fill="none" stroke="#60A5FA" stroke-width="16" stroke-linecap="round"/>
+  <path d="M102 238C99 254 100 269 104 283" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="9" stroke-linecap="round"/>
+  <path d="M294 250H310V266H326V282H342V298H358V314H374V330H390V346H374V362H358V378H374V394H390V410H374V426H358V410H342V394H326V410H310V426H294Z" fill="#FFFFFF" stroke="#0F1B3D" stroke-width="12" stroke-linejoin="miter"/>
+  <path d="M294 250L267 224M318 234L323 204M337 258L367 249" fill="none" stroke="#FBBF24" stroke-width="12" stroke-linecap="square"/>
+  <path d="M394 147V177M379 162H409" fill="none" stroke="#5EEAD4" stroke-width="9" stroke-linecap="square"/>
+  <rect x="394" y="199" width="14" height="14" fill="#60A5FA"/>
+  <path d="M132 387H180M154 365V409" fill="none" stroke="#60A5FA" stroke-opacity="0.5" stroke-width="7"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Синий Бублик — игровой портал</title>
+  <desc id="desc">Светящееся синее кольцо-портал, из которого вылетают пиксель, жёлтая звезда и мятное сердечко.</desc>
+  <rect width="512" height="512" fill="#0B1533"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#0F1B3D"/>
+  <g fill="none" stroke="#60A5FA" stroke-width="8" stroke-linecap="round" opacity="0.65">
+    <path d="M275 174L309 118"/>
+    <path d="M309 194L351 151"/>
+    <path d="M342 267L383 249"/>
+  </g>
+  <circle cx="210" cy="292" r="124" fill="none" stroke="#3B82F6" stroke-opacity="0.12" stroke-width="88"/>
+  <circle cx="210" cy="292" r="124" fill="none" stroke="#3B82F6" stroke-opacity="0.22" stroke-width="66"/>
+  <circle cx="210" cy="292" r="124" fill="none" stroke="#3B82F6" stroke-width="44"/>
+  <circle cx="210" cy="292" r="102" fill="none" stroke="#60A5FA" stroke-width="5"/>
+  <path d="M116 235A124 124 0 0 1 197 169" fill="none" stroke="#FFFFFF" stroke-opacity="0.62" stroke-width="9" stroke-linecap="round"/>
+  <path d="M153 292H193M174 271V313" fill="none" stroke="#60A5FA" stroke-opacity="0.24" stroke-width="8" stroke-linecap="round"/>
+  <path d="M379 72L391 101L422 104L398 125L404 156L379 140L353 156L360 125L336 104L367 101Z" fill="#FBBF24" stroke="#0F1B3D" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M414 270C401 256 376 239 376 218C376 195 403 188 414 207C425 188 452 195 452 218C452 239 427 256 414 270Z" fill="#5EEAD4" stroke="#0F1B3D" stroke-width="6" stroke-linejoin="round"/>
+  <g fill="#60A5FA" shape-rendering="crispEdges">
+    <rect x="275" y="57" width="34" height="34"/>
+    <rect x="316" y="98" width="16" height="16"/>
+  </g>
+  <rect x="281" y="63" width="12" height="12" fill="#FFFFFF" opacity="0.65"/>
+  <path d="M396 325V347M385 336H407" fill="none" stroke="#FBBF24" stroke-width="7" stroke-linecap="square"/>
+  <rect x="343" y="369" width="15" height="15" fill="#5EEAD4"/>
+</svg>

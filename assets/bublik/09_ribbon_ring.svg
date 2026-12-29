@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Синий Бублик — лента-оригами</title>
+  <desc id="desc">Минималистичное восьмигранное кольцо, сложенное из одной синей градиентной ленты с геометричными фасетами.</desc>
+  <defs>
+    <linearGradient id="ribbon" x1="116" y1="92" x2="408" y2="424" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="344" y1="250" x2="395" y2="382" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#0B1533"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#0F1B3D"/>
+  <rect x="25" y="25" width="462" height="462" rx="103" fill="none" stroke="#60A5FA" stroke-opacity="0.12" stroke-width="2"/>
+  <path fill="url(#ribbon)" fill-rule="evenodd" d="M256 72L386 126L440 256L386 386L256 440L126 386L72 256L126 126ZM256 158L187 187L158 256L187 325L256 354L325 325L354 256L325 187Z"/>
+  <path d="M256 72L386 126L325 187L256 158Z" fill="#FFFFFF" opacity="0.13"/>
+  <path d="M386 126L440 256L354 256L325 187Z" fill="#5EEAD4" opacity="0.18"/>
+  <path d="M126 386L256 440L256 354L187 325Z" fill="#0F1B3D" opacity="0.18"/>
+  <path d="M72 256L126 126L187 187L158 256Z" fill="#60A5FA" opacity="0.18"/>
+  <path d="M440 256L386 386L325 325L354 256Z" fill="url(#fold)"/>
+  <path d="M386 386L407 346L354 256L325 325Z" fill="#0F1B3D" opacity="0.16"/>
+  <path d="M256 158L325 187L354 256L325 325L256 354L187 325L158 256L187 187Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="3" stroke-linejoin="round"/>
+</svg>

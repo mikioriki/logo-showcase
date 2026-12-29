@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Полосатый кит — основной знак</title>
+  <desc id="desc">Улыбающийся синий кит с мятными и белыми полосами, румянцем и маленьким фонтанчиком на тёмном скруглённом фоне.</desc>
+  <defs>
+    <linearGradient id="bg" x1="58" y1="36" x2="448" y2="486" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F1B3D"/>
+      <stop offset="1" stop-color="#0B1533"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(272 256) rotate(90) scale(210)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="208" y1="150" x2="328" y2="370" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset=".48" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#2F73DD"/>
+    </linearGradient>
+    <clipPath id="bodyClip">
+      <path d="M116 250C121 188 183 146 270 142C347 138 407 174 430 226C454 281 425 330 365 355C304 381 222 368 169 332C134 307 113 278 116 250Z"/>
+    </clipPath>
+  </defs>
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#bg)"/>
+  <rect x="9" y="9" width="494" height="494" rx="111" fill="none" stroke="#FFFFFF" stroke-opacity=".07" stroke-width="2"/>
+  <circle cx="272" cy="256" r="210" fill="url(#halo)"/>
+  <path d="M281 145C268 124 267 104 281 86C295 105 295 127 281 145Z" fill="#5EEAD4"/>
+  <path d="M250 128C231 119 225 104 229 88C246 94 258 108 250 128Z" fill="#60A5FA"/>
+  <path d="M309 129C328 120 335 105 331 89C314 95 302 109 309 129Z" fill="#FFFFFF"/>
+  <circle cx="337" cy="69" r="13" fill="none" stroke="#5EEAD4" stroke-width="6"/>
+  <circle cx="332" cy="64" r="3" fill="#FFFFFF"/>
+  <path d="M132 238C107 229 94 207 94 180C71 184 52 202 48 226C71 223 90 232 100 248C79 256 65 273 62 295C91 294 116 281 134 260Z" fill="url(#body)" stroke="#0B1533" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M66 213C82 211 99 219 111 233L99 251C87 238 72 233 54 235" fill="none" stroke="#5EEAD4" stroke-width="15" stroke-linecap="round"/>
+  <path d="M116 250C121 188 183 146 270 142C347 138 407 174 430 226C454 281 425 330 365 355C304 381 222 368 169 332C134 307 113 278 116 250Z" fill="url(#body)" stroke="#0B1533" stroke-width="8" stroke-linejoin="round"/>
+  <g clip-path="url(#bodyClip)">
+    <path d="M102 224C207 256 331 251 437 210L447 250C336 291 210 291 105 259Z" fill="#5EEAD4"/>
+    <path d="M105 282C211 317 335 312 432 270L420 315C320 351 211 349 124 318Z" fill="#FFFFFF"/>
+    <path d="M144 186C197 148 274 143 333 158" fill="none" stroke="#FFFFFF" stroke-opacity=".2" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <path d="M248 326C250 353 235 378 207 391C248 400 289 376 302 340Z" fill="#60A5FA" stroke="#0B1533" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="365" cy="207" r="24" fill="#FFFFFF"/>
+  <circle cx="371" cy="211" r="12" fill="#0B1533"/>
+  <circle cx="376" cy="205" r="4" fill="#FFFFFF"/>
+  <ellipse cx="395" cy="246" rx="17" ry="10" fill="#FB7185" opacity=".9"/>
+  <path d="M347 254C359 274 383 279 402 257" fill="none" stroke="#0B1533" stroke-width="9" stroke-linecap="round"/>
+  <path d="M401 257L409 253" fill="none" stroke="#0B1533" stroke-width="7" stroke-linecap="round"/>
+</svg>
